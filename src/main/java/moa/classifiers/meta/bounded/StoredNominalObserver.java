@@ -56,8 +56,9 @@ public class StoredNominalObserver extends AbstractOptionHandler implements Disc
         AttributeSplitSuggestion best = null; int maxVals = getMaxAttValsObserved();
         if (!binaryOnly) { double[][] post = getClassDistsResultingFromMultiwaySplit(maxVals);
             best = new AttributeSplitSuggestion(new NominalAttributeMultiwayTest(attIndex), post, criterion.getMeritOfSplit(preSplitDist, post)); }
+        double[][] k = scratchCounts(); double[] t = totals(k);   // read the store once per call, not once per candidate
         for (int valIndex = 0; valIndex < maxVals; valIndex++) {
-            double[][] post = getClassDistsResultingFromBinarySplit(valIndex); double merit = criterion.getMeritOfSplit(preSplitDist, post);
+            double[][] post = binarySplit(k, t, valIndex); double merit = criterion.getMeritOfSplit(preSplitDist, post);
             if (best == null || merit > best.merit) best = new AttributeSplitSuggestion(new NominalAttributeBinaryTest(attIndex, valIndex), post, merit);
         }
         return best;
@@ -71,9 +72,25 @@ public class StoredNominalObserver extends AbstractOptionHandler implements Disc
         double[][] d = new double[maxVals][]; for (int i = 0; i < maxVals; i++) d[i] = r[i].getArrayRef(); return d;
     }
 
-    public double[][] getClassDistsResultingFromBinarySplit(int valIndex) {
+    public double[][] getClassDistsResultingFromBinarySplit(int valIndex) { double[][] k = scratchCounts(); return binarySplit(k, totals(k), valIndex); }
+
+    /** Split scoring in O(C V) per attribute instead of MOA's O(C V^2): the counts are read once into a scratch array
+     *  (dropped on return, never part of the model), and "v vs rest" is total - count(v). MOA re-sums all other values
+     *  for every candidate v. The weights are whole numbers (Poisson draws, instance weight 1), so both sums are exact
+     *  and equal: same candidates, merits, splits and votes. The DoubleVector calls mirror MOA's (same array lengths). */
+    double[][] scratchCounts() {
+        double[][] k = new double[classSlots()][];
+        for (int c = 0; c < k.length; c++) if (this.present[c]) { k[c] = new double[this.numValues[c]]; for (int j = 0; j < k[c].length; j++) k[c][j] = count(j, c); }
+        return k;
+    }
+
+    static double[] totals(double[][] k) { double[] t = new double[k.length]; for (int c = 0; c < k.length; c++) if (k[c] != null) for (double v : k[c]) t[c] += v; return t; }
+
+    static double[][] binarySplit(double[][] k, double[] t, int valIndex) {
         DoubleVector eq = new DoubleVector(), ne = new DoubleVector();
-        for (int c = 0; c < classSlots(); c++) if (this.present[c]) for (int j = 0; j < this.numValues[c]; j++) { if (j == valIndex) eq.addToValue(c, count(j, c)); else ne.addToValue(c, count(j, c)); }
+        for (int c = 0; c < k.length; c++) if (k[c] != null) { int n = k[c].length; boolean in = valIndex < n;
+            if (in) eq.addToValue(c, k[c][valIndex]);
+            if (n - (in ? 1 : 0) > 0) ne.addToValue(c, in ? t[c] - k[c][valIndex] : t[c]); }
         return new double[][]{eq.getArrayRef(), ne.getArrayRef()};
     }
 
