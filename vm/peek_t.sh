@@ -1,0 +1,1 @@
+cd ~/bme; tail -2 timing_arf.status; for f in results/timing_arf/*.csv; do echo $(basename $f) $(tail -1 $f | cut -d, -f6); done | head -8

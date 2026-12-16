@@ -1,0 +1,14 @@
+# build outputs
+target/
+dependency-reduced-pom.xml
+*.class
+*.tgz
+# old snapshots, builds and early logs (kept locally, not versioned)
+archive/
+# run outputs and logs (large; results are archived separately)
+checks/
+smoke_abl/
+*.log
+*.csv
+legacy/
+figures/
