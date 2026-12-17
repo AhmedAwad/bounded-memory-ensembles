@@ -1,4 +1,4 @@
-# Chunk-level latency from existing run logs (no new runs). Each run log has cumulative learn_ms at ~200 points; per chunk:
+﻿# Chunk-level latency from existing run logs (no new runs). Each run log has cumulative learn_ms at ~200 points; per chunk:
 # mean learning time per instance = d(learn_ms)/d(n). Per run: p50/p90/p95/p99/max over chunks (first chunk dropped: JVM warm-up).
 # Ours: chunks from the timing reruns where they exist (same source as the reported times). Output: checks/vm/latency_chunks.txt, latency_chunks_runs.csv
 import glob, os
@@ -10,7 +10,7 @@ for f in glob.glob(B + '*/results/*/*.csv'):
     top = f.replace('\\', '/').split('/')[-4]
     if 'failed' in top: continue
     csvs[(top, os.path.basename(f)[:-4])] = f
-timing = {t: f for (top, t), f in csvs.items() if top.startswith('timing_')}
+timing = {t: f for (top, t), f in csvs.items() if top.startswith('timing_') and not top.startswith('timing_arf')}  # ARF ours: final-build runs (timing_arf was the old build)
 a = pd.read_csv(B + 'grid_arf_runs.csv'); a['learner'] = 'ARF'
 b = pd.read_csv(B + 'grid_final_runs.csv')
 b['top'] = b.stage  # grid_final stage = folder name under results; top folder has the same name except the VM1 rerun

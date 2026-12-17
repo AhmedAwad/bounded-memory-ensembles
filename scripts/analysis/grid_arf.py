@@ -1,4 +1,4 @@
-# ARF analysis (any seeds present). Ours: AUC from the fixed-build stage when one exists (grid_rerun_fix_vm2, grid_arf_amazon_fix),
+﻿# ARF analysis (any seeds present). 2026-12-17: ours ONLY from the final-build stages grid_fix_arf_* (cc11; AUC and time). Earlier: AUC from the fixed-build stage when one exists (grid_rerun_fix_vm2, grid_arf_amazon_fix),
 # else the grid stage (cc5/cc6 give identical results); learn time from timing_arf* when present. Runs without RESULT (killed/OOM) are listed.
 # Output: checks/vm/grid_arf.txt, grid_arf_runs.csv
 import glob, os, re
@@ -12,7 +12,7 @@ def kv(line): return dict(x.split('=', 1) for x in line.split(',')[1:] if '=' in
 R, T, FAIL = [], {}, []
 for f in glob.glob(B + '*/results/*/*_ARF_*.out'):
     st = f.replace('\\', '/').split('/')[-4]
-    if not (st.startswith('grid_arf') or st.startswith('timing_arf') or st == 'grid_rerun_fix_vm2') or 'failed' in st: continue
+    if not (st.startswith('grid_arf') or st.startswith('grid_fix_arf') or st.startswith('timing_arf') or st == 'grid_rerun_fix_vm2') or 'failed' in st: continue
     txt = open(f, errors='ignore').read()
     L = {l.split(',')[0]: l for l in txt.splitlines() if re.match(r'^(RESULT|BOUNDAUDIT|STORE),', l)}
     tag = os.path.basename(f)[:-4]
@@ -29,8 +29,10 @@ for f in glob.glob(B + '*/results/*/*_ARF_*.out'):
                   checks_over=int(a.get('true_over_budget', 0)), max_ratio=float(a.get('max_true_over_budget', 'nan')),
                   first_bytes=first, frozen=float(s_.get('frozen', 'nan')), woken=float(s_.get('woken', 'nan'))))
 A = pd.DataFrame(R)
+A = A[(A.method != 'Bound') | A.stage.str.startswith('grid_fix')]  # ours: final build (cc11) only; old Bound runs kept as record
 d = A.sort_values('prio').drop_duplicates('tag', keep='last').copy()
 tchk = [(t, v[1], d.set_index('tag').auc.get(t)) for t, v in T.items()]
+T = {}  # timing_arf reran ours on the old build; ours' time now from the final-build runs
 d['time_src'] = np.where(d.tag.isin(T.keys()), 'timing', 'grid')
 d['learn_s'] = [T[t][0] if t in T else x for t, x in zip(d.tag, d.learn_s)]
 d['over'] = d.checks_over > 0

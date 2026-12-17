@@ -4,7 +4,9 @@
 $G = "C:\Users\Ahmed Awad\gcloud\google-cloud-sdk\bin\gcloud.cmd"; $L = "C:\Work\BUiD\bounded-memory-ensembles\checks\vm"; $Log = "$L\grid_watch.log"
 function Write-Log($m) { "$(Get-Date -Format 'yyyy-MM-dd HH:mm') $m" | Add-Content $Log }
 New-Item -ItemType Directory -Force $L | Out-Null
-foreach ($V in @('instance-20261124-045102','instance-revision-real2')) {
+# 2026-12-17: VM2 REMOVED. Its work for this study is done, and its idle check (no chain of ours, no java) cannot see other projects:
+# at 09:49 it stopped VM2 while another project was running there. Never add a VM here that other projects use.
+foreach ($V in @('instance-20261124-045102')) {
   $st = (& $G compute instances describe $V --zone us-central1-b --format='value(status)' 2>$null)
   if ($st -ne 'RUNNING') { Write-Log "$V $st"; continue }
   $h = & $G compute ssh $V --zone us-central1-b --tunnel-through-iap --command 'bash ~/bme/wstate.sh' 2>$null

@@ -1,4 +1,4 @@
-import re, glob, os, numpy as np, pandas as pd
+﻿import re, glob, os, numpy as np, pandas as pd
 from scipy.stats import wilcoxon
 def kv(line): return dict(x.split('=', 1) for x in line.split(',')[1:] if '=' in x)
 rows = []
@@ -6,6 +6,7 @@ for f in glob.glob('checks/vm/fewbound_*/results/*/*.out'):
     L = {l.split(',')[0]: l for l in open(f, errors='ignore').read().splitlines() if re.match(r'^(RESULT|BOUNDAUDIT),', l)}
     if 'RESULT' not in L: print('NO RESULT', f); continue
     p = L['RESULT'].split(','); r = kv(L['RESULT']); a = kv(L.get('BOUNDAUDIT', 'X'))
+    if p[2] == 'ARF' and 'fewbound_fix' not in f.replace('\\', '/'): continue  # ARF FewBound: final build (cc11) only
     tag = p[1]; pct = int(re.search(r'FewBound(\d+)', tag).group(1))
     rows.append(dict(tag=tag, s=tag.split('_')[0], learner=p[2], method='FewBound', pct=pct, seed=int(p[5]), trees=int(p[4]),
                      auc=float(r['auc']), gmean=float(r['gmean']), peakMB=float(r['peakMB']), learn_s=float(r['learn_s']),

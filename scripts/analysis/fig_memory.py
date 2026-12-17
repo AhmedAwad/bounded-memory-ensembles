@@ -1,5 +1,5 @@
-# Figure draft: true model size / budget over the stream, ARF on Electricity, seed 1009, budgets 50/25/10%.
-# Ours from the fixed-build stage (grid_rerun_fix_vm2), the rest from grid_arf_s1009. bytes = true size at each checkpoint (every 250).
+﻿# Figure draft: true model size / budget over the stream, ARF on Electricity, seed 1009, budgets 50/25/10%.
+# Ours from the final-build stage (grid_fix_arf_vm2, cc11), the rest from grid_arf_s1009. bytes = true size at each checkpoint (every 250).
 import glob, pandas as pd, matplotlib.pyplot as plt, matplotlib as mpl
 mpl.rcParams.update({'font.size': 8, 'axes.spines.top': False, 'axes.spines.right': False, 'axes.linewidth': .6,
                      'xtick.major.width': .6, 'ytick.major.width': .6, 'pdf.fonttype': 42})
@@ -13,7 +13,7 @@ for ax, pct in zip(axs, [50, 25, 10]):
     ax.axhspan(1, YMAX, color='#f6f6f6', zorder=0); ax.axhline(1, color='#1f1f1f', lw=.8, zorder=1)
     for m, lab, c, ls in M:
         tag = f'{S}_ARF_{m}_s{SEED}' if m == 'MOA' else f'{S}_ARF_{m}{pct}_s{SEED}'
-        d = run('grid_rerun_fix_vm2' if m == 'Bound' else f'grid_arf_s{SEED}', tag)
+        d = run('grid_fix_arf_vm2' if m == 'Bound' else f'grid_arf_s{SEED}', tag)
         r = d.bytes / budget[pct]
         if m == 'MOA':
             ax.text(45.5, YMAX * .97, f'stock: up to {r.max():.0f}x the budget', ha='right', va='top', fontsize=6.8, color='#5c5c5c')
