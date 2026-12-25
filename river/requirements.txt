@@ -1,0 +1,4 @@
+river==0.27.0
+numpy==2.5.5
+scipy==1.18.1
+psutil==7.2.2

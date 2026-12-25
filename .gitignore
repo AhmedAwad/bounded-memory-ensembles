@@ -12,3 +12,45 @@ smoke_abl/
 *.csv
 legacy/
 figures/
+
+# working folders of the development (prototypes, test outputs, Python environments); the final River code is in river/
+proto/
+scratch_dbg/
+# the earlier draft of the paper
+paper-draft_eswa_17dec/
+# LaTeX build files
+paper-draft/*.aux
+paper-draft/*.bbl
+paper-draft/*.blg
+paper-draft/*.fdb_latexmk
+paper-draft/*.fls
+paper-draft/*.out
+paper-draft/*.synctex.gz
+# scripts that watch the cloud machines from the author's computer (machine and account names)
+vm/**/watch*.ps1
+*.ps1.bak
+# stream files copied into upload bundles
+*.arff
+vm/grid_watch.ps1
+# the paper's source and working notes are not part of the repository
+paper-draft/
+brief_moa_clustering_regression.md
+# lists and scripts of superseded builds
+vm/vm1_bb1/
+vm/vm1_cc12/
+scripts/analysis/bb2_peek.py
+scripts/analysis/cc12_bag.py
+scripts/analysis/fig_bb2_compare.py
+scripts/analysis/fig_bb2_variants.py
+scripts/analysis/fig_failure.py
+scripts/analysis/gmean_parts.py
+scripts/analysis/margin.py
+scripts/analysis/ozabag_laptop.py
+scripts/analysis/paper_tables.py
+scripts/analysis/river_grid_peek.py
+scripts/analysis/rope_all_methods.py
+scripts/analysis/rope_fewbound.py
+scripts/analysis/storage_breakdown.py
+# the repository holds the code of the method only: analysis scripts and the run material of the experiments stay local
+scripts/
+vm/

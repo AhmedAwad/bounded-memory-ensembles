@@ -1,0 +1,1860 @@
+# name stream learner trees seed arguments   (budget in bytes; no --policies = reserved wake)
+A_ARF_base_10_s1009 amazon-employee ARF 10 1009 --block 1 --budget 25660583 --every 819 --policies EmptyWakeCost
+A_ARF_base_10_s2027 amazon-employee ARF 10 2027 --block 1 --budget 25902130 --every 819 --policies EmptyWakeCost
+A_ARF_base_10_s3061 amazon-employee ARF 10 3061 --block 1 --budget 22917105 --every 819 --policies EmptyWakeCost
+A_ARF_base_10_s4079 amazon-employee ARF 10 4079 --block 1 --budget 26175506 --every 819 --policies EmptyWakeCost
+A_ARF_base_10_s5099 amazon-employee ARF 10 5099 --block 1 --budget 22395259 --every 819 --policies EmptyWakeCost
+A_ARF_base_25_s1009 amazon-employee ARF 10 1009 --block 1 --budget 64151458 --every 819 --policies EmptyWakeCost
+A_ARF_base_25_s2027 amazon-employee ARF 10 2027 --block 1 --budget 64755326 --every 819 --policies EmptyWakeCost
+A_ARF_base_25_s3061 amazon-employee ARF 10 3061 --block 1 --budget 57292763 --every 819 --policies EmptyWakeCost
+A_ARF_base_25_s4079 amazon-employee ARF 10 4079 --block 1 --budget 65438767 --every 819 --policies EmptyWakeCost
+A_ARF_base_25_s5099 amazon-employee ARF 10 5099 --block 1 --budget 55988149 --every 819 --policies EmptyWakeCost
+A_ARF_base_50_s1009 amazon-employee ARF 10 1009 --block 1 --budget 128302917 --every 819 --policies EmptyWakeCost
+A_ARF_base_50_s2027 amazon-employee ARF 10 2027 --block 1 --budget 129510652 --every 819 --policies EmptyWakeCost
+A_ARF_base_50_s3061 amazon-employee ARF 10 3061 --block 1 --budget 114585526 --every 819 --policies EmptyWakeCost
+A_ARF_base_50_s4079 amazon-employee ARF 10 4079 --block 1 --budget 130877534 --every 819 --policies EmptyWakeCost
+A_ARF_base_50_s5099 amazon-employee ARF 10 5099 --block 1 --budget 111976298 --every 819 --policies EmptyWakeCost
+A_ARF_both_10_s1009 amazon-employee ARF 10 1009 --block 1 --budget 25660583 --every 819 --policies AdmitAboveLastFrozen
+A_ARF_both_10_s2027 amazon-employee ARF 10 2027 --block 1 --budget 25902130 --every 819 --policies AdmitAboveLastFrozen
+A_ARF_both_10_s3061 amazon-employee ARF 10 3061 --block 1 --budget 22917105 --every 819 --policies AdmitAboveLastFrozen
+A_ARF_both_10_s4079 amazon-employee ARF 10 4079 --block 1 --budget 26175506 --every 819 --policies AdmitAboveLastFrozen
+A_ARF_both_10_s5099 amazon-employee ARF 10 5099 --block 1 --budget 22395259 --every 819 --policies AdmitAboveLastFrozen
+A_ARF_both_25_s1009 amazon-employee ARF 10 1009 --block 1 --budget 64151458 --every 819 --policies AdmitAboveLastFrozen
+A_ARF_both_25_s2027 amazon-employee ARF 10 2027 --block 1 --budget 64755326 --every 819 --policies AdmitAboveLastFrozen
+A_ARF_both_25_s3061 amazon-employee ARF 10 3061 --block 1 --budget 57292763 --every 819 --policies AdmitAboveLastFrozen
+A_ARF_both_25_s4079 amazon-employee ARF 10 4079 --block 1 --budget 65438767 --every 819 --policies AdmitAboveLastFrozen
+A_ARF_both_25_s5099 amazon-employee ARF 10 5099 --block 1 --budget 55988149 --every 819 --policies AdmitAboveLastFrozen
+A_ARF_both_50_s1009 amazon-employee ARF 10 1009 --block 1 --budget 128302917 --every 819 --policies AdmitAboveLastFrozen
+A_ARF_both_50_s2027 amazon-employee ARF 10 2027 --block 1 --budget 129510652 --every 819 --policies AdmitAboveLastFrozen
+A_ARF_both_50_s3061 amazon-employee ARF 10 3061 --block 1 --budget 114585526 --every 819 --policies AdmitAboveLastFrozen
+A_ARF_both_50_s4079 amazon-employee ARF 10 4079 --block 1 --budget 130877534 --every 819 --policies AdmitAboveLastFrozen
+A_ARF_both_50_s5099 amazon-employee ARF 10 5099 --block 1 --budget 111976298 --every 819 --policies AdmitAboveLastFrozen
+A_ARF_idea1_10_s1009 amazon-employee ARF 10 1009 --block 1 --budget 25660583 --every 819
+A_ARF_idea1_10_s2027 amazon-employee ARF 10 2027 --block 1 --budget 25902130 --every 819
+A_ARF_idea1_10_s3061 amazon-employee ARF 10 3061 --block 1 --budget 22917105 --every 819
+A_ARF_idea1_10_s4079 amazon-employee ARF 10 4079 --block 1 --budget 26175506 --every 819
+A_ARF_idea1_10_s5099 amazon-employee ARF 10 5099 --block 1 --budget 22395259 --every 819
+A_ARF_idea1_25_s1009 amazon-employee ARF 10 1009 --block 1 --budget 64151458 --every 819
+A_ARF_idea1_25_s2027 amazon-employee ARF 10 2027 --block 1 --budget 64755326 --every 819
+A_ARF_idea1_25_s3061 amazon-employee ARF 10 3061 --block 1 --budget 57292763 --every 819
+A_ARF_idea1_25_s4079 amazon-employee ARF 10 4079 --block 1 --budget 65438767 --every 819
+A_ARF_idea1_25_s5099 amazon-employee ARF 10 5099 --block 1 --budget 55988149 --every 819
+A_ARF_idea1_50_s1009 amazon-employee ARF 10 1009 --block 1 --budget 128302917 --every 819
+A_ARF_idea1_50_s2027 amazon-employee ARF 10 2027 --block 1 --budget 129510652 --every 819
+A_ARF_idea1_50_s3061 amazon-employee ARF 10 3061 --block 1 --budget 114585526 --every 819
+A_ARF_idea1_50_s4079 amazon-employee ARF 10 4079 --block 1 --budget 130877534 --every 819
+A_ARF_idea1_50_s5099 amazon-employee ARF 10 5099 --block 1 --budget 111976298 --every 819
+A_ARF_idea2_10_s1009 amazon-employee ARF 10 1009 --block 1 --budget 25660583 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_ARF_idea2_10_s2027 amazon-employee ARF 10 2027 --block 1 --budget 25902130 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_ARF_idea2_10_s3061 amazon-employee ARF 10 3061 --block 1 --budget 22917105 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_ARF_idea2_10_s4079 amazon-employee ARF 10 4079 --block 1 --budget 26175506 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_ARF_idea2_10_s5099 amazon-employee ARF 10 5099 --block 1 --budget 22395259 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_ARF_idea2_25_s1009 amazon-employee ARF 10 1009 --block 1 --budget 64151458 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_ARF_idea2_25_s2027 amazon-employee ARF 10 2027 --block 1 --budget 64755326 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_ARF_idea2_25_s3061 amazon-employee ARF 10 3061 --block 1 --budget 57292763 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_ARF_idea2_25_s4079 amazon-employee ARF 10 4079 --block 1 --budget 65438767 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_ARF_idea2_25_s5099 amazon-employee ARF 10 5099 --block 1 --budget 55988149 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_ARF_idea2_50_s1009 amazon-employee ARF 10 1009 --block 1 --budget 128302917 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_ARF_idea2_50_s2027 amazon-employee ARF 10 2027 --block 1 --budget 129510652 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_ARF_idea2_50_s3061 amazon-employee ARF 10 3061 --block 1 --budget 114585526 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_ARF_idea2_50_s4079 amazon-employee ARF 10 4079 --block 1 --budget 130877534 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_ARF_idea2_50_s5099 amazon-employee ARF 10 5099 --block 1 --budget 111976298 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_ARF_none_s1009 amazon-employee ARF 10 1009 --block 1 --every 819
+A_ARF_none_s2027 amazon-employee ARF 10 2027 --block 1 --every 819
+A_ARF_none_s3061 amazon-employee ARF 10 3061 --block 1 --every 819
+A_ARF_none_s4079 amazon-employee ARF 10 4079 --block 1 --every 819
+A_ARF_none_s5099 amazon-employee ARF 10 5099 --block 1 --every 819
+A_BAG_base_10_s1009 amazon-employee BAG 10 1009 --block 1 --budget 46377679 --every 819 --policies EmptyWakeCost
+A_BAG_base_10_s2027 amazon-employee BAG 10 2027 --block 1 --budget 46185820 --every 819 --policies EmptyWakeCost
+A_BAG_base_10_s3061 amazon-employee BAG 10 3061 --block 1 --budget 46345633 --every 819 --policies EmptyWakeCost
+A_BAG_base_10_s4079 amazon-employee BAG 10 4079 --block 1 --budget 46404067 --every 819 --policies EmptyWakeCost
+A_BAG_base_10_s5099 amazon-employee BAG 10 5099 --block 1 --budget 46217589 --every 819 --policies EmptyWakeCost
+A_BAG_base_25_s1009 amazon-employee BAG 10 1009 --block 1 --budget 115944199 --every 819 --policies EmptyWakeCost
+A_BAG_base_25_s2027 amazon-employee BAG 10 2027 --block 1 --budget 115464550 --every 819 --policies EmptyWakeCost
+A_BAG_base_25_s3061 amazon-employee BAG 10 3061 --block 1 --budget 115864084 --every 819 --policies EmptyWakeCost
+A_BAG_base_25_s4079 amazon-employee BAG 10 4079 --block 1 --budget 116010169 --every 819 --policies EmptyWakeCost
+A_BAG_base_25_s5099 amazon-employee BAG 10 5099 --block 1 --budget 115543973 --every 819 --policies EmptyWakeCost
+A_BAG_base_50_s1009 amazon-employee BAG 10 1009 --block 1 --budget 231888399 --every 819 --policies EmptyWakeCost
+A_BAG_base_50_s2027 amazon-employee BAG 10 2027 --block 1 --budget 230929100 --every 819 --policies EmptyWakeCost
+A_BAG_base_50_s3061 amazon-employee BAG 10 3061 --block 1 --budget 231728168 --every 819 --policies EmptyWakeCost
+A_BAG_base_50_s4079 amazon-employee BAG 10 4079 --block 1 --budget 232020339 --every 819 --policies EmptyWakeCost
+A_BAG_base_50_s5099 amazon-employee BAG 10 5099 --block 1 --budget 231087947 --every 819 --policies EmptyWakeCost
+A_BAG_both_10_s1009 amazon-employee BAG 10 1009 --block 1 --budget 46377679 --every 819 --policies AdmitAboveLastFrozen
+A_BAG_both_10_s2027 amazon-employee BAG 10 2027 --block 1 --budget 46185820 --every 819 --policies AdmitAboveLastFrozen
+A_BAG_both_10_s3061 amazon-employee BAG 10 3061 --block 1 --budget 46345633 --every 819 --policies AdmitAboveLastFrozen
+A_BAG_both_10_s4079 amazon-employee BAG 10 4079 --block 1 --budget 46404067 --every 819 --policies AdmitAboveLastFrozen
+A_BAG_both_10_s5099 amazon-employee BAG 10 5099 --block 1 --budget 46217589 --every 819 --policies AdmitAboveLastFrozen
+A_BAG_both_25_s1009 amazon-employee BAG 10 1009 --block 1 --budget 115944199 --every 819 --policies AdmitAboveLastFrozen
+A_BAG_both_25_s2027 amazon-employee BAG 10 2027 --block 1 --budget 115464550 --every 819 --policies AdmitAboveLastFrozen
+A_BAG_both_25_s3061 amazon-employee BAG 10 3061 --block 1 --budget 115864084 --every 819 --policies AdmitAboveLastFrozen
+A_BAG_both_25_s4079 amazon-employee BAG 10 4079 --block 1 --budget 116010169 --every 819 --policies AdmitAboveLastFrozen
+A_BAG_both_25_s5099 amazon-employee BAG 10 5099 --block 1 --budget 115543973 --every 819 --policies AdmitAboveLastFrozen
+A_BAG_both_50_s1009 amazon-employee BAG 10 1009 --block 1 --budget 231888399 --every 819 --policies AdmitAboveLastFrozen
+A_BAG_both_50_s2027 amazon-employee BAG 10 2027 --block 1 --budget 230929100 --every 819 --policies AdmitAboveLastFrozen
+A_BAG_both_50_s3061 amazon-employee BAG 10 3061 --block 1 --budget 231728168 --every 819 --policies AdmitAboveLastFrozen
+A_BAG_both_50_s4079 amazon-employee BAG 10 4079 --block 1 --budget 232020339 --every 819 --policies AdmitAboveLastFrozen
+A_BAG_both_50_s5099 amazon-employee BAG 10 5099 --block 1 --budget 231087947 --every 819 --policies AdmitAboveLastFrozen
+A_BAG_idea1_10_s1009 amazon-employee BAG 10 1009 --block 1 --budget 46377679 --every 819
+A_BAG_idea1_10_s2027 amazon-employee BAG 10 2027 --block 1 --budget 46185820 --every 819
+A_BAG_idea1_10_s3061 amazon-employee BAG 10 3061 --block 1 --budget 46345633 --every 819
+A_BAG_idea1_10_s4079 amazon-employee BAG 10 4079 --block 1 --budget 46404067 --every 819
+A_BAG_idea1_10_s5099 amazon-employee BAG 10 5099 --block 1 --budget 46217589 --every 819
+A_BAG_idea1_25_s1009 amazon-employee BAG 10 1009 --block 1 --budget 115944199 --every 819
+A_BAG_idea1_25_s2027 amazon-employee BAG 10 2027 --block 1 --budget 115464550 --every 819
+A_BAG_idea1_25_s3061 amazon-employee BAG 10 3061 --block 1 --budget 115864084 --every 819
+A_BAG_idea1_25_s4079 amazon-employee BAG 10 4079 --block 1 --budget 116010169 --every 819
+A_BAG_idea1_25_s5099 amazon-employee BAG 10 5099 --block 1 --budget 115543973 --every 819
+A_BAG_idea1_50_s1009 amazon-employee BAG 10 1009 --block 1 --budget 231888399 --every 819
+A_BAG_idea1_50_s2027 amazon-employee BAG 10 2027 --block 1 --budget 230929100 --every 819
+A_BAG_idea1_50_s3061 amazon-employee BAG 10 3061 --block 1 --budget 231728168 --every 819
+A_BAG_idea1_50_s4079 amazon-employee BAG 10 4079 --block 1 --budget 232020339 --every 819
+A_BAG_idea1_50_s5099 amazon-employee BAG 10 5099 --block 1 --budget 231087947 --every 819
+A_BAG_idea2_10_s1009 amazon-employee BAG 10 1009 --block 1 --budget 46377679 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_BAG_idea2_10_s2027 amazon-employee BAG 10 2027 --block 1 --budget 46185820 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_BAG_idea2_10_s3061 amazon-employee BAG 10 3061 --block 1 --budget 46345633 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_BAG_idea2_10_s4079 amazon-employee BAG 10 4079 --block 1 --budget 46404067 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_BAG_idea2_10_s5099 amazon-employee BAG 10 5099 --block 1 --budget 46217589 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_BAG_idea2_25_s1009 amazon-employee BAG 10 1009 --block 1 --budget 115944199 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_BAG_idea2_25_s2027 amazon-employee BAG 10 2027 --block 1 --budget 115464550 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_BAG_idea2_25_s3061 amazon-employee BAG 10 3061 --block 1 --budget 115864084 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_BAG_idea2_25_s4079 amazon-employee BAG 10 4079 --block 1 --budget 116010169 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_BAG_idea2_25_s5099 amazon-employee BAG 10 5099 --block 1 --budget 115543973 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_BAG_idea2_50_s1009 amazon-employee BAG 10 1009 --block 1 --budget 231888399 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_BAG_idea2_50_s2027 amazon-employee BAG 10 2027 --block 1 --budget 230929100 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_BAG_idea2_50_s3061 amazon-employee BAG 10 3061 --block 1 --budget 231728168 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_BAG_idea2_50_s4079 amazon-employee BAG 10 4079 --block 1 --budget 232020339 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_BAG_idea2_50_s5099 amazon-employee BAG 10 5099 --block 1 --budget 231087947 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_BAG_none_s1009 amazon-employee BAG 10 1009 --block 1 --every 819
+A_BAG_none_s2027 amazon-employee BAG 10 2027 --block 1 --every 819
+A_BAG_none_s3061 amazon-employee BAG 10 3061 --block 1 --every 819
+A_BAG_none_s4079 amazon-employee BAG 10 4079 --block 1 --every 819
+A_BAG_none_s5099 amazon-employee BAG 10 5099 --block 1 --every 819
+A_HT_base_10_s1009 amazon-employee HT 1 1009 --block 1 --budget 6502801 --every 819 --policies EmptyWakeCost
+A_HT_base_25_s1009 amazon-employee HT 1 1009 --block 1 --budget 16257003 --every 819 --policies EmptyWakeCost
+A_HT_base_50_s1009 amazon-employee HT 1 1009 --block 1 --budget 32514006 --every 819 --policies EmptyWakeCost
+A_HT_both_10_s1009 amazon-employee HT 1 1009 --block 1 --budget 6502801 --every 819 --policies AdmitAboveLastFrozen
+A_HT_both_25_s1009 amazon-employee HT 1 1009 --block 1 --budget 16257003 --every 819 --policies AdmitAboveLastFrozen
+A_HT_both_50_s1009 amazon-employee HT 1 1009 --block 1 --budget 32514006 --every 819 --policies AdmitAboveLastFrozen
+A_HT_idea1_10_s1009 amazon-employee HT 1 1009 --block 1 --budget 6502801 --every 819
+A_HT_idea1_25_s1009 amazon-employee HT 1 1009 --block 1 --budget 16257003 --every 819
+A_HT_idea1_50_s1009 amazon-employee HT 1 1009 --block 1 --budget 32514006 --every 819
+A_HT_idea2_10_s1009 amazon-employee HT 1 1009 --block 1 --budget 6502801 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_HT_idea2_25_s1009 amazon-employee HT 1 1009 --block 1 --budget 16257003 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_HT_idea2_50_s1009 amazon-employee HT 1 1009 --block 1 --budget 32514006 --every 819 --policies EmptyWakeCost,AdmitAboveLastFrozen
+A_HT_none_s1009 amazon-employee HT 1 1009 --block 1 --every 819
+C_ARF_base_10_s1009 creditcard ARF 10 1009 --block 1 --budget 149769 --every 7120 --policies EmptyWakeCost
+C_ARF_base_10_s2027 creditcard ARF 10 2027 --block 1 --budget 230258 --every 7120 --policies EmptyWakeCost
+C_ARF_base_10_s3061 creditcard ARF 10 3061 --block 1 --budget 188972 --every 7120 --policies EmptyWakeCost
+C_ARF_base_10_s4079 creditcard ARF 10 4079 --block 1 --budget 204697 --every 7120 --policies EmptyWakeCost
+C_ARF_base_10_s5099 creditcard ARF 10 5099 --block 1 --budget 162164 --every 7120 --policies EmptyWakeCost
+C_ARF_base_25_s1009 creditcard ARF 10 1009 --block 1 --budget 374424 --every 7120 --policies EmptyWakeCost
+C_ARF_base_25_s2027 creditcard ARF 10 2027 --block 1 --budget 575645 --every 7120 --policies EmptyWakeCost
+C_ARF_base_25_s3061 creditcard ARF 10 3061 --block 1 --budget 472431 --every 7120 --policies EmptyWakeCost
+C_ARF_base_25_s4079 creditcard ARF 10 4079 --block 1 --budget 511743 --every 7120 --policies EmptyWakeCost
+C_ARF_base_25_s5099 creditcard ARF 10 5099 --block 1 --budget 405412 --every 7120 --policies EmptyWakeCost
+C_ARF_base_50_s1009 creditcard ARF 10 1009 --block 1 --budget 748849 --every 7120 --policies EmptyWakeCost
+C_ARF_base_50_s2027 creditcard ARF 10 2027 --block 1 --budget 1151291 --every 7120 --policies EmptyWakeCost
+C_ARF_base_50_s3061 creditcard ARF 10 3061 --block 1 --budget 944862 --every 7120 --policies EmptyWakeCost
+C_ARF_base_50_s4079 creditcard ARF 10 4079 --block 1 --budget 1023486 --every 7120 --policies EmptyWakeCost
+C_ARF_base_50_s5099 creditcard ARF 10 5099 --block 1 --budget 810824 --every 7120 --policies EmptyWakeCost
+C_ARF_both_10_s1009 creditcard ARF 10 1009 --block 1 --budget 149769 --every 7120 --policies AdmitAboveLastFrozen
+C_ARF_both_10_s2027 creditcard ARF 10 2027 --block 1 --budget 230258 --every 7120 --policies AdmitAboveLastFrozen
+C_ARF_both_10_s3061 creditcard ARF 10 3061 --block 1 --budget 188972 --every 7120 --policies AdmitAboveLastFrozen
+C_ARF_both_10_s4079 creditcard ARF 10 4079 --block 1 --budget 204697 --every 7120 --policies AdmitAboveLastFrozen
+C_ARF_both_10_s5099 creditcard ARF 10 5099 --block 1 --budget 162164 --every 7120 --policies AdmitAboveLastFrozen
+C_ARF_both_25_s1009 creditcard ARF 10 1009 --block 1 --budget 374424 --every 7120 --policies AdmitAboveLastFrozen
+C_ARF_both_25_s2027 creditcard ARF 10 2027 --block 1 --budget 575645 --every 7120 --policies AdmitAboveLastFrozen
+C_ARF_both_25_s3061 creditcard ARF 10 3061 --block 1 --budget 472431 --every 7120 --policies AdmitAboveLastFrozen
+C_ARF_both_25_s4079 creditcard ARF 10 4079 --block 1 --budget 511743 --every 7120 --policies AdmitAboveLastFrozen
+C_ARF_both_25_s5099 creditcard ARF 10 5099 --block 1 --budget 405412 --every 7120 --policies AdmitAboveLastFrozen
+C_ARF_both_50_s1009 creditcard ARF 10 1009 --block 1 --budget 748849 --every 7120 --policies AdmitAboveLastFrozen
+C_ARF_both_50_s2027 creditcard ARF 10 2027 --block 1 --budget 1151291 --every 7120 --policies AdmitAboveLastFrozen
+C_ARF_both_50_s3061 creditcard ARF 10 3061 --block 1 --budget 944862 --every 7120 --policies AdmitAboveLastFrozen
+C_ARF_both_50_s4079 creditcard ARF 10 4079 --block 1 --budget 1023486 --every 7120 --policies AdmitAboveLastFrozen
+C_ARF_both_50_s5099 creditcard ARF 10 5099 --block 1 --budget 810824 --every 7120 --policies AdmitAboveLastFrozen
+C_ARF_idea1_10_s1009 creditcard ARF 10 1009 --block 1 --budget 149769 --every 7120
+C_ARF_idea1_10_s2027 creditcard ARF 10 2027 --block 1 --budget 230258 --every 7120
+C_ARF_idea1_10_s3061 creditcard ARF 10 3061 --block 1 --budget 188972 --every 7120
+C_ARF_idea1_10_s4079 creditcard ARF 10 4079 --block 1 --budget 204697 --every 7120
+C_ARF_idea1_10_s5099 creditcard ARF 10 5099 --block 1 --budget 162164 --every 7120
+C_ARF_idea1_25_s1009 creditcard ARF 10 1009 --block 1 --budget 374424 --every 7120
+C_ARF_idea1_25_s2027 creditcard ARF 10 2027 --block 1 --budget 575645 --every 7120
+C_ARF_idea1_25_s3061 creditcard ARF 10 3061 --block 1 --budget 472431 --every 7120
+C_ARF_idea1_25_s4079 creditcard ARF 10 4079 --block 1 --budget 511743 --every 7120
+C_ARF_idea1_25_s5099 creditcard ARF 10 5099 --block 1 --budget 405412 --every 7120
+C_ARF_idea1_50_s1009 creditcard ARF 10 1009 --block 1 --budget 748849 --every 7120
+C_ARF_idea1_50_s2027 creditcard ARF 10 2027 --block 1 --budget 1151291 --every 7120
+C_ARF_idea1_50_s3061 creditcard ARF 10 3061 --block 1 --budget 944862 --every 7120
+C_ARF_idea1_50_s4079 creditcard ARF 10 4079 --block 1 --budget 1023486 --every 7120
+C_ARF_idea1_50_s5099 creditcard ARF 10 5099 --block 1 --budget 810824 --every 7120
+C_ARF_idea2_10_s1009 creditcard ARF 10 1009 --block 1 --budget 149769 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_ARF_idea2_10_s2027 creditcard ARF 10 2027 --block 1 --budget 230258 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_ARF_idea2_10_s3061 creditcard ARF 10 3061 --block 1 --budget 188972 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_ARF_idea2_10_s4079 creditcard ARF 10 4079 --block 1 --budget 204697 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_ARF_idea2_10_s5099 creditcard ARF 10 5099 --block 1 --budget 162164 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_ARF_idea2_25_s1009 creditcard ARF 10 1009 --block 1 --budget 374424 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_ARF_idea2_25_s2027 creditcard ARF 10 2027 --block 1 --budget 575645 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_ARF_idea2_25_s3061 creditcard ARF 10 3061 --block 1 --budget 472431 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_ARF_idea2_25_s4079 creditcard ARF 10 4079 --block 1 --budget 511743 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_ARF_idea2_25_s5099 creditcard ARF 10 5099 --block 1 --budget 405412 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_ARF_idea2_50_s1009 creditcard ARF 10 1009 --block 1 --budget 748849 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_ARF_idea2_50_s2027 creditcard ARF 10 2027 --block 1 --budget 1151291 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_ARF_idea2_50_s3061 creditcard ARF 10 3061 --block 1 --budget 944862 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_ARF_idea2_50_s4079 creditcard ARF 10 4079 --block 1 --budget 1023486 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_ARF_idea2_50_s5099 creditcard ARF 10 5099 --block 1 --budget 810824 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_ARF_none_s1009 creditcard ARF 10 1009 --block 1 --every 7120
+C_ARF_none_s2027 creditcard ARF 10 2027 --block 1 --every 7120
+C_ARF_none_s3061 creditcard ARF 10 3061 --block 1 --every 7120
+C_ARF_none_s4079 creditcard ARF 10 4079 --block 1 --every 7120
+C_ARF_none_s5099 creditcard ARF 10 5099 --block 1 --every 7120
+C_BAG_base_10_s1009 creditcard BAG 10 1009 --block 1 --budget 175712 --every 7120 --policies EmptyWakeCost
+C_BAG_base_10_s2027 creditcard BAG 10 2027 --block 1 --budget 157847 --every 7120 --policies EmptyWakeCost
+C_BAG_base_10_s3061 creditcard BAG 10 3061 --block 1 --budget 157910 --every 7120 --policies EmptyWakeCost
+C_BAG_base_10_s4079 creditcard BAG 10 4079 --block 1 --budget 175690 --every 7120 --policies EmptyWakeCost
+C_BAG_base_10_s5099 creditcard BAG 10 5099 --block 1 --budget 193696 --every 7120 --policies EmptyWakeCost
+C_BAG_base_25_s1009 creditcard BAG 10 1009 --block 1 --budget 439280 --every 7120 --policies EmptyWakeCost
+C_BAG_base_25_s2027 creditcard BAG 10 2027 --block 1 --budget 394619 --every 7120 --policies EmptyWakeCost
+C_BAG_base_25_s3061 creditcard BAG 10 3061 --block 1 --budget 394775 --every 7120 --policies EmptyWakeCost
+C_BAG_base_25_s4079 creditcard BAG 10 4079 --block 1 --budget 439226 --every 7120 --policies EmptyWakeCost
+C_BAG_base_25_s5099 creditcard BAG 10 5099 --block 1 --budget 484241 --every 7120 --policies EmptyWakeCost
+C_BAG_base_50_s1009 creditcard BAG 10 1009 --block 1 --budget 878560 --every 7120 --policies EmptyWakeCost
+C_BAG_base_50_s2027 creditcard BAG 10 2027 --block 1 --budget 789238 --every 7120 --policies EmptyWakeCost
+C_BAG_base_50_s3061 creditcard BAG 10 3061 --block 1 --budget 789550 --every 7120 --policies EmptyWakeCost
+C_BAG_base_50_s4079 creditcard BAG 10 4079 --block 1 --budget 878452 --every 7120 --policies EmptyWakeCost
+C_BAG_base_50_s5099 creditcard BAG 10 5099 --block 1 --budget 968482 --every 7120 --policies EmptyWakeCost
+C_BAG_both_10_s1009 creditcard BAG 10 1009 --block 1 --budget 175712 --every 7120 --policies AdmitAboveLastFrozen
+C_BAG_both_10_s2027 creditcard BAG 10 2027 --block 1 --budget 157847 --every 7120 --policies AdmitAboveLastFrozen
+C_BAG_both_10_s3061 creditcard BAG 10 3061 --block 1 --budget 157910 --every 7120 --policies AdmitAboveLastFrozen
+C_BAG_both_10_s4079 creditcard BAG 10 4079 --block 1 --budget 175690 --every 7120 --policies AdmitAboveLastFrozen
+C_BAG_both_10_s5099 creditcard BAG 10 5099 --block 1 --budget 193696 --every 7120 --policies AdmitAboveLastFrozen
+C_BAG_both_25_s1009 creditcard BAG 10 1009 --block 1 --budget 439280 --every 7120 --policies AdmitAboveLastFrozen
+C_BAG_both_25_s2027 creditcard BAG 10 2027 --block 1 --budget 394619 --every 7120 --policies AdmitAboveLastFrozen
+C_BAG_both_25_s3061 creditcard BAG 10 3061 --block 1 --budget 394775 --every 7120 --policies AdmitAboveLastFrozen
+C_BAG_both_25_s4079 creditcard BAG 10 4079 --block 1 --budget 439226 --every 7120 --policies AdmitAboveLastFrozen
+C_BAG_both_25_s5099 creditcard BAG 10 5099 --block 1 --budget 484241 --every 7120 --policies AdmitAboveLastFrozen
+C_BAG_both_50_s1009 creditcard BAG 10 1009 --block 1 --budget 878560 --every 7120 --policies AdmitAboveLastFrozen
+C_BAG_both_50_s2027 creditcard BAG 10 2027 --block 1 --budget 789238 --every 7120 --policies AdmitAboveLastFrozen
+C_BAG_both_50_s3061 creditcard BAG 10 3061 --block 1 --budget 789550 --every 7120 --policies AdmitAboveLastFrozen
+C_BAG_both_50_s4079 creditcard BAG 10 4079 --block 1 --budget 878452 --every 7120 --policies AdmitAboveLastFrozen
+C_BAG_both_50_s5099 creditcard BAG 10 5099 --block 1 --budget 968482 --every 7120 --policies AdmitAboveLastFrozen
+C_BAG_idea1_10_s1009 creditcard BAG 10 1009 --block 1 --budget 175712 --every 7120
+C_BAG_idea1_10_s2027 creditcard BAG 10 2027 --block 1 --budget 157847 --every 7120
+C_BAG_idea1_10_s3061 creditcard BAG 10 3061 --block 1 --budget 157910 --every 7120
+C_BAG_idea1_10_s4079 creditcard BAG 10 4079 --block 1 --budget 175690 --every 7120
+C_BAG_idea1_10_s5099 creditcard BAG 10 5099 --block 1 --budget 193696 --every 7120
+C_BAG_idea1_25_s1009 creditcard BAG 10 1009 --block 1 --budget 439280 --every 7120
+C_BAG_idea1_25_s2027 creditcard BAG 10 2027 --block 1 --budget 394619 --every 7120
+C_BAG_idea1_25_s3061 creditcard BAG 10 3061 --block 1 --budget 394775 --every 7120
+C_BAG_idea1_25_s4079 creditcard BAG 10 4079 --block 1 --budget 439226 --every 7120
+C_BAG_idea1_25_s5099 creditcard BAG 10 5099 --block 1 --budget 484241 --every 7120
+C_BAG_idea1_50_s1009 creditcard BAG 10 1009 --block 1 --budget 878560 --every 7120
+C_BAG_idea1_50_s2027 creditcard BAG 10 2027 --block 1 --budget 789238 --every 7120
+C_BAG_idea1_50_s3061 creditcard BAG 10 3061 --block 1 --budget 789550 --every 7120
+C_BAG_idea1_50_s4079 creditcard BAG 10 4079 --block 1 --budget 878452 --every 7120
+C_BAG_idea1_50_s5099 creditcard BAG 10 5099 --block 1 --budget 968482 --every 7120
+C_BAG_idea2_10_s1009 creditcard BAG 10 1009 --block 1 --budget 175712 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_BAG_idea2_10_s2027 creditcard BAG 10 2027 --block 1 --budget 157847 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_BAG_idea2_10_s3061 creditcard BAG 10 3061 --block 1 --budget 157910 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_BAG_idea2_10_s4079 creditcard BAG 10 4079 --block 1 --budget 175690 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_BAG_idea2_10_s5099 creditcard BAG 10 5099 --block 1 --budget 193696 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_BAG_idea2_25_s1009 creditcard BAG 10 1009 --block 1 --budget 439280 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_BAG_idea2_25_s2027 creditcard BAG 10 2027 --block 1 --budget 394619 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_BAG_idea2_25_s3061 creditcard BAG 10 3061 --block 1 --budget 394775 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_BAG_idea2_25_s4079 creditcard BAG 10 4079 --block 1 --budget 439226 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_BAG_idea2_25_s5099 creditcard BAG 10 5099 --block 1 --budget 484241 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_BAG_idea2_50_s1009 creditcard BAG 10 1009 --block 1 --budget 878560 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_BAG_idea2_50_s2027 creditcard BAG 10 2027 --block 1 --budget 789238 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_BAG_idea2_50_s3061 creditcard BAG 10 3061 --block 1 --budget 789550 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_BAG_idea2_50_s4079 creditcard BAG 10 4079 --block 1 --budget 878452 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_BAG_idea2_50_s5099 creditcard BAG 10 5099 --block 1 --budget 968482 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_BAG_none_s1009 creditcard BAG 10 1009 --block 1 --every 7120
+C_BAG_none_s2027 creditcard BAG 10 2027 --block 1 --every 7120
+C_BAG_none_s3061 creditcard BAG 10 3061 --block 1 --every 7120
+C_BAG_none_s4079 creditcard BAG 10 4079 --block 1 --every 7120
+C_BAG_none_s5099 creditcard BAG 10 5099 --block 1 --every 7120
+C_HT_base_10_s1009 creditcard HT 1 1009 --block 1 --budget 11353 --every 7120 --policies EmptyWakeCost
+C_HT_base_25_s1009 creditcard HT 1 1009 --block 1 --budget 28383 --every 7120 --policies EmptyWakeCost
+C_HT_base_50_s1009 creditcard HT 1 1009 --block 1 --budget 56766 --every 7120 --policies EmptyWakeCost
+C_HT_both_10_s1009 creditcard HT 1 1009 --block 1 --budget 11353 --every 7120 --policies AdmitAboveLastFrozen
+C_HT_both_25_s1009 creditcard HT 1 1009 --block 1 --budget 28383 --every 7120 --policies AdmitAboveLastFrozen
+C_HT_both_50_s1009 creditcard HT 1 1009 --block 1 --budget 56766 --every 7120 --policies AdmitAboveLastFrozen
+C_HT_idea1_10_s1009 creditcard HT 1 1009 --block 1 --budget 11353 --every 7120
+C_HT_idea1_25_s1009 creditcard HT 1 1009 --block 1 --budget 28383 --every 7120
+C_HT_idea1_50_s1009 creditcard HT 1 1009 --block 1 --budget 56766 --every 7120
+C_HT_idea2_10_s1009 creditcard HT 1 1009 --block 1 --budget 11353 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_HT_idea2_25_s1009 creditcard HT 1 1009 --block 1 --budget 28383 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_HT_idea2_50_s1009 creditcard HT 1 1009 --block 1 --budget 56766 --every 7120 --policies EmptyWakeCost,AdmitAboveLastFrozen
+C_HT_none_s1009 creditcard HT 1 1009 --block 1 --every 7120
+E_ARF_base_10_s1009 Elec ARF 10 1009 --block 1 --budget 3383708 --every 1132 --policies EmptyWakeCost
+E_ARF_base_10_s2027 Elec ARF 10 2027 --block 1 --budget 2556217 --every 1132 --policies EmptyWakeCost
+E_ARF_base_10_s3061 Elec ARF 10 3061 --block 1 --budget 2460346 --every 1132 --policies EmptyWakeCost
+E_ARF_base_10_s4079 Elec ARF 10 4079 --block 1 --budget 1986545 --every 1132 --policies EmptyWakeCost
+E_ARF_base_10_s5099 Elec ARF 10 5099 --block 1 --budget 1735898 --every 1132 --policies EmptyWakeCost
+E_ARF_base_25_s1009 Elec ARF 10 1009 --block 1 --budget 8459271 --every 1132 --policies EmptyWakeCost
+E_ARF_base_25_s2027 Elec ARF 10 2027 --block 1 --budget 6390542 --every 1132 --policies EmptyWakeCost
+E_ARF_base_25_s3061 Elec ARF 10 3061 --block 1 --budget 6150865 --every 1132 --policies EmptyWakeCost
+E_ARF_base_25_s4079 Elec ARF 10 4079 --block 1 --budget 4966362 --every 1132 --policies EmptyWakeCost
+E_ARF_base_25_s5099 Elec ARF 10 5099 --block 1 --budget 4339745 --every 1132 --policies EmptyWakeCost
+E_ARF_base_50_s1009 Elec ARF 10 1009 --block 1 --budget 16918542 --every 1132 --policies EmptyWakeCost
+E_ARF_base_50_s2027 Elec ARF 10 2027 --block 1 --budget 12781085 --every 1132 --policies EmptyWakeCost
+E_ARF_base_50_s3061 Elec ARF 10 3061 --block 1 --budget 12301730 --every 1132 --policies EmptyWakeCost
+E_ARF_base_50_s4079 Elec ARF 10 4079 --block 1 --budget 9932725 --every 1132 --policies EmptyWakeCost
+E_ARF_base_50_s5099 Elec ARF 10 5099 --block 1 --budget 8679491 --every 1132 --policies EmptyWakeCost
+E_ARF_both_10_s1009 Elec ARF 10 1009 --block 1 --budget 3383708 --every 1132 --policies AdmitAboveLastFrozen
+E_ARF_both_10_s2027 Elec ARF 10 2027 --block 1 --budget 2556217 --every 1132 --policies AdmitAboveLastFrozen
+E_ARF_both_10_s3061 Elec ARF 10 3061 --block 1 --budget 2460346 --every 1132 --policies AdmitAboveLastFrozen
+E_ARF_both_10_s4079 Elec ARF 10 4079 --block 1 --budget 1986545 --every 1132 --policies AdmitAboveLastFrozen
+E_ARF_both_10_s5099 Elec ARF 10 5099 --block 1 --budget 1735898 --every 1132 --policies AdmitAboveLastFrozen
+E_ARF_both_25_s1009 Elec ARF 10 1009 --block 1 --budget 8459271 --every 1132 --policies AdmitAboveLastFrozen
+E_ARF_both_25_s2027 Elec ARF 10 2027 --block 1 --budget 6390542 --every 1132 --policies AdmitAboveLastFrozen
+E_ARF_both_25_s3061 Elec ARF 10 3061 --block 1 --budget 6150865 --every 1132 --policies AdmitAboveLastFrozen
+E_ARF_both_25_s4079 Elec ARF 10 4079 --block 1 --budget 4966362 --every 1132 --policies AdmitAboveLastFrozen
+E_ARF_both_25_s5099 Elec ARF 10 5099 --block 1 --budget 4339745 --every 1132 --policies AdmitAboveLastFrozen
+E_ARF_both_50_s1009 Elec ARF 10 1009 --block 1 --budget 16918542 --every 1132 --policies AdmitAboveLastFrozen
+E_ARF_both_50_s2027 Elec ARF 10 2027 --block 1 --budget 12781085 --every 1132 --policies AdmitAboveLastFrozen
+E_ARF_both_50_s3061 Elec ARF 10 3061 --block 1 --budget 12301730 --every 1132 --policies AdmitAboveLastFrozen
+E_ARF_both_50_s4079 Elec ARF 10 4079 --block 1 --budget 9932725 --every 1132 --policies AdmitAboveLastFrozen
+E_ARF_both_50_s5099 Elec ARF 10 5099 --block 1 --budget 8679491 --every 1132 --policies AdmitAboveLastFrozen
+E_ARF_idea1_10_s1009 Elec ARF 10 1009 --block 1 --budget 3383708 --every 1132
+E_ARF_idea1_10_s2027 Elec ARF 10 2027 --block 1 --budget 2556217 --every 1132
+E_ARF_idea1_10_s3061 Elec ARF 10 3061 --block 1 --budget 2460346 --every 1132
+E_ARF_idea1_10_s4079 Elec ARF 10 4079 --block 1 --budget 1986545 --every 1132
+E_ARF_idea1_10_s5099 Elec ARF 10 5099 --block 1 --budget 1735898 --every 1132
+E_ARF_idea1_25_s1009 Elec ARF 10 1009 --block 1 --budget 8459271 --every 1132
+E_ARF_idea1_25_s2027 Elec ARF 10 2027 --block 1 --budget 6390542 --every 1132
+E_ARF_idea1_25_s3061 Elec ARF 10 3061 --block 1 --budget 6150865 --every 1132
+E_ARF_idea1_25_s4079 Elec ARF 10 4079 --block 1 --budget 4966362 --every 1132
+E_ARF_idea1_25_s5099 Elec ARF 10 5099 --block 1 --budget 4339745 --every 1132
+E_ARF_idea1_50_s1009 Elec ARF 10 1009 --block 1 --budget 16918542 --every 1132
+E_ARF_idea1_50_s2027 Elec ARF 10 2027 --block 1 --budget 12781085 --every 1132
+E_ARF_idea1_50_s3061 Elec ARF 10 3061 --block 1 --budget 12301730 --every 1132
+E_ARF_idea1_50_s4079 Elec ARF 10 4079 --block 1 --budget 9932725 --every 1132
+E_ARF_idea1_50_s5099 Elec ARF 10 5099 --block 1 --budget 8679491 --every 1132
+E_ARF_idea2_10_s1009 Elec ARF 10 1009 --block 1 --budget 3383708 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_ARF_idea2_10_s2027 Elec ARF 10 2027 --block 1 --budget 2556217 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_ARF_idea2_10_s3061 Elec ARF 10 3061 --block 1 --budget 2460346 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_ARF_idea2_10_s4079 Elec ARF 10 4079 --block 1 --budget 1986545 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_ARF_idea2_10_s5099 Elec ARF 10 5099 --block 1 --budget 1735898 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_ARF_idea2_25_s1009 Elec ARF 10 1009 --block 1 --budget 8459271 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_ARF_idea2_25_s2027 Elec ARF 10 2027 --block 1 --budget 6390542 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_ARF_idea2_25_s3061 Elec ARF 10 3061 --block 1 --budget 6150865 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_ARF_idea2_25_s4079 Elec ARF 10 4079 --block 1 --budget 4966362 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_ARF_idea2_25_s5099 Elec ARF 10 5099 --block 1 --budget 4339745 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_ARF_idea2_50_s1009 Elec ARF 10 1009 --block 1 --budget 16918542 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_ARF_idea2_50_s2027 Elec ARF 10 2027 --block 1 --budget 12781085 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_ARF_idea2_50_s3061 Elec ARF 10 3061 --block 1 --budget 12301730 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_ARF_idea2_50_s4079 Elec ARF 10 4079 --block 1 --budget 9932725 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_ARF_idea2_50_s5099 Elec ARF 10 5099 --block 1 --budget 8679491 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_ARF_none_s1009 Elec ARF 10 1009 --block 1 --every 1132
+E_ARF_none_s2027 Elec ARF 10 2027 --block 1 --every 1132
+E_ARF_none_s3061 Elec ARF 10 3061 --block 1 --every 1132
+E_ARF_none_s4079 Elec ARF 10 4079 --block 1 --every 1132
+E_ARF_none_s5099 Elec ARF 10 5099 --block 1 --every 1132
+E_BAG_base_10_s1009 Elec BAG 10 1009 --block 1 --budget 1923319 --every 1132 --policies EmptyWakeCost
+E_BAG_base_10_s2027 Elec BAG 10 2027 --block 1 --budget 1802502 --every 1132 --policies EmptyWakeCost
+E_BAG_base_10_s3061 Elec BAG 10 3061 --block 1 --budget 1790685 --every 1132 --policies EmptyWakeCost
+E_BAG_base_10_s4079 Elec BAG 10 4079 --block 1 --budget 1838343 --every 1132 --policies EmptyWakeCost
+E_BAG_base_10_s5099 Elec BAG 10 5099 --block 1 --budget 1778010 --every 1132 --policies EmptyWakeCost
+E_BAG_base_25_s1009 Elec BAG 10 1009 --block 1 --budget 4808299 --every 1132 --policies EmptyWakeCost
+E_BAG_base_25_s2027 Elec BAG 10 2027 --block 1 --budget 4506256 --every 1132 --policies EmptyWakeCost
+E_BAG_base_25_s3061 Elec BAG 10 3061 --block 1 --budget 4476714 --every 1132 --policies EmptyWakeCost
+E_BAG_base_25_s4079 Elec BAG 10 4079 --block 1 --budget 4595859 --every 1132 --policies EmptyWakeCost
+E_BAG_base_25_s5099 Elec BAG 10 5099 --block 1 --budget 4445027 --every 1132 --policies EmptyWakeCost
+E_BAG_base_50_s1009 Elec BAG 10 1009 --block 1 --budget 9616598 --every 1132 --policies EmptyWakeCost
+E_BAG_base_50_s2027 Elec BAG 10 2027 --block 1 --budget 9012513 --every 1132 --policies EmptyWakeCost
+E_BAG_base_50_s3061 Elec BAG 10 3061 --block 1 --budget 8953429 --every 1132 --policies EmptyWakeCost
+E_BAG_base_50_s4079 Elec BAG 10 4079 --block 1 --budget 9191719 --every 1132 --policies EmptyWakeCost
+E_BAG_base_50_s5099 Elec BAG 10 5099 --block 1 --budget 8890054 --every 1132 --policies EmptyWakeCost
+E_BAG_both_10_s1009 Elec BAG 10 1009 --block 1 --budget 1923319 --every 1132 --policies AdmitAboveLastFrozen
+E_BAG_both_10_s2027 Elec BAG 10 2027 --block 1 --budget 1802502 --every 1132 --policies AdmitAboveLastFrozen
+E_BAG_both_10_s3061 Elec BAG 10 3061 --block 1 --budget 1790685 --every 1132 --policies AdmitAboveLastFrozen
+E_BAG_both_10_s4079 Elec BAG 10 4079 --block 1 --budget 1838343 --every 1132 --policies AdmitAboveLastFrozen
+E_BAG_both_10_s5099 Elec BAG 10 5099 --block 1 --budget 1778010 --every 1132 --policies AdmitAboveLastFrozen
+E_BAG_both_25_s1009 Elec BAG 10 1009 --block 1 --budget 4808299 --every 1132 --policies AdmitAboveLastFrozen
+E_BAG_both_25_s2027 Elec BAG 10 2027 --block 1 --budget 4506256 --every 1132 --policies AdmitAboveLastFrozen
+E_BAG_both_25_s3061 Elec BAG 10 3061 --block 1 --budget 4476714 --every 1132 --policies AdmitAboveLastFrozen
+E_BAG_both_25_s4079 Elec BAG 10 4079 --block 1 --budget 4595859 --every 1132 --policies AdmitAboveLastFrozen
+E_BAG_both_25_s5099 Elec BAG 10 5099 --block 1 --budget 4445027 --every 1132 --policies AdmitAboveLastFrozen
+E_BAG_both_50_s1009 Elec BAG 10 1009 --block 1 --budget 9616598 --every 1132 --policies AdmitAboveLastFrozen
+E_BAG_both_50_s2027 Elec BAG 10 2027 --block 1 --budget 9012513 --every 1132 --policies AdmitAboveLastFrozen
+E_BAG_both_50_s3061 Elec BAG 10 3061 --block 1 --budget 8953429 --every 1132 --policies AdmitAboveLastFrozen
+E_BAG_both_50_s4079 Elec BAG 10 4079 --block 1 --budget 9191719 --every 1132 --policies AdmitAboveLastFrozen
+E_BAG_both_50_s5099 Elec BAG 10 5099 --block 1 --budget 8890054 --every 1132 --policies AdmitAboveLastFrozen
+E_BAG_idea1_10_s1009 Elec BAG 10 1009 --block 1 --budget 1923319 --every 1132
+E_BAG_idea1_10_s2027 Elec BAG 10 2027 --block 1 --budget 1802502 --every 1132
+E_BAG_idea1_10_s3061 Elec BAG 10 3061 --block 1 --budget 1790685 --every 1132
+E_BAG_idea1_10_s4079 Elec BAG 10 4079 --block 1 --budget 1838343 --every 1132
+E_BAG_idea1_10_s5099 Elec BAG 10 5099 --block 1 --budget 1778010 --every 1132
+E_BAG_idea1_25_s1009 Elec BAG 10 1009 --block 1 --budget 4808299 --every 1132
+E_BAG_idea1_25_s2027 Elec BAG 10 2027 --block 1 --budget 4506256 --every 1132
+E_BAG_idea1_25_s3061 Elec BAG 10 3061 --block 1 --budget 4476714 --every 1132
+E_BAG_idea1_25_s4079 Elec BAG 10 4079 --block 1 --budget 4595859 --every 1132
+E_BAG_idea1_25_s5099 Elec BAG 10 5099 --block 1 --budget 4445027 --every 1132
+E_BAG_idea1_50_s1009 Elec BAG 10 1009 --block 1 --budget 9616598 --every 1132
+E_BAG_idea1_50_s2027 Elec BAG 10 2027 --block 1 --budget 9012513 --every 1132
+E_BAG_idea1_50_s3061 Elec BAG 10 3061 --block 1 --budget 8953429 --every 1132
+E_BAG_idea1_50_s4079 Elec BAG 10 4079 --block 1 --budget 9191719 --every 1132
+E_BAG_idea1_50_s5099 Elec BAG 10 5099 --block 1 --budget 8890054 --every 1132
+E_BAG_idea2_10_s1009 Elec BAG 10 1009 --block 1 --budget 1923319 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_BAG_idea2_10_s2027 Elec BAG 10 2027 --block 1 --budget 1802502 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_BAG_idea2_10_s3061 Elec BAG 10 3061 --block 1 --budget 1790685 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_BAG_idea2_10_s4079 Elec BAG 10 4079 --block 1 --budget 1838343 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_BAG_idea2_10_s5099 Elec BAG 10 5099 --block 1 --budget 1778010 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_BAG_idea2_25_s1009 Elec BAG 10 1009 --block 1 --budget 4808299 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_BAG_idea2_25_s2027 Elec BAG 10 2027 --block 1 --budget 4506256 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_BAG_idea2_25_s3061 Elec BAG 10 3061 --block 1 --budget 4476714 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_BAG_idea2_25_s4079 Elec BAG 10 4079 --block 1 --budget 4595859 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_BAG_idea2_25_s5099 Elec BAG 10 5099 --block 1 --budget 4445027 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_BAG_idea2_50_s1009 Elec BAG 10 1009 --block 1 --budget 9616598 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_BAG_idea2_50_s2027 Elec BAG 10 2027 --block 1 --budget 9012513 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_BAG_idea2_50_s3061 Elec BAG 10 3061 --block 1 --budget 8953429 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_BAG_idea2_50_s4079 Elec BAG 10 4079 --block 1 --budget 9191719 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_BAG_idea2_50_s5099 Elec BAG 10 5099 --block 1 --budget 8890054 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_BAG_none_s1009 Elec BAG 10 1009 --block 1 --every 1132
+E_BAG_none_s2027 Elec BAG 10 2027 --block 1 --every 1132
+E_BAG_none_s3061 Elec BAG 10 3061 --block 1 --every 1132
+E_BAG_none_s4079 Elec BAG 10 4079 --block 1 --every 1132
+E_BAG_none_s5099 Elec BAG 10 5099 --block 1 --every 1132
+E_HT_base_10_s1009 Elec HT 1 1009 --block 1 --budget 158040 --every 1132 --policies EmptyWakeCost
+E_HT_base_25_s1009 Elec HT 1 1009 --block 1 --budget 395101 --every 1132 --policies EmptyWakeCost
+E_HT_base_50_s1009 Elec HT 1 1009 --block 1 --budget 790203 --every 1132 --policies EmptyWakeCost
+E_HT_both_10_s1009 Elec HT 1 1009 --block 1 --budget 158040 --every 1132 --policies AdmitAboveLastFrozen
+E_HT_both_25_s1009 Elec HT 1 1009 --block 1 --budget 395101 --every 1132 --policies AdmitAboveLastFrozen
+E_HT_both_50_s1009 Elec HT 1 1009 --block 1 --budget 790203 --every 1132 --policies AdmitAboveLastFrozen
+E_HT_idea1_10_s1009 Elec HT 1 1009 --block 1 --budget 158040 --every 1132
+E_HT_idea1_25_s1009 Elec HT 1 1009 --block 1 --budget 395101 --every 1132
+E_HT_idea1_50_s1009 Elec HT 1 1009 --block 1 --budget 790203 --every 1132
+E_HT_idea2_10_s1009 Elec HT 1 1009 --block 1 --budget 158040 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_HT_idea2_25_s1009 Elec HT 1 1009 --block 1 --budget 395101 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_HT_idea2_50_s1009 Elec HT 1 1009 --block 1 --budget 790203 --every 1132 --policies EmptyWakeCost,AdmitAboveLastFrozen
+E_HT_none_s1009 Elec HT 1 1009 --block 1 --every 1132
+G_ARF_base_10_s1009 GMSC ARF 10 1009 --block 1 --budget 21848543 --every 3750 --policies EmptyWakeCost
+G_ARF_base_10_s2027 GMSC ARF 10 2027 --block 1 --budget 25845757 --every 3750 --policies EmptyWakeCost
+G_ARF_base_10_s3061 GMSC ARF 10 3061 --block 1 --budget 28486534 --every 3750 --policies EmptyWakeCost
+G_ARF_base_10_s4079 GMSC ARF 10 4079 --block 1 --budget 27288246 --every 3750 --policies EmptyWakeCost
+G_ARF_base_10_s5099 GMSC ARF 10 5099 --block 1 --budget 27302770 --every 3750 --policies EmptyWakeCost
+G_ARF_base_25_s1009 GMSC ARF 10 1009 --block 1 --budget 54621358 --every 3750 --policies EmptyWakeCost
+G_ARF_base_25_s2027 GMSC ARF 10 2027 --block 1 --budget 64614392 --every 3750 --policies EmptyWakeCost
+G_ARF_base_25_s3061 GMSC ARF 10 3061 --block 1 --budget 71216336 --every 3750 --policies EmptyWakeCost
+G_ARF_base_25_s4079 GMSC ARF 10 4079 --block 1 --budget 68220617 --every 3750 --policies EmptyWakeCost
+G_ARF_base_25_s5099 GMSC ARF 10 5099 --block 1 --budget 68256926 --every 3750 --policies EmptyWakeCost
+G_ARF_base_50_s1009 GMSC ARF 10 1009 --block 1 --budget 109242716 --every 3750 --policies EmptyWakeCost
+G_ARF_base_50_s2027 GMSC ARF 10 2027 --block 1 --budget 129228785 --every 3750 --policies EmptyWakeCost
+G_ARF_base_50_s3061 GMSC ARF 10 3061 --block 1 --budget 142432672 --every 3750 --policies EmptyWakeCost
+G_ARF_base_50_s4079 GMSC ARF 10 4079 --block 1 --budget 136441234 --every 3750 --policies EmptyWakeCost
+G_ARF_base_50_s5099 GMSC ARF 10 5099 --block 1 --budget 136513852 --every 3750 --policies EmptyWakeCost
+G_ARF_both_10_s1009 GMSC ARF 10 1009 --block 1 --budget 21848543 --every 3750 --policies AdmitAboveLastFrozen
+G_ARF_both_10_s2027 GMSC ARF 10 2027 --block 1 --budget 25845757 --every 3750 --policies AdmitAboveLastFrozen
+G_ARF_both_10_s3061 GMSC ARF 10 3061 --block 1 --budget 28486534 --every 3750 --policies AdmitAboveLastFrozen
+G_ARF_both_10_s4079 GMSC ARF 10 4079 --block 1 --budget 27288246 --every 3750 --policies AdmitAboveLastFrozen
+G_ARF_both_10_s5099 GMSC ARF 10 5099 --block 1 --budget 27302770 --every 3750 --policies AdmitAboveLastFrozen
+G_ARF_both_25_s1009 GMSC ARF 10 1009 --block 1 --budget 54621358 --every 3750 --policies AdmitAboveLastFrozen
+G_ARF_both_25_s2027 GMSC ARF 10 2027 --block 1 --budget 64614392 --every 3750 --policies AdmitAboveLastFrozen
+G_ARF_both_25_s3061 GMSC ARF 10 3061 --block 1 --budget 71216336 --every 3750 --policies AdmitAboveLastFrozen
+G_ARF_both_25_s4079 GMSC ARF 10 4079 --block 1 --budget 68220617 --every 3750 --policies AdmitAboveLastFrozen
+G_ARF_both_25_s5099 GMSC ARF 10 5099 --block 1 --budget 68256926 --every 3750 --policies AdmitAboveLastFrozen
+G_ARF_both_50_s1009 GMSC ARF 10 1009 --block 1 --budget 109242716 --every 3750 --policies AdmitAboveLastFrozen
+G_ARF_both_50_s2027 GMSC ARF 10 2027 --block 1 --budget 129228785 --every 3750 --policies AdmitAboveLastFrozen
+G_ARF_both_50_s3061 GMSC ARF 10 3061 --block 1 --budget 142432672 --every 3750 --policies AdmitAboveLastFrozen
+G_ARF_both_50_s4079 GMSC ARF 10 4079 --block 1 --budget 136441234 --every 3750 --policies AdmitAboveLastFrozen
+G_ARF_both_50_s5099 GMSC ARF 10 5099 --block 1 --budget 136513852 --every 3750 --policies AdmitAboveLastFrozen
+G_ARF_idea1_10_s1009 GMSC ARF 10 1009 --block 1 --budget 21848543 --every 3750
+G_ARF_idea1_10_s2027 GMSC ARF 10 2027 --block 1 --budget 25845757 --every 3750
+G_ARF_idea1_10_s3061 GMSC ARF 10 3061 --block 1 --budget 28486534 --every 3750
+G_ARF_idea1_10_s4079 GMSC ARF 10 4079 --block 1 --budget 27288246 --every 3750
+G_ARF_idea1_10_s5099 GMSC ARF 10 5099 --block 1 --budget 27302770 --every 3750
+G_ARF_idea1_25_s1009 GMSC ARF 10 1009 --block 1 --budget 54621358 --every 3750
+G_ARF_idea1_25_s2027 GMSC ARF 10 2027 --block 1 --budget 64614392 --every 3750
+G_ARF_idea1_25_s3061 GMSC ARF 10 3061 --block 1 --budget 71216336 --every 3750
+G_ARF_idea1_25_s4079 GMSC ARF 10 4079 --block 1 --budget 68220617 --every 3750
+G_ARF_idea1_25_s5099 GMSC ARF 10 5099 --block 1 --budget 68256926 --every 3750
+G_ARF_idea1_50_s1009 GMSC ARF 10 1009 --block 1 --budget 109242716 --every 3750
+G_ARF_idea1_50_s2027 GMSC ARF 10 2027 --block 1 --budget 129228785 --every 3750
+G_ARF_idea1_50_s3061 GMSC ARF 10 3061 --block 1 --budget 142432672 --every 3750
+G_ARF_idea1_50_s4079 GMSC ARF 10 4079 --block 1 --budget 136441234 --every 3750
+G_ARF_idea1_50_s5099 GMSC ARF 10 5099 --block 1 --budget 136513852 --every 3750
+G_ARF_idea2_10_s1009 GMSC ARF 10 1009 --block 1 --budget 21848543 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_ARF_idea2_10_s2027 GMSC ARF 10 2027 --block 1 --budget 25845757 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_ARF_idea2_10_s3061 GMSC ARF 10 3061 --block 1 --budget 28486534 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_ARF_idea2_10_s4079 GMSC ARF 10 4079 --block 1 --budget 27288246 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_ARF_idea2_10_s5099 GMSC ARF 10 5099 --block 1 --budget 27302770 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_ARF_idea2_25_s1009 GMSC ARF 10 1009 --block 1 --budget 54621358 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_ARF_idea2_25_s2027 GMSC ARF 10 2027 --block 1 --budget 64614392 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_ARF_idea2_25_s3061 GMSC ARF 10 3061 --block 1 --budget 71216336 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_ARF_idea2_25_s4079 GMSC ARF 10 4079 --block 1 --budget 68220617 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_ARF_idea2_25_s5099 GMSC ARF 10 5099 --block 1 --budget 68256926 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_ARF_idea2_50_s1009 GMSC ARF 10 1009 --block 1 --budget 109242716 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_ARF_idea2_50_s2027 GMSC ARF 10 2027 --block 1 --budget 129228785 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_ARF_idea2_50_s3061 GMSC ARF 10 3061 --block 1 --budget 142432672 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_ARF_idea2_50_s4079 GMSC ARF 10 4079 --block 1 --budget 136441234 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_ARF_idea2_50_s5099 GMSC ARF 10 5099 --block 1 --budget 136513852 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_ARF_none_s1009 GMSC ARF 10 1009 --block 1 --every 3750
+G_ARF_none_s2027 GMSC ARF 10 2027 --block 1 --every 3750
+G_ARF_none_s3061 GMSC ARF 10 3061 --block 1 --every 3750
+G_ARF_none_s4079 GMSC ARF 10 4079 --block 1 --every 3750
+G_ARF_none_s5099 GMSC ARF 10 5099 --block 1 --every 3750
+G_BAG_base_10_s1009 GMSC BAG 10 1009 --block 1 --budget 3230980 --every 3750 --policies EmptyWakeCost
+G_BAG_base_10_s2027 GMSC BAG 10 2027 --block 1 --budget 3382770 --every 3750 --policies EmptyWakeCost
+G_BAG_base_10_s3061 GMSC BAG 10 3061 --block 1 --budget 3279547 --every 3750 --policies EmptyWakeCost
+G_BAG_base_10_s4079 GMSC BAG 10 4079 --block 1 --budget 3281451 --every 3750 --policies EmptyWakeCost
+G_BAG_base_10_s5099 GMSC BAG 10 5099 --block 1 --budget 3370643 --every 3750 --policies EmptyWakeCost
+G_BAG_base_25_s1009 GMSC BAG 10 1009 --block 1 --budget 8077452 --every 3750 --policies EmptyWakeCost
+G_BAG_base_25_s2027 GMSC BAG 10 2027 --block 1 --budget 8456925 --every 3750 --policies EmptyWakeCost
+G_BAG_base_25_s3061 GMSC BAG 10 3061 --block 1 --budget 8198869 --every 3750 --policies EmptyWakeCost
+G_BAG_base_25_s4079 GMSC BAG 10 4079 --block 1 --budget 8203627 --every 3750 --policies EmptyWakeCost
+G_BAG_base_25_s5099 GMSC BAG 10 5099 --block 1 --budget 8426608 --every 3750 --policies EmptyWakeCost
+G_BAG_base_50_s1009 GMSC BAG 10 1009 --block 1 --budget 16154904 --every 3750 --policies EmptyWakeCost
+G_BAG_base_50_s2027 GMSC BAG 10 2027 --block 1 --budget 16913850 --every 3750 --policies EmptyWakeCost
+G_BAG_base_50_s3061 GMSC BAG 10 3061 --block 1 --budget 16397738 --every 3750 --policies EmptyWakeCost
+G_BAG_base_50_s4079 GMSC BAG 10 4079 --block 1 --budget 16407255 --every 3750 --policies EmptyWakeCost
+G_BAG_base_50_s5099 GMSC BAG 10 5099 --block 1 --budget 16853216 --every 3750 --policies EmptyWakeCost
+G_BAG_both_10_s1009 GMSC BAG 10 1009 --block 1 --budget 3230980 --every 3750 --policies AdmitAboveLastFrozen
+G_BAG_both_10_s2027 GMSC BAG 10 2027 --block 1 --budget 3382770 --every 3750 --policies AdmitAboveLastFrozen
+G_BAG_both_10_s3061 GMSC BAG 10 3061 --block 1 --budget 3279547 --every 3750 --policies AdmitAboveLastFrozen
+G_BAG_both_10_s4079 GMSC BAG 10 4079 --block 1 --budget 3281451 --every 3750 --policies AdmitAboveLastFrozen
+G_BAG_both_10_s5099 GMSC BAG 10 5099 --block 1 --budget 3370643 --every 3750 --policies AdmitAboveLastFrozen
+G_BAG_both_25_s1009 GMSC BAG 10 1009 --block 1 --budget 8077452 --every 3750 --policies AdmitAboveLastFrozen
+G_BAG_both_25_s2027 GMSC BAG 10 2027 --block 1 --budget 8456925 --every 3750 --policies AdmitAboveLastFrozen
+G_BAG_both_25_s3061 GMSC BAG 10 3061 --block 1 --budget 8198869 --every 3750 --policies AdmitAboveLastFrozen
+G_BAG_both_25_s4079 GMSC BAG 10 4079 --block 1 --budget 8203627 --every 3750 --policies AdmitAboveLastFrozen
+G_BAG_both_25_s5099 GMSC BAG 10 5099 --block 1 --budget 8426608 --every 3750 --policies AdmitAboveLastFrozen
+G_BAG_both_50_s1009 GMSC BAG 10 1009 --block 1 --budget 16154904 --every 3750 --policies AdmitAboveLastFrozen
+G_BAG_both_50_s2027 GMSC BAG 10 2027 --block 1 --budget 16913850 --every 3750 --policies AdmitAboveLastFrozen
+G_BAG_both_50_s3061 GMSC BAG 10 3061 --block 1 --budget 16397738 --every 3750 --policies AdmitAboveLastFrozen
+G_BAG_both_50_s4079 GMSC BAG 10 4079 --block 1 --budget 16407255 --every 3750 --policies AdmitAboveLastFrozen
+G_BAG_both_50_s5099 GMSC BAG 10 5099 --block 1 --budget 16853216 --every 3750 --policies AdmitAboveLastFrozen
+G_BAG_idea1_10_s1009 GMSC BAG 10 1009 --block 1 --budget 3230980 --every 3750
+G_BAG_idea1_10_s2027 GMSC BAG 10 2027 --block 1 --budget 3382770 --every 3750
+G_BAG_idea1_10_s3061 GMSC BAG 10 3061 --block 1 --budget 3279547 --every 3750
+G_BAG_idea1_10_s4079 GMSC BAG 10 4079 --block 1 --budget 3281451 --every 3750
+G_BAG_idea1_10_s5099 GMSC BAG 10 5099 --block 1 --budget 3370643 --every 3750
+G_BAG_idea1_25_s1009 GMSC BAG 10 1009 --block 1 --budget 8077452 --every 3750
+G_BAG_idea1_25_s2027 GMSC BAG 10 2027 --block 1 --budget 8456925 --every 3750
+G_BAG_idea1_25_s3061 GMSC BAG 10 3061 --block 1 --budget 8198869 --every 3750
+G_BAG_idea1_25_s4079 GMSC BAG 10 4079 --block 1 --budget 8203627 --every 3750
+G_BAG_idea1_25_s5099 GMSC BAG 10 5099 --block 1 --budget 8426608 --every 3750
+G_BAG_idea1_50_s1009 GMSC BAG 10 1009 --block 1 --budget 16154904 --every 3750
+G_BAG_idea1_50_s2027 GMSC BAG 10 2027 --block 1 --budget 16913850 --every 3750
+G_BAG_idea1_50_s3061 GMSC BAG 10 3061 --block 1 --budget 16397738 --every 3750
+G_BAG_idea1_50_s4079 GMSC BAG 10 4079 --block 1 --budget 16407255 --every 3750
+G_BAG_idea1_50_s5099 GMSC BAG 10 5099 --block 1 --budget 16853216 --every 3750
+G_BAG_idea2_10_s1009 GMSC BAG 10 1009 --block 1 --budget 3230980 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_BAG_idea2_10_s2027 GMSC BAG 10 2027 --block 1 --budget 3382770 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_BAG_idea2_10_s3061 GMSC BAG 10 3061 --block 1 --budget 3279547 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_BAG_idea2_10_s4079 GMSC BAG 10 4079 --block 1 --budget 3281451 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_BAG_idea2_10_s5099 GMSC BAG 10 5099 --block 1 --budget 3370643 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_BAG_idea2_25_s1009 GMSC BAG 10 1009 --block 1 --budget 8077452 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_BAG_idea2_25_s2027 GMSC BAG 10 2027 --block 1 --budget 8456925 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_BAG_idea2_25_s3061 GMSC BAG 10 3061 --block 1 --budget 8198869 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_BAG_idea2_25_s4079 GMSC BAG 10 4079 --block 1 --budget 8203627 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_BAG_idea2_25_s5099 GMSC BAG 10 5099 --block 1 --budget 8426608 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_BAG_idea2_50_s1009 GMSC BAG 10 1009 --block 1 --budget 16154904 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_BAG_idea2_50_s2027 GMSC BAG 10 2027 --block 1 --budget 16913850 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_BAG_idea2_50_s3061 GMSC BAG 10 3061 --block 1 --budget 16397738 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_BAG_idea2_50_s4079 GMSC BAG 10 4079 --block 1 --budget 16407255 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_BAG_idea2_50_s5099 GMSC BAG 10 5099 --block 1 --budget 16853216 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_BAG_none_s1009 GMSC BAG 10 1009 --block 1 --every 3750
+G_BAG_none_s2027 GMSC BAG 10 2027 --block 1 --every 3750
+G_BAG_none_s3061 GMSC BAG 10 3061 --block 1 --every 3750
+G_BAG_none_s4079 GMSC BAG 10 4079 --block 1 --every 3750
+G_BAG_none_s5099 GMSC BAG 10 5099 --block 1 --every 3750
+G_HT_base_10_s1009 GMSC HT 1 1009 --block 1 --budget 325658 --every 3750 --policies EmptyWakeCost
+G_HT_base_25_s1009 GMSC HT 1 1009 --block 1 --budget 814146 --every 3750 --policies EmptyWakeCost
+G_HT_base_50_s1009 GMSC HT 1 1009 --block 1 --budget 1628293 --every 3750 --policies EmptyWakeCost
+G_HT_both_10_s1009 GMSC HT 1 1009 --block 1 --budget 325658 --every 3750 --policies AdmitAboveLastFrozen
+G_HT_both_25_s1009 GMSC HT 1 1009 --block 1 --budget 814146 --every 3750 --policies AdmitAboveLastFrozen
+G_HT_both_50_s1009 GMSC HT 1 1009 --block 1 --budget 1628293 --every 3750 --policies AdmitAboveLastFrozen
+G_HT_idea1_10_s1009 GMSC HT 1 1009 --block 1 --budget 325658 --every 3750
+G_HT_idea1_25_s1009 GMSC HT 1 1009 --block 1 --budget 814146 --every 3750
+G_HT_idea1_50_s1009 GMSC HT 1 1009 --block 1 --budget 1628293 --every 3750
+G_HT_idea2_10_s1009 GMSC HT 1 1009 --block 1 --budget 325658 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_HT_idea2_25_s1009 GMSC HT 1 1009 --block 1 --budget 814146 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_HT_idea2_50_s1009 GMSC HT 1 1009 --block 1 --budget 1628293 --every 3750 --policies EmptyWakeCost,AdmitAboveLastFrozen
+G_HT_none_s1009 GMSC HT 1 1009 --block 1 --every 3750
+I_ARF_base_10_s1009 INSECTS-abrupt_imbalanced ARF 10 1009 --block 1 --budget 16503401 --every 8881 --policies EmptyWakeCost
+I_ARF_base_10_s2027 INSECTS-abrupt_imbalanced ARF 10 2027 --block 1 --budget 14140004 --every 8881 --policies EmptyWakeCost
+I_ARF_base_10_s3061 INSECTS-abrupt_imbalanced ARF 10 3061 --block 1 --budget 18918266 --every 8881 --policies EmptyWakeCost
+I_ARF_base_10_s4079 INSECTS-abrupt_imbalanced ARF 10 4079 --block 1 --budget 18456939 --every 8881 --policies EmptyWakeCost
+I_ARF_base_10_s5099 INSECTS-abrupt_imbalanced ARF 10 5099 --block 1 --budget 21317282 --every 8881 --policies EmptyWakeCost
+I_ARF_base_25_s1009 INSECTS-abrupt_imbalanced ARF 10 1009 --block 1 --budget 41258503 --every 8881 --policies EmptyWakeCost
+I_ARF_base_25_s2027 INSECTS-abrupt_imbalanced ARF 10 2027 --block 1 --budget 35350010 --every 8881 --policies EmptyWakeCost
+I_ARF_base_25_s3061 INSECTS-abrupt_imbalanced ARF 10 3061 --block 1 --budget 47295666 --every 8881 --policies EmptyWakeCost
+I_ARF_base_25_s4079 INSECTS-abrupt_imbalanced ARF 10 4079 --block 1 --budget 46142347 --every 8881 --policies EmptyWakeCost
+I_ARF_base_25_s5099 INSECTS-abrupt_imbalanced ARF 10 5099 --block 1 --budget 53293205 --every 8881 --policies EmptyWakeCost
+I_ARF_base_50_s1009 INSECTS-abrupt_imbalanced ARF 10 1009 --block 1 --budget 82517007 --every 8881 --policies EmptyWakeCost
+I_ARF_base_50_s2027 INSECTS-abrupt_imbalanced ARF 10 2027 --block 1 --budget 70700021 --every 8881 --policies EmptyWakeCost
+I_ARF_base_50_s3061 INSECTS-abrupt_imbalanced ARF 10 3061 --block 1 --budget 94591333 --every 8881 --policies EmptyWakeCost
+I_ARF_base_50_s4079 INSECTS-abrupt_imbalanced ARF 10 4079 --block 1 --budget 92284695 --every 8881 --policies EmptyWakeCost
+I_ARF_base_50_s5099 INSECTS-abrupt_imbalanced ARF 10 5099 --block 1 --budget 106586410 --every 8881 --policies EmptyWakeCost
+I_ARF_both_10_s1009 INSECTS-abrupt_imbalanced ARF 10 1009 --block 1 --budget 16503401 --every 8881 --policies AdmitAboveLastFrozen
+I_ARF_both_10_s2027 INSECTS-abrupt_imbalanced ARF 10 2027 --block 1 --budget 14140004 --every 8881 --policies AdmitAboveLastFrozen
+I_ARF_both_10_s3061 INSECTS-abrupt_imbalanced ARF 10 3061 --block 1 --budget 18918266 --every 8881 --policies AdmitAboveLastFrozen
+I_ARF_both_10_s4079 INSECTS-abrupt_imbalanced ARF 10 4079 --block 1 --budget 18456939 --every 8881 --policies AdmitAboveLastFrozen
+I_ARF_both_10_s5099 INSECTS-abrupt_imbalanced ARF 10 5099 --block 1 --budget 21317282 --every 8881 --policies AdmitAboveLastFrozen
+I_ARF_both_25_s1009 INSECTS-abrupt_imbalanced ARF 10 1009 --block 1 --budget 41258503 --every 8881 --policies AdmitAboveLastFrozen
+I_ARF_both_25_s2027 INSECTS-abrupt_imbalanced ARF 10 2027 --block 1 --budget 35350010 --every 8881 --policies AdmitAboveLastFrozen
+I_ARF_both_25_s3061 INSECTS-abrupt_imbalanced ARF 10 3061 --block 1 --budget 47295666 --every 8881 --policies AdmitAboveLastFrozen
+I_ARF_both_25_s4079 INSECTS-abrupt_imbalanced ARF 10 4079 --block 1 --budget 46142347 --every 8881 --policies AdmitAboveLastFrozen
+I_ARF_both_25_s5099 INSECTS-abrupt_imbalanced ARF 10 5099 --block 1 --budget 53293205 --every 8881 --policies AdmitAboveLastFrozen
+I_ARF_both_50_s1009 INSECTS-abrupt_imbalanced ARF 10 1009 --block 1 --budget 82517007 --every 8881 --policies AdmitAboveLastFrozen
+I_ARF_both_50_s2027 INSECTS-abrupt_imbalanced ARF 10 2027 --block 1 --budget 70700021 --every 8881 --policies AdmitAboveLastFrozen
+I_ARF_both_50_s3061 INSECTS-abrupt_imbalanced ARF 10 3061 --block 1 --budget 94591333 --every 8881 --policies AdmitAboveLastFrozen
+I_ARF_both_50_s4079 INSECTS-abrupt_imbalanced ARF 10 4079 --block 1 --budget 92284695 --every 8881 --policies AdmitAboveLastFrozen
+I_ARF_both_50_s5099 INSECTS-abrupt_imbalanced ARF 10 5099 --block 1 --budget 106586410 --every 8881 --policies AdmitAboveLastFrozen
+I_ARF_idea1_10_s1009 INSECTS-abrupt_imbalanced ARF 10 1009 --block 1 --budget 16503401 --every 8881
+I_ARF_idea1_10_s2027 INSECTS-abrupt_imbalanced ARF 10 2027 --block 1 --budget 14140004 --every 8881
+I_ARF_idea1_10_s3061 INSECTS-abrupt_imbalanced ARF 10 3061 --block 1 --budget 18918266 --every 8881
+I_ARF_idea1_10_s4079 INSECTS-abrupt_imbalanced ARF 10 4079 --block 1 --budget 18456939 --every 8881
+I_ARF_idea1_10_s5099 INSECTS-abrupt_imbalanced ARF 10 5099 --block 1 --budget 21317282 --every 8881
+I_ARF_idea1_25_s1009 INSECTS-abrupt_imbalanced ARF 10 1009 --block 1 --budget 41258503 --every 8881
+I_ARF_idea1_25_s2027 INSECTS-abrupt_imbalanced ARF 10 2027 --block 1 --budget 35350010 --every 8881
+I_ARF_idea1_25_s3061 INSECTS-abrupt_imbalanced ARF 10 3061 --block 1 --budget 47295666 --every 8881
+I_ARF_idea1_25_s4079 INSECTS-abrupt_imbalanced ARF 10 4079 --block 1 --budget 46142347 --every 8881
+I_ARF_idea1_25_s5099 INSECTS-abrupt_imbalanced ARF 10 5099 --block 1 --budget 53293205 --every 8881
+I_ARF_idea1_50_s1009 INSECTS-abrupt_imbalanced ARF 10 1009 --block 1 --budget 82517007 --every 8881
+I_ARF_idea1_50_s2027 INSECTS-abrupt_imbalanced ARF 10 2027 --block 1 --budget 70700021 --every 8881
+I_ARF_idea1_50_s3061 INSECTS-abrupt_imbalanced ARF 10 3061 --block 1 --budget 94591333 --every 8881
+I_ARF_idea1_50_s4079 INSECTS-abrupt_imbalanced ARF 10 4079 --block 1 --budget 92284695 --every 8881
+I_ARF_idea1_50_s5099 INSECTS-abrupt_imbalanced ARF 10 5099 --block 1 --budget 106586410 --every 8881
+I_ARF_idea2_10_s1009 INSECTS-abrupt_imbalanced ARF 10 1009 --block 1 --budget 16503401 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_ARF_idea2_10_s2027 INSECTS-abrupt_imbalanced ARF 10 2027 --block 1 --budget 14140004 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_ARF_idea2_10_s3061 INSECTS-abrupt_imbalanced ARF 10 3061 --block 1 --budget 18918266 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_ARF_idea2_10_s4079 INSECTS-abrupt_imbalanced ARF 10 4079 --block 1 --budget 18456939 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_ARF_idea2_10_s5099 INSECTS-abrupt_imbalanced ARF 10 5099 --block 1 --budget 21317282 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_ARF_idea2_25_s1009 INSECTS-abrupt_imbalanced ARF 10 1009 --block 1 --budget 41258503 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_ARF_idea2_25_s2027 INSECTS-abrupt_imbalanced ARF 10 2027 --block 1 --budget 35350010 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_ARF_idea2_25_s3061 INSECTS-abrupt_imbalanced ARF 10 3061 --block 1 --budget 47295666 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_ARF_idea2_25_s4079 INSECTS-abrupt_imbalanced ARF 10 4079 --block 1 --budget 46142347 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_ARF_idea2_25_s5099 INSECTS-abrupt_imbalanced ARF 10 5099 --block 1 --budget 53293205 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_ARF_idea2_50_s1009 INSECTS-abrupt_imbalanced ARF 10 1009 --block 1 --budget 82517007 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_ARF_idea2_50_s2027 INSECTS-abrupt_imbalanced ARF 10 2027 --block 1 --budget 70700021 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_ARF_idea2_50_s3061 INSECTS-abrupt_imbalanced ARF 10 3061 --block 1 --budget 94591333 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_ARF_idea2_50_s4079 INSECTS-abrupt_imbalanced ARF 10 4079 --block 1 --budget 92284695 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_ARF_idea2_50_s5099 INSECTS-abrupt_imbalanced ARF 10 5099 --block 1 --budget 106586410 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_ARF_none_s1009 INSECTS-abrupt_imbalanced ARF 10 1009 --block 1 --every 8881
+I_ARF_none_s2027 INSECTS-abrupt_imbalanced ARF 10 2027 --block 1 --every 8881
+I_ARF_none_s3061 INSECTS-abrupt_imbalanced ARF 10 3061 --block 1 --every 8881
+I_ARF_none_s4079 INSECTS-abrupt_imbalanced ARF 10 4079 --block 1 --every 8881
+I_ARF_none_s5099 INSECTS-abrupt_imbalanced ARF 10 5099 --block 1 --every 8881
+I_BAG_base_10_s1009 INSECTS-abrupt_imbalanced BAG 10 1009 --block 1 --budget 23618759 --every 8881 --policies EmptyWakeCost
+I_BAG_base_10_s2027 INSECTS-abrupt_imbalanced BAG 10 2027 --block 1 --budget 23608494 --every 8881 --policies EmptyWakeCost
+I_BAG_base_10_s3061 INSECTS-abrupt_imbalanced BAG 10 3061 --block 1 --budget 23255529 --every 8881 --policies EmptyWakeCost
+I_BAG_base_10_s4079 INSECTS-abrupt_imbalanced BAG 10 4079 --block 1 --budget 24142428 --every 8881 --policies EmptyWakeCost
+I_BAG_base_10_s5099 INSECTS-abrupt_imbalanced BAG 10 5099 --block 1 --budget 23052027 --every 8881 --policies EmptyWakeCost
+I_BAG_base_25_s1009 INSECTS-abrupt_imbalanced BAG 10 1009 --block 1 --budget 59046899 --every 8881 --policies EmptyWakeCost
+I_BAG_base_25_s2027 INSECTS-abrupt_imbalanced BAG 10 2027 --block 1 --budget 59021235 --every 8881 --policies EmptyWakeCost
+I_BAG_base_25_s3061 INSECTS-abrupt_imbalanced BAG 10 3061 --block 1 --budget 58138822 --every 8881 --policies EmptyWakeCost
+I_BAG_base_25_s4079 INSECTS-abrupt_imbalanced BAG 10 4079 --block 1 --budget 60356071 --every 8881 --policies EmptyWakeCost
+I_BAG_base_25_s5099 INSECTS-abrupt_imbalanced BAG 10 5099 --block 1 --budget 57630068 --every 8881 --policies EmptyWakeCost
+I_BAG_base_50_s1009 INSECTS-abrupt_imbalanced BAG 10 1009 --block 1 --budget 118093799 --every 8881 --policies EmptyWakeCost
+I_BAG_base_50_s2027 INSECTS-abrupt_imbalanced BAG 10 2027 --block 1 --budget 118042471 --every 8881 --policies EmptyWakeCost
+I_BAG_base_50_s3061 INSECTS-abrupt_imbalanced BAG 10 3061 --block 1 --budget 116277645 --every 8881 --policies EmptyWakeCost
+I_BAG_base_50_s4079 INSECTS-abrupt_imbalanced BAG 10 4079 --block 1 --budget 120712143 --every 8881 --policies EmptyWakeCost
+I_BAG_base_50_s5099 INSECTS-abrupt_imbalanced BAG 10 5099 --block 1 --budget 115260136 --every 8881 --policies EmptyWakeCost
+I_BAG_both_10_s1009 INSECTS-abrupt_imbalanced BAG 10 1009 --block 1 --budget 23618759 --every 8881 --policies AdmitAboveLastFrozen
+I_BAG_both_10_s2027 INSECTS-abrupt_imbalanced BAG 10 2027 --block 1 --budget 23608494 --every 8881 --policies AdmitAboveLastFrozen
+I_BAG_both_10_s3061 INSECTS-abrupt_imbalanced BAG 10 3061 --block 1 --budget 23255529 --every 8881 --policies AdmitAboveLastFrozen
+I_BAG_both_10_s4079 INSECTS-abrupt_imbalanced BAG 10 4079 --block 1 --budget 24142428 --every 8881 --policies AdmitAboveLastFrozen
+I_BAG_both_10_s5099 INSECTS-abrupt_imbalanced BAG 10 5099 --block 1 --budget 23052027 --every 8881 --policies AdmitAboveLastFrozen
+I_BAG_both_25_s1009 INSECTS-abrupt_imbalanced BAG 10 1009 --block 1 --budget 59046899 --every 8881 --policies AdmitAboveLastFrozen
+I_BAG_both_25_s2027 INSECTS-abrupt_imbalanced BAG 10 2027 --block 1 --budget 59021235 --every 8881 --policies AdmitAboveLastFrozen
+I_BAG_both_25_s3061 INSECTS-abrupt_imbalanced BAG 10 3061 --block 1 --budget 58138822 --every 8881 --policies AdmitAboveLastFrozen
+I_BAG_both_25_s4079 INSECTS-abrupt_imbalanced BAG 10 4079 --block 1 --budget 60356071 --every 8881 --policies AdmitAboveLastFrozen
+I_BAG_both_25_s5099 INSECTS-abrupt_imbalanced BAG 10 5099 --block 1 --budget 57630068 --every 8881 --policies AdmitAboveLastFrozen
+I_BAG_both_50_s1009 INSECTS-abrupt_imbalanced BAG 10 1009 --block 1 --budget 118093799 --every 8881 --policies AdmitAboveLastFrozen
+I_BAG_both_50_s2027 INSECTS-abrupt_imbalanced BAG 10 2027 --block 1 --budget 118042471 --every 8881 --policies AdmitAboveLastFrozen
+I_BAG_both_50_s3061 INSECTS-abrupt_imbalanced BAG 10 3061 --block 1 --budget 116277645 --every 8881 --policies AdmitAboveLastFrozen
+I_BAG_both_50_s4079 INSECTS-abrupt_imbalanced BAG 10 4079 --block 1 --budget 120712143 --every 8881 --policies AdmitAboveLastFrozen
+I_BAG_both_50_s5099 INSECTS-abrupt_imbalanced BAG 10 5099 --block 1 --budget 115260136 --every 8881 --policies AdmitAboveLastFrozen
+I_BAG_idea1_10_s1009 INSECTS-abrupt_imbalanced BAG 10 1009 --block 1 --budget 23618759 --every 8881
+I_BAG_idea1_10_s2027 INSECTS-abrupt_imbalanced BAG 10 2027 --block 1 --budget 23608494 --every 8881
+I_BAG_idea1_10_s3061 INSECTS-abrupt_imbalanced BAG 10 3061 --block 1 --budget 23255529 --every 8881
+I_BAG_idea1_10_s4079 INSECTS-abrupt_imbalanced BAG 10 4079 --block 1 --budget 24142428 --every 8881
+I_BAG_idea1_10_s5099 INSECTS-abrupt_imbalanced BAG 10 5099 --block 1 --budget 23052027 --every 8881
+I_BAG_idea1_25_s1009 INSECTS-abrupt_imbalanced BAG 10 1009 --block 1 --budget 59046899 --every 8881
+I_BAG_idea1_25_s2027 INSECTS-abrupt_imbalanced BAG 10 2027 --block 1 --budget 59021235 --every 8881
+I_BAG_idea1_25_s3061 INSECTS-abrupt_imbalanced BAG 10 3061 --block 1 --budget 58138822 --every 8881
+I_BAG_idea1_25_s4079 INSECTS-abrupt_imbalanced BAG 10 4079 --block 1 --budget 60356071 --every 8881
+I_BAG_idea1_25_s5099 INSECTS-abrupt_imbalanced BAG 10 5099 --block 1 --budget 57630068 --every 8881
+I_BAG_idea1_50_s1009 INSECTS-abrupt_imbalanced BAG 10 1009 --block 1 --budget 118093799 --every 8881
+I_BAG_idea1_50_s2027 INSECTS-abrupt_imbalanced BAG 10 2027 --block 1 --budget 118042471 --every 8881
+I_BAG_idea1_50_s3061 INSECTS-abrupt_imbalanced BAG 10 3061 --block 1 --budget 116277645 --every 8881
+I_BAG_idea1_50_s4079 INSECTS-abrupt_imbalanced BAG 10 4079 --block 1 --budget 120712143 --every 8881
+I_BAG_idea1_50_s5099 INSECTS-abrupt_imbalanced BAG 10 5099 --block 1 --budget 115260136 --every 8881
+I_BAG_idea2_10_s1009 INSECTS-abrupt_imbalanced BAG 10 1009 --block 1 --budget 23618759 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_BAG_idea2_10_s2027 INSECTS-abrupt_imbalanced BAG 10 2027 --block 1 --budget 23608494 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_BAG_idea2_10_s3061 INSECTS-abrupt_imbalanced BAG 10 3061 --block 1 --budget 23255529 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_BAG_idea2_10_s4079 INSECTS-abrupt_imbalanced BAG 10 4079 --block 1 --budget 24142428 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_BAG_idea2_10_s5099 INSECTS-abrupt_imbalanced BAG 10 5099 --block 1 --budget 23052027 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_BAG_idea2_25_s1009 INSECTS-abrupt_imbalanced BAG 10 1009 --block 1 --budget 59046899 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_BAG_idea2_25_s2027 INSECTS-abrupt_imbalanced BAG 10 2027 --block 1 --budget 59021235 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_BAG_idea2_25_s3061 INSECTS-abrupt_imbalanced BAG 10 3061 --block 1 --budget 58138822 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_BAG_idea2_25_s4079 INSECTS-abrupt_imbalanced BAG 10 4079 --block 1 --budget 60356071 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_BAG_idea2_25_s5099 INSECTS-abrupt_imbalanced BAG 10 5099 --block 1 --budget 57630068 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_BAG_idea2_50_s1009 INSECTS-abrupt_imbalanced BAG 10 1009 --block 1 --budget 118093799 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_BAG_idea2_50_s2027 INSECTS-abrupt_imbalanced BAG 10 2027 --block 1 --budget 118042471 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_BAG_idea2_50_s3061 INSECTS-abrupt_imbalanced BAG 10 3061 --block 1 --budget 116277645 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_BAG_idea2_50_s4079 INSECTS-abrupt_imbalanced BAG 10 4079 --block 1 --budget 120712143 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_BAG_idea2_50_s5099 INSECTS-abrupt_imbalanced BAG 10 5099 --block 1 --budget 115260136 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_BAG_none_s1009 INSECTS-abrupt_imbalanced BAG 10 1009 --block 1 --every 8881
+I_BAG_none_s2027 INSECTS-abrupt_imbalanced BAG 10 2027 --block 1 --every 8881
+I_BAG_none_s3061 INSECTS-abrupt_imbalanced BAG 10 3061 --block 1 --every 8881
+I_BAG_none_s4079 INSECTS-abrupt_imbalanced BAG 10 4079 --block 1 --every 8881
+I_BAG_none_s5099 INSECTS-abrupt_imbalanced BAG 10 5099 --block 1 --every 8881
+I_HT_base_10_s1009 INSECTS-abrupt_imbalanced HT 1 1009 --block 1 --budget 2528012 --every 8881 --policies EmptyWakeCost
+I_HT_base_25_s1009 INSECTS-abrupt_imbalanced HT 1 1009 --block 1 --budget 6320030 --every 8881 --policies EmptyWakeCost
+I_HT_base_50_s1009 INSECTS-abrupt_imbalanced HT 1 1009 --block 1 --budget 12640060 --every 8881 --policies EmptyWakeCost
+I_HT_both_10_s1009 INSECTS-abrupt_imbalanced HT 1 1009 --block 1 --budget 2528012 --every 8881 --policies AdmitAboveLastFrozen
+I_HT_both_25_s1009 INSECTS-abrupt_imbalanced HT 1 1009 --block 1 --budget 6320030 --every 8881 --policies AdmitAboveLastFrozen
+I_HT_both_50_s1009 INSECTS-abrupt_imbalanced HT 1 1009 --block 1 --budget 12640060 --every 8881 --policies AdmitAboveLastFrozen
+I_HT_idea1_10_s1009 INSECTS-abrupt_imbalanced HT 1 1009 --block 1 --budget 2528012 --every 8881
+I_HT_idea1_25_s1009 INSECTS-abrupt_imbalanced HT 1 1009 --block 1 --budget 6320030 --every 8881
+I_HT_idea1_50_s1009 INSECTS-abrupt_imbalanced HT 1 1009 --block 1 --budget 12640060 --every 8881
+I_HT_idea2_10_s1009 INSECTS-abrupt_imbalanced HT 1 1009 --block 1 --budget 2528012 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_HT_idea2_25_s1009 INSECTS-abrupt_imbalanced HT 1 1009 --block 1 --budget 6320030 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_HT_idea2_50_s1009 INSECTS-abrupt_imbalanced HT 1 1009 --block 1 --budget 12640060 --every 8881 --policies EmptyWakeCost,AdmitAboveLastFrozen
+I_HT_none_s1009 INSECTS-abrupt_imbalanced HT 1 1009 --block 1 --every 8881
+K2_ARF_base_10_s1009 poker-lsn-1-2vsAll ARF 10 1009 --block 1 --budget 657883 --every 8999 --policies EmptyWakeCost
+K2_ARF_base_10_s2027 poker-lsn-1-2vsAll ARF 10 2027 --block 1 --budget 688410 --every 8999 --policies EmptyWakeCost
+K2_ARF_base_10_s3061 poker-lsn-1-2vsAll ARF 10 3061 --block 1 --budget 721235 --every 8999 --policies EmptyWakeCost
+K2_ARF_base_10_s4079 poker-lsn-1-2vsAll ARF 10 4079 --block 1 --budget 641239 --every 8999 --policies EmptyWakeCost
+K2_ARF_base_10_s5099 poker-lsn-1-2vsAll ARF 10 5099 --block 1 --budget 605420 --every 8999 --policies EmptyWakeCost
+K2_ARF_base_25_s1009 poker-lsn-1-2vsAll ARF 10 1009 --block 1 --budget 1644708 --every 8999 --policies EmptyWakeCost
+K2_ARF_base_25_s2027 poker-lsn-1-2vsAll ARF 10 2027 --block 1 --budget 1721025 --every 8999 --policies EmptyWakeCost
+K2_ARF_base_25_s3061 poker-lsn-1-2vsAll ARF 10 3061 --block 1 --budget 1803088 --every 8999 --policies EmptyWakeCost
+K2_ARF_base_25_s4079 poker-lsn-1-2vsAll ARF 10 4079 --block 1 --budget 1603099 --every 8999 --policies EmptyWakeCost
+K2_ARF_base_25_s5099 poker-lsn-1-2vsAll ARF 10 5099 --block 1 --budget 1513552 --every 8999 --policies EmptyWakeCost
+K2_ARF_base_50_s1009 poker-lsn-1-2vsAll ARF 10 1009 --block 1 --budget 3289416 --every 8999 --policies EmptyWakeCost
+K2_ARF_base_50_s2027 poker-lsn-1-2vsAll ARF 10 2027 --block 1 --budget 3442051 --every 8999 --policies EmptyWakeCost
+K2_ARF_base_50_s3061 poker-lsn-1-2vsAll ARF 10 3061 --block 1 --budget 3606176 --every 8999 --policies EmptyWakeCost
+K2_ARF_base_50_s4079 poker-lsn-1-2vsAll ARF 10 4079 --block 1 --budget 3206198 --every 8999 --policies EmptyWakeCost
+K2_ARF_base_50_s5099 poker-lsn-1-2vsAll ARF 10 5099 --block 1 --budget 3027104 --every 8999 --policies EmptyWakeCost
+K2_ARF_both_10_s1009 poker-lsn-1-2vsAll ARF 10 1009 --block 1 --budget 657883 --every 8999 --policies AdmitAboveLastFrozen
+K2_ARF_both_10_s2027 poker-lsn-1-2vsAll ARF 10 2027 --block 1 --budget 688410 --every 8999 --policies AdmitAboveLastFrozen
+K2_ARF_both_10_s3061 poker-lsn-1-2vsAll ARF 10 3061 --block 1 --budget 721235 --every 8999 --policies AdmitAboveLastFrozen
+K2_ARF_both_10_s4079 poker-lsn-1-2vsAll ARF 10 4079 --block 1 --budget 641239 --every 8999 --policies AdmitAboveLastFrozen
+K2_ARF_both_10_s5099 poker-lsn-1-2vsAll ARF 10 5099 --block 1 --budget 605420 --every 8999 --policies AdmitAboveLastFrozen
+K2_ARF_both_25_s1009 poker-lsn-1-2vsAll ARF 10 1009 --block 1 --budget 1644708 --every 8999 --policies AdmitAboveLastFrozen
+K2_ARF_both_25_s2027 poker-lsn-1-2vsAll ARF 10 2027 --block 1 --budget 1721025 --every 8999 --policies AdmitAboveLastFrozen
+K2_ARF_both_25_s3061 poker-lsn-1-2vsAll ARF 10 3061 --block 1 --budget 1803088 --every 8999 --policies AdmitAboveLastFrozen
+K2_ARF_both_25_s4079 poker-lsn-1-2vsAll ARF 10 4079 --block 1 --budget 1603099 --every 8999 --policies AdmitAboveLastFrozen
+K2_ARF_both_25_s5099 poker-lsn-1-2vsAll ARF 10 5099 --block 1 --budget 1513552 --every 8999 --policies AdmitAboveLastFrozen
+K2_ARF_both_50_s1009 poker-lsn-1-2vsAll ARF 10 1009 --block 1 --budget 3289416 --every 8999 --policies AdmitAboveLastFrozen
+K2_ARF_both_50_s2027 poker-lsn-1-2vsAll ARF 10 2027 --block 1 --budget 3442051 --every 8999 --policies AdmitAboveLastFrozen
+K2_ARF_both_50_s3061 poker-lsn-1-2vsAll ARF 10 3061 --block 1 --budget 3606176 --every 8999 --policies AdmitAboveLastFrozen
+K2_ARF_both_50_s4079 poker-lsn-1-2vsAll ARF 10 4079 --block 1 --budget 3206198 --every 8999 --policies AdmitAboveLastFrozen
+K2_ARF_both_50_s5099 poker-lsn-1-2vsAll ARF 10 5099 --block 1 --budget 3027104 --every 8999 --policies AdmitAboveLastFrozen
+K2_ARF_idea1_10_s1009 poker-lsn-1-2vsAll ARF 10 1009 --block 1 --budget 657883 --every 8999
+K2_ARF_idea1_10_s2027 poker-lsn-1-2vsAll ARF 10 2027 --block 1 --budget 688410 --every 8999
+K2_ARF_idea1_10_s3061 poker-lsn-1-2vsAll ARF 10 3061 --block 1 --budget 721235 --every 8999
+K2_ARF_idea1_10_s4079 poker-lsn-1-2vsAll ARF 10 4079 --block 1 --budget 641239 --every 8999
+K2_ARF_idea1_10_s5099 poker-lsn-1-2vsAll ARF 10 5099 --block 1 --budget 605420 --every 8999
+K2_ARF_idea1_25_s1009 poker-lsn-1-2vsAll ARF 10 1009 --block 1 --budget 1644708 --every 8999
+K2_ARF_idea1_25_s2027 poker-lsn-1-2vsAll ARF 10 2027 --block 1 --budget 1721025 --every 8999
+K2_ARF_idea1_25_s3061 poker-lsn-1-2vsAll ARF 10 3061 --block 1 --budget 1803088 --every 8999
+K2_ARF_idea1_25_s4079 poker-lsn-1-2vsAll ARF 10 4079 --block 1 --budget 1603099 --every 8999
+K2_ARF_idea1_25_s5099 poker-lsn-1-2vsAll ARF 10 5099 --block 1 --budget 1513552 --every 8999
+K2_ARF_idea1_50_s1009 poker-lsn-1-2vsAll ARF 10 1009 --block 1 --budget 3289416 --every 8999
+K2_ARF_idea1_50_s2027 poker-lsn-1-2vsAll ARF 10 2027 --block 1 --budget 3442051 --every 8999
+K2_ARF_idea1_50_s3061 poker-lsn-1-2vsAll ARF 10 3061 --block 1 --budget 3606176 --every 8999
+K2_ARF_idea1_50_s4079 poker-lsn-1-2vsAll ARF 10 4079 --block 1 --budget 3206198 --every 8999
+K2_ARF_idea1_50_s5099 poker-lsn-1-2vsAll ARF 10 5099 --block 1 --budget 3027104 --every 8999
+K2_ARF_idea2_10_s1009 poker-lsn-1-2vsAll ARF 10 1009 --block 1 --budget 657883 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_ARF_idea2_10_s2027 poker-lsn-1-2vsAll ARF 10 2027 --block 1 --budget 688410 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_ARF_idea2_10_s3061 poker-lsn-1-2vsAll ARF 10 3061 --block 1 --budget 721235 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_ARF_idea2_10_s4079 poker-lsn-1-2vsAll ARF 10 4079 --block 1 --budget 641239 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_ARF_idea2_10_s5099 poker-lsn-1-2vsAll ARF 10 5099 --block 1 --budget 605420 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_ARF_idea2_25_s1009 poker-lsn-1-2vsAll ARF 10 1009 --block 1 --budget 1644708 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_ARF_idea2_25_s2027 poker-lsn-1-2vsAll ARF 10 2027 --block 1 --budget 1721025 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_ARF_idea2_25_s3061 poker-lsn-1-2vsAll ARF 10 3061 --block 1 --budget 1803088 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_ARF_idea2_25_s4079 poker-lsn-1-2vsAll ARF 10 4079 --block 1 --budget 1603099 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_ARF_idea2_25_s5099 poker-lsn-1-2vsAll ARF 10 5099 --block 1 --budget 1513552 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_ARF_idea2_50_s1009 poker-lsn-1-2vsAll ARF 10 1009 --block 1 --budget 3289416 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_ARF_idea2_50_s2027 poker-lsn-1-2vsAll ARF 10 2027 --block 1 --budget 3442051 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_ARF_idea2_50_s3061 poker-lsn-1-2vsAll ARF 10 3061 --block 1 --budget 3606176 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_ARF_idea2_50_s4079 poker-lsn-1-2vsAll ARF 10 4079 --block 1 --budget 3206198 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_ARF_idea2_50_s5099 poker-lsn-1-2vsAll ARF 10 5099 --block 1 --budget 3027104 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_ARF_none_s1009 poker-lsn-1-2vsAll ARF 10 1009 --block 1 --every 8999
+K2_ARF_none_s2027 poker-lsn-1-2vsAll ARF 10 2027 --block 1 --every 8999
+K2_ARF_none_s3061 poker-lsn-1-2vsAll ARF 10 3061 --block 1 --every 8999
+K2_ARF_none_s4079 poker-lsn-1-2vsAll ARF 10 4079 --block 1 --every 8999
+K2_ARF_none_s5099 poker-lsn-1-2vsAll ARF 10 5099 --block 1 --every 8999
+K2_BAG_base_10_s1009 poker-lsn-1-2vsAll BAG 10 1009 --block 1 --budget 5515786 --every 8999 --policies EmptyWakeCost
+K2_BAG_base_10_s2027 poker-lsn-1-2vsAll BAG 10 2027 --block 1 --budget 5541051 --every 8999 --policies EmptyWakeCost
+K2_BAG_base_10_s3061 poker-lsn-1-2vsAll BAG 10 3061 --block 1 --budget 5445459 --every 8999 --policies EmptyWakeCost
+K2_BAG_base_10_s4079 poker-lsn-1-2vsAll BAG 10 4079 --block 1 --budget 5394469 --every 8999 --policies EmptyWakeCost
+K2_BAG_base_10_s5099 poker-lsn-1-2vsAll BAG 10 5099 --block 1 --budget 5544791 --every 8999 --policies EmptyWakeCost
+K2_BAG_base_25_s1009 poker-lsn-1-2vsAll BAG 10 1009 --block 1 --budget 13789465 --every 8999 --policies EmptyWakeCost
+K2_BAG_base_25_s2027 poker-lsn-1-2vsAll BAG 10 2027 --block 1 --budget 13852628 --every 8999 --policies EmptyWakeCost
+K2_BAG_base_25_s3061 poker-lsn-1-2vsAll BAG 10 3061 --block 1 --budget 13613648 --every 8999 --policies EmptyWakeCost
+K2_BAG_base_25_s4079 poker-lsn-1-2vsAll BAG 10 4079 --block 1 --budget 13486173 --every 8999 --policies EmptyWakeCost
+K2_BAG_base_25_s5099 poker-lsn-1-2vsAll BAG 10 5099 --block 1 --budget 13861977 --every 8999 --policies EmptyWakeCost
+K2_BAG_base_50_s1009 poker-lsn-1-2vsAll BAG 10 1009 --block 1 --budget 27578930 --every 8999 --policies EmptyWakeCost
+K2_BAG_base_50_s2027 poker-lsn-1-2vsAll BAG 10 2027 --block 1 --budget 27705257 --every 8999 --policies EmptyWakeCost
+K2_BAG_base_50_s3061 poker-lsn-1-2vsAll BAG 10 3061 --block 1 --budget 27227296 --every 8999 --policies EmptyWakeCost
+K2_BAG_base_50_s4079 poker-lsn-1-2vsAll BAG 10 4079 --block 1 --budget 26972347 --every 8999 --policies EmptyWakeCost
+K2_BAG_base_50_s5099 poker-lsn-1-2vsAll BAG 10 5099 --block 1 --budget 27723955 --every 8999 --policies EmptyWakeCost
+K2_BAG_both_10_s1009 poker-lsn-1-2vsAll BAG 10 1009 --block 1 --budget 5515786 --every 8999 --policies AdmitAboveLastFrozen
+K2_BAG_both_10_s2027 poker-lsn-1-2vsAll BAG 10 2027 --block 1 --budget 5541051 --every 8999 --policies AdmitAboveLastFrozen
+K2_BAG_both_10_s3061 poker-lsn-1-2vsAll BAG 10 3061 --block 1 --budget 5445459 --every 8999 --policies AdmitAboveLastFrozen
+K2_BAG_both_10_s4079 poker-lsn-1-2vsAll BAG 10 4079 --block 1 --budget 5394469 --every 8999 --policies AdmitAboveLastFrozen
+K2_BAG_both_10_s5099 poker-lsn-1-2vsAll BAG 10 5099 --block 1 --budget 5544791 --every 8999 --policies AdmitAboveLastFrozen
+K2_BAG_both_25_s1009 poker-lsn-1-2vsAll BAG 10 1009 --block 1 --budget 13789465 --every 8999 --policies AdmitAboveLastFrozen
+K2_BAG_both_25_s2027 poker-lsn-1-2vsAll BAG 10 2027 --block 1 --budget 13852628 --every 8999 --policies AdmitAboveLastFrozen
+K2_BAG_both_25_s3061 poker-lsn-1-2vsAll BAG 10 3061 --block 1 --budget 13613648 --every 8999 --policies AdmitAboveLastFrozen
+K2_BAG_both_25_s4079 poker-lsn-1-2vsAll BAG 10 4079 --block 1 --budget 13486173 --every 8999 --policies AdmitAboveLastFrozen
+K2_BAG_both_25_s5099 poker-lsn-1-2vsAll BAG 10 5099 --block 1 --budget 13861977 --every 8999 --policies AdmitAboveLastFrozen
+K2_BAG_both_50_s1009 poker-lsn-1-2vsAll BAG 10 1009 --block 1 --budget 27578930 --every 8999 --policies AdmitAboveLastFrozen
+K2_BAG_both_50_s2027 poker-lsn-1-2vsAll BAG 10 2027 --block 1 --budget 27705257 --every 8999 --policies AdmitAboveLastFrozen
+K2_BAG_both_50_s3061 poker-lsn-1-2vsAll BAG 10 3061 --block 1 --budget 27227296 --every 8999 --policies AdmitAboveLastFrozen
+K2_BAG_both_50_s4079 poker-lsn-1-2vsAll BAG 10 4079 --block 1 --budget 26972347 --every 8999 --policies AdmitAboveLastFrozen
+K2_BAG_both_50_s5099 poker-lsn-1-2vsAll BAG 10 5099 --block 1 --budget 27723955 --every 8999 --policies AdmitAboveLastFrozen
+K2_BAG_idea1_10_s1009 poker-lsn-1-2vsAll BAG 10 1009 --block 1 --budget 5515786 --every 8999
+K2_BAG_idea1_10_s2027 poker-lsn-1-2vsAll BAG 10 2027 --block 1 --budget 5541051 --every 8999
+K2_BAG_idea1_10_s3061 poker-lsn-1-2vsAll BAG 10 3061 --block 1 --budget 5445459 --every 8999
+K2_BAG_idea1_10_s4079 poker-lsn-1-2vsAll BAG 10 4079 --block 1 --budget 5394469 --every 8999
+K2_BAG_idea1_10_s5099 poker-lsn-1-2vsAll BAG 10 5099 --block 1 --budget 5544791 --every 8999
+K2_BAG_idea1_25_s1009 poker-lsn-1-2vsAll BAG 10 1009 --block 1 --budget 13789465 --every 8999
+K2_BAG_idea1_25_s2027 poker-lsn-1-2vsAll BAG 10 2027 --block 1 --budget 13852628 --every 8999
+K2_BAG_idea1_25_s3061 poker-lsn-1-2vsAll BAG 10 3061 --block 1 --budget 13613648 --every 8999
+K2_BAG_idea1_25_s4079 poker-lsn-1-2vsAll BAG 10 4079 --block 1 --budget 13486173 --every 8999
+K2_BAG_idea1_25_s5099 poker-lsn-1-2vsAll BAG 10 5099 --block 1 --budget 13861977 --every 8999
+K2_BAG_idea1_50_s1009 poker-lsn-1-2vsAll BAG 10 1009 --block 1 --budget 27578930 --every 8999
+K2_BAG_idea1_50_s2027 poker-lsn-1-2vsAll BAG 10 2027 --block 1 --budget 27705257 --every 8999
+K2_BAG_idea1_50_s3061 poker-lsn-1-2vsAll BAG 10 3061 --block 1 --budget 27227296 --every 8999
+K2_BAG_idea1_50_s4079 poker-lsn-1-2vsAll BAG 10 4079 --block 1 --budget 26972347 --every 8999
+K2_BAG_idea1_50_s5099 poker-lsn-1-2vsAll BAG 10 5099 --block 1 --budget 27723955 --every 8999
+K2_BAG_idea2_10_s1009 poker-lsn-1-2vsAll BAG 10 1009 --block 1 --budget 5515786 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_BAG_idea2_10_s2027 poker-lsn-1-2vsAll BAG 10 2027 --block 1 --budget 5541051 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_BAG_idea2_10_s3061 poker-lsn-1-2vsAll BAG 10 3061 --block 1 --budget 5445459 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_BAG_idea2_10_s4079 poker-lsn-1-2vsAll BAG 10 4079 --block 1 --budget 5394469 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_BAG_idea2_10_s5099 poker-lsn-1-2vsAll BAG 10 5099 --block 1 --budget 5544791 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_BAG_idea2_25_s1009 poker-lsn-1-2vsAll BAG 10 1009 --block 1 --budget 13789465 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_BAG_idea2_25_s2027 poker-lsn-1-2vsAll BAG 10 2027 --block 1 --budget 13852628 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_BAG_idea2_25_s3061 poker-lsn-1-2vsAll BAG 10 3061 --block 1 --budget 13613648 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_BAG_idea2_25_s4079 poker-lsn-1-2vsAll BAG 10 4079 --block 1 --budget 13486173 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_BAG_idea2_25_s5099 poker-lsn-1-2vsAll BAG 10 5099 --block 1 --budget 13861977 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_BAG_idea2_50_s1009 poker-lsn-1-2vsAll BAG 10 1009 --block 1 --budget 27578930 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_BAG_idea2_50_s2027 poker-lsn-1-2vsAll BAG 10 2027 --block 1 --budget 27705257 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_BAG_idea2_50_s3061 poker-lsn-1-2vsAll BAG 10 3061 --block 1 --budget 27227296 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_BAG_idea2_50_s4079 poker-lsn-1-2vsAll BAG 10 4079 --block 1 --budget 26972347 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_BAG_idea2_50_s5099 poker-lsn-1-2vsAll BAG 10 5099 --block 1 --budget 27723955 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_BAG_none_s1009 poker-lsn-1-2vsAll BAG 10 1009 --block 1 --every 8999
+K2_BAG_none_s2027 poker-lsn-1-2vsAll BAG 10 2027 --block 1 --every 8999
+K2_BAG_none_s3061 poker-lsn-1-2vsAll BAG 10 3061 --block 1 --every 8999
+K2_BAG_none_s4079 poker-lsn-1-2vsAll BAG 10 4079 --block 1 --every 8999
+K2_BAG_none_s5099 poker-lsn-1-2vsAll BAG 10 5099 --block 1 --every 8999
+K2_HT_base_10_s1009 poker-lsn-1-2vsAll HT 1 1009 --block 1 --budget 569596 --every 8999 --policies EmptyWakeCost
+K2_HT_base_25_s1009 poker-lsn-1-2vsAll HT 1 1009 --block 1 --budget 1423991 --every 8999 --policies EmptyWakeCost
+K2_HT_base_50_s1009 poker-lsn-1-2vsAll HT 1 1009 --block 1 --budget 2847982 --every 8999 --policies EmptyWakeCost
+K2_HT_both_10_s1009 poker-lsn-1-2vsAll HT 1 1009 --block 1 --budget 569596 --every 8999 --policies AdmitAboveLastFrozen
+K2_HT_both_25_s1009 poker-lsn-1-2vsAll HT 1 1009 --block 1 --budget 1423991 --every 8999 --policies AdmitAboveLastFrozen
+K2_HT_both_50_s1009 poker-lsn-1-2vsAll HT 1 1009 --block 1 --budget 2847982 --every 8999 --policies AdmitAboveLastFrozen
+K2_HT_idea1_10_s1009 poker-lsn-1-2vsAll HT 1 1009 --block 1 --budget 569596 --every 8999
+K2_HT_idea1_25_s1009 poker-lsn-1-2vsAll HT 1 1009 --block 1 --budget 1423991 --every 8999
+K2_HT_idea1_50_s1009 poker-lsn-1-2vsAll HT 1 1009 --block 1 --budget 2847982 --every 8999
+K2_HT_idea2_10_s1009 poker-lsn-1-2vsAll HT 1 1009 --block 1 --budget 569596 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_HT_idea2_25_s1009 poker-lsn-1-2vsAll HT 1 1009 --block 1 --budget 1423991 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_HT_idea2_50_s1009 poker-lsn-1-2vsAll HT 1 1009 --block 1 --budget 2847982 --every 8999 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K2_HT_none_s1009 poker-lsn-1-2vsAll HT 1 1009 --block 1 --every 8999
+K_ARF_base_10_s1009 KDDCup ARF 10 1009 --block 1 --budget 689902 --every 12350 --policies EmptyWakeCost
+K_ARF_base_10_s2027 KDDCup ARF 10 2027 --block 1 --budget 477551 --every 12350 --policies EmptyWakeCost
+K_ARF_base_10_s3061 KDDCup ARF 10 3061 --block 1 --budget 534831 --every 12350 --policies EmptyWakeCost
+K_ARF_base_10_s4079 KDDCup ARF 10 4079 --block 1 --budget 334312 --every 12350 --policies EmptyWakeCost
+K_ARF_base_10_s5099 KDDCup ARF 10 5099 --block 1 --budget 404579 --every 12350 --policies EmptyWakeCost
+K_ARF_base_25_s1009 KDDCup ARF 10 1009 --block 1 --budget 1724756 --every 12350 --policies EmptyWakeCost
+K_ARF_base_25_s2027 KDDCup ARF 10 2027 --block 1 --budget 1193878 --every 12350 --policies EmptyWakeCost
+K_ARF_base_25_s3061 KDDCup ARF 10 3061 --block 1 --budget 1337077 --every 12350 --policies EmptyWakeCost
+K_ARF_base_25_s4079 KDDCup ARF 10 4079 --block 1 --budget 835780 --every 12350 --policies EmptyWakeCost
+K_ARF_base_25_s5099 KDDCup ARF 10 5099 --block 1 --budget 1011449 --every 12350 --policies EmptyWakeCost
+K_ARF_base_50_s1009 KDDCup ARF 10 1009 --block 1 --budget 3449513 --every 12350 --policies EmptyWakeCost
+K_ARF_base_50_s2027 KDDCup ARF 10 2027 --block 1 --budget 2387757 --every 12350 --policies EmptyWakeCost
+K_ARF_base_50_s3061 KDDCup ARF 10 3061 --block 1 --budget 2674155 --every 12350 --policies EmptyWakeCost
+K_ARF_base_50_s4079 KDDCup ARF 10 4079 --block 1 --budget 1671561 --every 12350 --policies EmptyWakeCost
+K_ARF_base_50_s5099 KDDCup ARF 10 5099 --block 1 --budget 2022898 --every 12350 --policies EmptyWakeCost
+K_ARF_both_10_s1009 KDDCup ARF 10 1009 --block 1 --budget 689902 --every 12350 --policies AdmitAboveLastFrozen
+K_ARF_both_10_s2027 KDDCup ARF 10 2027 --block 1 --budget 477551 --every 12350 --policies AdmitAboveLastFrozen
+K_ARF_both_10_s3061 KDDCup ARF 10 3061 --block 1 --budget 534831 --every 12350 --policies AdmitAboveLastFrozen
+K_ARF_both_10_s4079 KDDCup ARF 10 4079 --block 1 --budget 334312 --every 12350 --policies AdmitAboveLastFrozen
+K_ARF_both_10_s5099 KDDCup ARF 10 5099 --block 1 --budget 404579 --every 12350 --policies AdmitAboveLastFrozen
+K_ARF_both_25_s1009 KDDCup ARF 10 1009 --block 1 --budget 1724756 --every 12350 --policies AdmitAboveLastFrozen
+K_ARF_both_25_s2027 KDDCup ARF 10 2027 --block 1 --budget 1193878 --every 12350 --policies AdmitAboveLastFrozen
+K_ARF_both_25_s3061 KDDCup ARF 10 3061 --block 1 --budget 1337077 --every 12350 --policies AdmitAboveLastFrozen
+K_ARF_both_25_s4079 KDDCup ARF 10 4079 --block 1 --budget 835780 --every 12350 --policies AdmitAboveLastFrozen
+K_ARF_both_25_s5099 KDDCup ARF 10 5099 --block 1 --budget 1011449 --every 12350 --policies AdmitAboveLastFrozen
+K_ARF_both_50_s1009 KDDCup ARF 10 1009 --block 1 --budget 3449513 --every 12350 --policies AdmitAboveLastFrozen
+K_ARF_both_50_s2027 KDDCup ARF 10 2027 --block 1 --budget 2387757 --every 12350 --policies AdmitAboveLastFrozen
+K_ARF_both_50_s3061 KDDCup ARF 10 3061 --block 1 --budget 2674155 --every 12350 --policies AdmitAboveLastFrozen
+K_ARF_both_50_s4079 KDDCup ARF 10 4079 --block 1 --budget 1671561 --every 12350 --policies AdmitAboveLastFrozen
+K_ARF_both_50_s5099 KDDCup ARF 10 5099 --block 1 --budget 2022898 --every 12350 --policies AdmitAboveLastFrozen
+K_ARF_idea1_10_s1009 KDDCup ARF 10 1009 --block 1 --budget 689902 --every 12350
+K_ARF_idea1_10_s2027 KDDCup ARF 10 2027 --block 1 --budget 477551 --every 12350
+K_ARF_idea1_10_s3061 KDDCup ARF 10 3061 --block 1 --budget 534831 --every 12350
+K_ARF_idea1_10_s4079 KDDCup ARF 10 4079 --block 1 --budget 334312 --every 12350
+K_ARF_idea1_10_s5099 KDDCup ARF 10 5099 --block 1 --budget 404579 --every 12350
+K_ARF_idea1_25_s1009 KDDCup ARF 10 1009 --block 1 --budget 1724756 --every 12350
+K_ARF_idea1_25_s2027 KDDCup ARF 10 2027 --block 1 --budget 1193878 --every 12350
+K_ARF_idea1_25_s3061 KDDCup ARF 10 3061 --block 1 --budget 1337077 --every 12350
+K_ARF_idea1_25_s4079 KDDCup ARF 10 4079 --block 1 --budget 835780 --every 12350
+K_ARF_idea1_25_s5099 KDDCup ARF 10 5099 --block 1 --budget 1011449 --every 12350
+K_ARF_idea1_50_s1009 KDDCup ARF 10 1009 --block 1 --budget 3449513 --every 12350
+K_ARF_idea1_50_s2027 KDDCup ARF 10 2027 --block 1 --budget 2387757 --every 12350
+K_ARF_idea1_50_s3061 KDDCup ARF 10 3061 --block 1 --budget 2674155 --every 12350
+K_ARF_idea1_50_s4079 KDDCup ARF 10 4079 --block 1 --budget 1671561 --every 12350
+K_ARF_idea1_50_s5099 KDDCup ARF 10 5099 --block 1 --budget 2022898 --every 12350
+K_ARF_idea2_10_s1009 KDDCup ARF 10 1009 --block 1 --budget 689902 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_ARF_idea2_10_s2027 KDDCup ARF 10 2027 --block 1 --budget 477551 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_ARF_idea2_10_s3061 KDDCup ARF 10 3061 --block 1 --budget 534831 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_ARF_idea2_10_s4079 KDDCup ARF 10 4079 --block 1 --budget 334312 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_ARF_idea2_10_s5099 KDDCup ARF 10 5099 --block 1 --budget 404579 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_ARF_idea2_25_s1009 KDDCup ARF 10 1009 --block 1 --budget 1724756 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_ARF_idea2_25_s2027 KDDCup ARF 10 2027 --block 1 --budget 1193878 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_ARF_idea2_25_s3061 KDDCup ARF 10 3061 --block 1 --budget 1337077 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_ARF_idea2_25_s4079 KDDCup ARF 10 4079 --block 1 --budget 835780 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_ARF_idea2_25_s5099 KDDCup ARF 10 5099 --block 1 --budget 1011449 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_ARF_idea2_50_s1009 KDDCup ARF 10 1009 --block 1 --budget 3449513 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_ARF_idea2_50_s2027 KDDCup ARF 10 2027 --block 1 --budget 2387757 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_ARF_idea2_50_s3061 KDDCup ARF 10 3061 --block 1 --budget 2674155 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_ARF_idea2_50_s4079 KDDCup ARF 10 4079 --block 1 --budget 1671561 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_ARF_idea2_50_s5099 KDDCup ARF 10 5099 --block 1 --budget 2022898 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_ARF_none_s1009 KDDCup ARF 10 1009 --block 1 --every 12350
+K_ARF_none_s2027 KDDCup ARF 10 2027 --block 1 --every 12350
+K_ARF_none_s3061 KDDCup ARF 10 3061 --block 1 --every 12350
+K_ARF_none_s4079 KDDCup ARF 10 4079 --block 1 --every 12350
+K_ARF_none_s5099 KDDCup ARF 10 5099 --block 1 --every 12350
+K_BAG_base_10_s1009 KDDCup BAG 10 1009 --block 1 --budget 11105363 --every 12350 --policies EmptyWakeCost
+K_BAG_base_10_s2027 KDDCup BAG 10 2027 --block 1 --budget 12309824 --every 12350 --policies EmptyWakeCost
+K_BAG_base_10_s3061 KDDCup BAG 10 3061 --block 1 --budget 12105213 --every 12350 --policies EmptyWakeCost
+K_BAG_base_10_s4079 KDDCup BAG 10 4079 --block 1 --budget 12802926 --every 12350 --policies EmptyWakeCost
+K_BAG_base_10_s5099 KDDCup BAG 10 5099 --block 1 --budget 11993960 --every 12350 --policies EmptyWakeCost
+K_BAG_base_25_s1009 KDDCup BAG 10 1009 --block 1 --budget 27763408 --every 12350 --policies EmptyWakeCost
+K_BAG_base_25_s2027 KDDCup BAG 10 2027 --block 1 --budget 30774561 --every 12350 --policies EmptyWakeCost
+K_BAG_base_25_s3061 KDDCup BAG 10 3061 --block 1 --budget 30263034 --every 12350 --policies EmptyWakeCost
+K_BAG_base_25_s4079 KDDCup BAG 10 4079 --block 1 --budget 32007315 --every 12350 --policies EmptyWakeCost
+K_BAG_base_25_s5099 KDDCup BAG 10 5099 --block 1 --budget 29984902 --every 12350 --policies EmptyWakeCost
+K_BAG_base_50_s1009 KDDCup BAG 10 1009 --block 1 --budget 55526816 --every 12350 --policies EmptyWakeCost
+K_BAG_base_50_s2027 KDDCup BAG 10 2027 --block 1 --budget 61549123 --every 12350 --policies EmptyWakeCost
+K_BAG_base_50_s3061 KDDCup BAG 10 3061 --block 1 --budget 60526068 --every 12350 --policies EmptyWakeCost
+K_BAG_base_50_s4079 KDDCup BAG 10 4079 --block 1 --budget 64014630 --every 12350 --policies EmptyWakeCost
+K_BAG_base_50_s5099 KDDCup BAG 10 5099 --block 1 --budget 59969804 --every 12350 --policies EmptyWakeCost
+K_BAG_both_10_s1009 KDDCup BAG 10 1009 --block 1 --budget 11105363 --every 12350 --policies AdmitAboveLastFrozen
+K_BAG_both_10_s2027 KDDCup BAG 10 2027 --block 1 --budget 12309824 --every 12350 --policies AdmitAboveLastFrozen
+K_BAG_both_10_s3061 KDDCup BAG 10 3061 --block 1 --budget 12105213 --every 12350 --policies AdmitAboveLastFrozen
+K_BAG_both_10_s4079 KDDCup BAG 10 4079 --block 1 --budget 12802926 --every 12350 --policies AdmitAboveLastFrozen
+K_BAG_both_10_s5099 KDDCup BAG 10 5099 --block 1 --budget 11993960 --every 12350 --policies AdmitAboveLastFrozen
+K_BAG_both_25_s1009 KDDCup BAG 10 1009 --block 1 --budget 27763408 --every 12350 --policies AdmitAboveLastFrozen
+K_BAG_both_25_s2027 KDDCup BAG 10 2027 --block 1 --budget 30774561 --every 12350 --policies AdmitAboveLastFrozen
+K_BAG_both_25_s3061 KDDCup BAG 10 3061 --block 1 --budget 30263034 --every 12350 --policies AdmitAboveLastFrozen
+K_BAG_both_25_s4079 KDDCup BAG 10 4079 --block 1 --budget 32007315 --every 12350 --policies AdmitAboveLastFrozen
+K_BAG_both_25_s5099 KDDCup BAG 10 5099 --block 1 --budget 29984902 --every 12350 --policies AdmitAboveLastFrozen
+K_BAG_both_50_s1009 KDDCup BAG 10 1009 --block 1 --budget 55526816 --every 12350 --policies AdmitAboveLastFrozen
+K_BAG_both_50_s2027 KDDCup BAG 10 2027 --block 1 --budget 61549123 --every 12350 --policies AdmitAboveLastFrozen
+K_BAG_both_50_s3061 KDDCup BAG 10 3061 --block 1 --budget 60526068 --every 12350 --policies AdmitAboveLastFrozen
+K_BAG_both_50_s4079 KDDCup BAG 10 4079 --block 1 --budget 64014630 --every 12350 --policies AdmitAboveLastFrozen
+K_BAG_both_50_s5099 KDDCup BAG 10 5099 --block 1 --budget 59969804 --every 12350 --policies AdmitAboveLastFrozen
+K_BAG_idea1_10_s1009 KDDCup BAG 10 1009 --block 1 --budget 11105363 --every 12350
+K_BAG_idea1_10_s2027 KDDCup BAG 10 2027 --block 1 --budget 12309824 --every 12350
+K_BAG_idea1_10_s3061 KDDCup BAG 10 3061 --block 1 --budget 12105213 --every 12350
+K_BAG_idea1_10_s4079 KDDCup BAG 10 4079 --block 1 --budget 12802926 --every 12350
+K_BAG_idea1_10_s5099 KDDCup BAG 10 5099 --block 1 --budget 11993960 --every 12350
+K_BAG_idea1_25_s1009 KDDCup BAG 10 1009 --block 1 --budget 27763408 --every 12350
+K_BAG_idea1_25_s2027 KDDCup BAG 10 2027 --block 1 --budget 30774561 --every 12350
+K_BAG_idea1_25_s3061 KDDCup BAG 10 3061 --block 1 --budget 30263034 --every 12350
+K_BAG_idea1_25_s4079 KDDCup BAG 10 4079 --block 1 --budget 32007315 --every 12350
+K_BAG_idea1_25_s5099 KDDCup BAG 10 5099 --block 1 --budget 29984902 --every 12350
+K_BAG_idea1_50_s1009 KDDCup BAG 10 1009 --block 1 --budget 55526816 --every 12350
+K_BAG_idea1_50_s2027 KDDCup BAG 10 2027 --block 1 --budget 61549123 --every 12350
+K_BAG_idea1_50_s3061 KDDCup BAG 10 3061 --block 1 --budget 60526068 --every 12350
+K_BAG_idea1_50_s4079 KDDCup BAG 10 4079 --block 1 --budget 64014630 --every 12350
+K_BAG_idea1_50_s5099 KDDCup BAG 10 5099 --block 1 --budget 59969804 --every 12350
+K_BAG_idea2_10_s1009 KDDCup BAG 10 1009 --block 1 --budget 11105363 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_BAG_idea2_10_s2027 KDDCup BAG 10 2027 --block 1 --budget 12309824 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_BAG_idea2_10_s3061 KDDCup BAG 10 3061 --block 1 --budget 12105213 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_BAG_idea2_10_s4079 KDDCup BAG 10 4079 --block 1 --budget 12802926 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_BAG_idea2_10_s5099 KDDCup BAG 10 5099 --block 1 --budget 11993960 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_BAG_idea2_25_s1009 KDDCup BAG 10 1009 --block 1 --budget 27763408 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_BAG_idea2_25_s2027 KDDCup BAG 10 2027 --block 1 --budget 30774561 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_BAG_idea2_25_s3061 KDDCup BAG 10 3061 --block 1 --budget 30263034 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_BAG_idea2_25_s4079 KDDCup BAG 10 4079 --block 1 --budget 32007315 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_BAG_idea2_25_s5099 KDDCup BAG 10 5099 --block 1 --budget 29984902 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_BAG_idea2_50_s1009 KDDCup BAG 10 1009 --block 1 --budget 55526816 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_BAG_idea2_50_s2027 KDDCup BAG 10 2027 --block 1 --budget 61549123 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_BAG_idea2_50_s3061 KDDCup BAG 10 3061 --block 1 --budget 60526068 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_BAG_idea2_50_s4079 KDDCup BAG 10 4079 --block 1 --budget 64014630 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_BAG_idea2_50_s5099 KDDCup BAG 10 5099 --block 1 --budget 59969804 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_BAG_none_s1009 KDDCup BAG 10 1009 --block 1 --every 12350
+K_BAG_none_s2027 KDDCup BAG 10 2027 --block 1 --every 12350
+K_BAG_none_s3061 KDDCup BAG 10 3061 --block 1 --every 12350
+K_BAG_none_s4079 KDDCup BAG 10 4079 --block 1 --every 12350
+K_BAG_none_s5099 KDDCup BAG 10 5099 --block 1 --every 12350
+K_HT_base_10_s1009 KDDCup HT 1 1009 --block 1 --budget 1899996 --every 12350 --policies EmptyWakeCost
+K_HT_base_25_s1009 KDDCup HT 1 1009 --block 1 --budget 4749991 --every 12350 --policies EmptyWakeCost
+K_HT_base_50_s1009 KDDCup HT 1 1009 --block 1 --budget 9499983 --every 12350 --policies EmptyWakeCost
+K_HT_both_10_s1009 KDDCup HT 1 1009 --block 1 --budget 1899996 --every 12350 --policies AdmitAboveLastFrozen
+K_HT_both_25_s1009 KDDCup HT 1 1009 --block 1 --budget 4749991 --every 12350 --policies AdmitAboveLastFrozen
+K_HT_both_50_s1009 KDDCup HT 1 1009 --block 1 --budget 9499983 --every 12350 --policies AdmitAboveLastFrozen
+K_HT_idea1_10_s1009 KDDCup HT 1 1009 --block 1 --budget 1899996 --every 12350
+K_HT_idea1_25_s1009 KDDCup HT 1 1009 --block 1 --budget 4749991 --every 12350
+K_HT_idea1_50_s1009 KDDCup HT 1 1009 --block 1 --budget 9499983 --every 12350
+K_HT_idea2_10_s1009 KDDCup HT 1 1009 --block 1 --budget 1899996 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_HT_idea2_25_s1009 KDDCup HT 1 1009 --block 1 --budget 4749991 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_HT_idea2_50_s1009 KDDCup HT 1 1009 --block 1 --budget 9499983 --every 12350 --policies EmptyWakeCost,AdmitAboveLastFrozen
+K_HT_none_s1009 KDDCup HT 1 1009 --block 1 --every 12350
+N_ARF_base_10_s1009 census ARF 10 1009 --block 1 --budget 4813876 --every 7482 --policies EmptyWakeCost
+N_ARF_base_10_s2027 census ARF 10 2027 --block 1 --budget 4897155 --every 7482 --policies EmptyWakeCost
+N_ARF_base_10_s3061 census ARF 10 3061 --block 1 --budget 4444412 --every 7482 --policies EmptyWakeCost
+N_ARF_base_10_s4079 census ARF 10 4079 --block 1 --budget 5557386 --every 7482 --policies EmptyWakeCost
+N_ARF_base_10_s5099 census ARF 10 5099 --block 1 --budget 3546953 --every 7482 --policies EmptyWakeCost
+N_ARF_base_25_s1009 census ARF 10 1009 --block 1 --budget 12034690 --every 7482 --policies EmptyWakeCost
+N_ARF_base_25_s2027 census ARF 10 2027 --block 1 --budget 12242888 --every 7482 --policies EmptyWakeCost
+N_ARF_base_25_s3061 census ARF 10 3061 --block 1 --budget 11111032 --every 7482 --policies EmptyWakeCost
+N_ARF_base_25_s4079 census ARF 10 4079 --block 1 --budget 13893466 --every 7482 --policies EmptyWakeCost
+N_ARF_base_25_s5099 census ARF 10 5099 --block 1 --budget 8867384 --every 7482 --policies EmptyWakeCost
+N_ARF_base_50_s1009 census ARF 10 1009 --block 1 --budget 24069381 --every 7482 --policies EmptyWakeCost
+N_ARF_base_50_s2027 census ARF 10 2027 --block 1 --budget 24485777 --every 7482 --policies EmptyWakeCost
+N_ARF_base_50_s3061 census ARF 10 3061 --block 1 --budget 22222064 --every 7482 --policies EmptyWakeCost
+N_ARF_base_50_s4079 census ARF 10 4079 --block 1 --budget 27786933 --every 7482 --policies EmptyWakeCost
+N_ARF_base_50_s5099 census ARF 10 5099 --block 1 --budget 17734768 --every 7482 --policies EmptyWakeCost
+N_ARF_both_10_s1009 census ARF 10 1009 --block 1 --budget 4813876 --every 7482 --policies AdmitAboveLastFrozen
+N_ARF_both_10_s2027 census ARF 10 2027 --block 1 --budget 4897155 --every 7482 --policies AdmitAboveLastFrozen
+N_ARF_both_10_s3061 census ARF 10 3061 --block 1 --budget 4444412 --every 7482 --policies AdmitAboveLastFrozen
+N_ARF_both_10_s4079 census ARF 10 4079 --block 1 --budget 5557386 --every 7482 --policies AdmitAboveLastFrozen
+N_ARF_both_10_s5099 census ARF 10 5099 --block 1 --budget 3546953 --every 7482 --policies AdmitAboveLastFrozen
+N_ARF_both_25_s1009 census ARF 10 1009 --block 1 --budget 12034690 --every 7482 --policies AdmitAboveLastFrozen
+N_ARF_both_25_s2027 census ARF 10 2027 --block 1 --budget 12242888 --every 7482 --policies AdmitAboveLastFrozen
+N_ARF_both_25_s3061 census ARF 10 3061 --block 1 --budget 11111032 --every 7482 --policies AdmitAboveLastFrozen
+N_ARF_both_25_s4079 census ARF 10 4079 --block 1 --budget 13893466 --every 7482 --policies AdmitAboveLastFrozen
+N_ARF_both_25_s5099 census ARF 10 5099 --block 1 --budget 8867384 --every 7482 --policies AdmitAboveLastFrozen
+N_ARF_both_50_s1009 census ARF 10 1009 --block 1 --budget 24069381 --every 7482 --policies AdmitAboveLastFrozen
+N_ARF_both_50_s2027 census ARF 10 2027 --block 1 --budget 24485777 --every 7482 --policies AdmitAboveLastFrozen
+N_ARF_both_50_s3061 census ARF 10 3061 --block 1 --budget 22222064 --every 7482 --policies AdmitAboveLastFrozen
+N_ARF_both_50_s4079 census ARF 10 4079 --block 1 --budget 27786933 --every 7482 --policies AdmitAboveLastFrozen
+N_ARF_both_50_s5099 census ARF 10 5099 --block 1 --budget 17734768 --every 7482 --policies AdmitAboveLastFrozen
+N_ARF_idea1_10_s1009 census ARF 10 1009 --block 1 --budget 4813876 --every 7482
+N_ARF_idea1_10_s2027 census ARF 10 2027 --block 1 --budget 4897155 --every 7482
+N_ARF_idea1_10_s3061 census ARF 10 3061 --block 1 --budget 4444412 --every 7482
+N_ARF_idea1_10_s4079 census ARF 10 4079 --block 1 --budget 5557386 --every 7482
+N_ARF_idea1_10_s5099 census ARF 10 5099 --block 1 --budget 3546953 --every 7482
+N_ARF_idea1_25_s1009 census ARF 10 1009 --block 1 --budget 12034690 --every 7482
+N_ARF_idea1_25_s2027 census ARF 10 2027 --block 1 --budget 12242888 --every 7482
+N_ARF_idea1_25_s3061 census ARF 10 3061 --block 1 --budget 11111032 --every 7482
+N_ARF_idea1_25_s4079 census ARF 10 4079 --block 1 --budget 13893466 --every 7482
+N_ARF_idea1_25_s5099 census ARF 10 5099 --block 1 --budget 8867384 --every 7482
+N_ARF_idea1_50_s1009 census ARF 10 1009 --block 1 --budget 24069381 --every 7482
+N_ARF_idea1_50_s2027 census ARF 10 2027 --block 1 --budget 24485777 --every 7482
+N_ARF_idea1_50_s3061 census ARF 10 3061 --block 1 --budget 22222064 --every 7482
+N_ARF_idea1_50_s4079 census ARF 10 4079 --block 1 --budget 27786933 --every 7482
+N_ARF_idea1_50_s5099 census ARF 10 5099 --block 1 --budget 17734768 --every 7482
+N_ARF_idea2_10_s1009 census ARF 10 1009 --block 1 --budget 4813876 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_ARF_idea2_10_s2027 census ARF 10 2027 --block 1 --budget 4897155 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_ARF_idea2_10_s3061 census ARF 10 3061 --block 1 --budget 4444412 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_ARF_idea2_10_s4079 census ARF 10 4079 --block 1 --budget 5557386 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_ARF_idea2_10_s5099 census ARF 10 5099 --block 1 --budget 3546953 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_ARF_idea2_25_s1009 census ARF 10 1009 --block 1 --budget 12034690 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_ARF_idea2_25_s2027 census ARF 10 2027 --block 1 --budget 12242888 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_ARF_idea2_25_s3061 census ARF 10 3061 --block 1 --budget 11111032 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_ARF_idea2_25_s4079 census ARF 10 4079 --block 1 --budget 13893466 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_ARF_idea2_25_s5099 census ARF 10 5099 --block 1 --budget 8867384 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_ARF_idea2_50_s1009 census ARF 10 1009 --block 1 --budget 24069381 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_ARF_idea2_50_s2027 census ARF 10 2027 --block 1 --budget 24485777 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_ARF_idea2_50_s3061 census ARF 10 3061 --block 1 --budget 22222064 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_ARF_idea2_50_s4079 census ARF 10 4079 --block 1 --budget 27786933 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_ARF_idea2_50_s5099 census ARF 10 5099 --block 1 --budget 17734768 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_ARF_none_s1009 census ARF 10 1009 --block 1 --every 7482
+N_ARF_none_s2027 census ARF 10 2027 --block 1 --every 7482
+N_ARF_none_s3061 census ARF 10 3061 --block 1 --every 7482
+N_ARF_none_s4079 census ARF 10 4079 --block 1 --every 7482
+N_ARF_none_s5099 census ARF 10 5099 --block 1 --every 7482
+N_BAG_base_10_s1009 census BAG 10 1009 --block 1 --budget 27708747 --every 7482 --policies EmptyWakeCost
+N_BAG_base_10_s2027 census BAG 10 2027 --block 1 --budget 29422581 --every 7482 --policies EmptyWakeCost
+N_BAG_base_10_s3061 census BAG 10 3061 --block 1 --budget 28225362 --every 7482 --policies EmptyWakeCost
+N_BAG_base_10_s4079 census BAG 10 4079 --block 1 --budget 29537851 --every 7482 --policies EmptyWakeCost
+N_BAG_base_10_s5099 census BAG 10 5099 --block 1 --budget 27967383 --every 7482 --policies EmptyWakeCost
+N_BAG_base_25_s1009 census BAG 10 1009 --block 1 --budget 69271869 --every 7482 --policies EmptyWakeCost
+N_BAG_base_25_s2027 census BAG 10 2027 --block 1 --budget 73556454 --every 7482 --policies EmptyWakeCost
+N_BAG_base_25_s3061 census BAG 10 3061 --block 1 --budget 70563406 --every 7482 --policies EmptyWakeCost
+N_BAG_base_25_s4079 census BAG 10 4079 --block 1 --budget 73844628 --every 7482 --policies EmptyWakeCost
+N_BAG_base_25_s5099 census BAG 10 5099 --block 1 --budget 69918457 --every 7482 --policies EmptyWakeCost
+N_BAG_base_50_s1009 census BAG 10 1009 --block 1 --budget 138543739 --every 7482 --policies EmptyWakeCost
+N_BAG_base_50_s2027 census BAG 10 2027 --block 1 --budget 147112908 --every 7482 --policies EmptyWakeCost
+N_BAG_base_50_s3061 census BAG 10 3061 --block 1 --budget 141126812 --every 7482 --policies EmptyWakeCost
+N_BAG_base_50_s4079 census BAG 10 4079 --block 1 --budget 147689257 --every 7482 --policies EmptyWakeCost
+N_BAG_base_50_s5099 census BAG 10 5099 --block 1 --budget 139836915 --every 7482 --policies EmptyWakeCost
+N_BAG_both_10_s1009 census BAG 10 1009 --block 1 --budget 27708747 --every 7482 --policies AdmitAboveLastFrozen
+N_BAG_both_10_s2027 census BAG 10 2027 --block 1 --budget 29422581 --every 7482 --policies AdmitAboveLastFrozen
+N_BAG_both_10_s3061 census BAG 10 3061 --block 1 --budget 28225362 --every 7482 --policies AdmitAboveLastFrozen
+N_BAG_both_10_s4079 census BAG 10 4079 --block 1 --budget 29537851 --every 7482 --policies AdmitAboveLastFrozen
+N_BAG_both_10_s5099 census BAG 10 5099 --block 1 --budget 27967383 --every 7482 --policies AdmitAboveLastFrozen
+N_BAG_both_25_s1009 census BAG 10 1009 --block 1 --budget 69271869 --every 7482 --policies AdmitAboveLastFrozen
+N_BAG_both_25_s2027 census BAG 10 2027 --block 1 --budget 73556454 --every 7482 --policies AdmitAboveLastFrozen
+N_BAG_both_25_s3061 census BAG 10 3061 --block 1 --budget 70563406 --every 7482 --policies AdmitAboveLastFrozen
+N_BAG_both_25_s4079 census BAG 10 4079 --block 1 --budget 73844628 --every 7482 --policies AdmitAboveLastFrozen
+N_BAG_both_25_s5099 census BAG 10 5099 --block 1 --budget 69918457 --every 7482 --policies AdmitAboveLastFrozen
+N_BAG_both_50_s1009 census BAG 10 1009 --block 1 --budget 138543739 --every 7482 --policies AdmitAboveLastFrozen
+N_BAG_both_50_s2027 census BAG 10 2027 --block 1 --budget 147112908 --every 7482 --policies AdmitAboveLastFrozen
+N_BAG_both_50_s3061 census BAG 10 3061 --block 1 --budget 141126812 --every 7482 --policies AdmitAboveLastFrozen
+N_BAG_both_50_s4079 census BAG 10 4079 --block 1 --budget 147689257 --every 7482 --policies AdmitAboveLastFrozen
+N_BAG_both_50_s5099 census BAG 10 5099 --block 1 --budget 139836915 --every 7482 --policies AdmitAboveLastFrozen
+N_BAG_idea1_10_s1009 census BAG 10 1009 --block 1 --budget 27708747 --every 7482
+N_BAG_idea1_10_s2027 census BAG 10 2027 --block 1 --budget 29422581 --every 7482
+N_BAG_idea1_10_s3061 census BAG 10 3061 --block 1 --budget 28225362 --every 7482
+N_BAG_idea1_10_s4079 census BAG 10 4079 --block 1 --budget 29537851 --every 7482
+N_BAG_idea1_10_s5099 census BAG 10 5099 --block 1 --budget 27967383 --every 7482
+N_BAG_idea1_25_s1009 census BAG 10 1009 --block 1 --budget 69271869 --every 7482
+N_BAG_idea1_25_s2027 census BAG 10 2027 --block 1 --budget 73556454 --every 7482
+N_BAG_idea1_25_s3061 census BAG 10 3061 --block 1 --budget 70563406 --every 7482
+N_BAG_idea1_25_s4079 census BAG 10 4079 --block 1 --budget 73844628 --every 7482
+N_BAG_idea1_25_s5099 census BAG 10 5099 --block 1 --budget 69918457 --every 7482
+N_BAG_idea1_50_s1009 census BAG 10 1009 --block 1 --budget 138543739 --every 7482
+N_BAG_idea1_50_s2027 census BAG 10 2027 --block 1 --budget 147112908 --every 7482
+N_BAG_idea1_50_s3061 census BAG 10 3061 --block 1 --budget 141126812 --every 7482
+N_BAG_idea1_50_s4079 census BAG 10 4079 --block 1 --budget 147689257 --every 7482
+N_BAG_idea1_50_s5099 census BAG 10 5099 --block 1 --budget 139836915 --every 7482
+N_BAG_idea2_10_s1009 census BAG 10 1009 --block 1 --budget 27708747 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_BAG_idea2_10_s2027 census BAG 10 2027 --block 1 --budget 29422581 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_BAG_idea2_10_s3061 census BAG 10 3061 --block 1 --budget 28225362 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_BAG_idea2_10_s4079 census BAG 10 4079 --block 1 --budget 29537851 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_BAG_idea2_10_s5099 census BAG 10 5099 --block 1 --budget 27967383 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_BAG_idea2_25_s1009 census BAG 10 1009 --block 1 --budget 69271869 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_BAG_idea2_25_s2027 census BAG 10 2027 --block 1 --budget 73556454 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_BAG_idea2_25_s3061 census BAG 10 3061 --block 1 --budget 70563406 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_BAG_idea2_25_s4079 census BAG 10 4079 --block 1 --budget 73844628 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_BAG_idea2_25_s5099 census BAG 10 5099 --block 1 --budget 69918457 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_BAG_idea2_50_s1009 census BAG 10 1009 --block 1 --budget 138543739 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_BAG_idea2_50_s2027 census BAG 10 2027 --block 1 --budget 147112908 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_BAG_idea2_50_s3061 census BAG 10 3061 --block 1 --budget 141126812 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_BAG_idea2_50_s4079 census BAG 10 4079 --block 1 --budget 147689257 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_BAG_idea2_50_s5099 census BAG 10 5099 --block 1 --budget 139836915 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_BAG_none_s1009 census BAG 10 1009 --block 1 --every 7482
+N_BAG_none_s2027 census BAG 10 2027 --block 1 --every 7482
+N_BAG_none_s3061 census BAG 10 3061 --block 1 --every 7482
+N_BAG_none_s4079 census BAG 10 4079 --block 1 --every 7482
+N_BAG_none_s5099 census BAG 10 5099 --block 1 --every 7482
+N_HT_base_10_s1009 census HT 1 1009 --block 1 --budget 1880181 --every 7482 --policies EmptyWakeCost
+N_HT_base_25_s1009 census HT 1 1009 --block 1 --budget 4700454 --every 7482 --policies EmptyWakeCost
+N_HT_base_50_s1009 census HT 1 1009 --block 1 --budget 9400908 --every 7482 --policies EmptyWakeCost
+N_HT_both_10_s1009 census HT 1 1009 --block 1 --budget 1880181 --every 7482 --policies AdmitAboveLastFrozen
+N_HT_both_25_s1009 census HT 1 1009 --block 1 --budget 4700454 --every 7482 --policies AdmitAboveLastFrozen
+N_HT_both_50_s1009 census HT 1 1009 --block 1 --budget 9400908 --every 7482 --policies AdmitAboveLastFrozen
+N_HT_idea1_10_s1009 census HT 1 1009 --block 1 --budget 1880181 --every 7482
+N_HT_idea1_25_s1009 census HT 1 1009 --block 1 --budget 4700454 --every 7482
+N_HT_idea1_50_s1009 census HT 1 1009 --block 1 --budget 9400908 --every 7482
+N_HT_idea2_10_s1009 census HT 1 1009 --block 1 --budget 1880181 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_HT_idea2_25_s1009 census HT 1 1009 --block 1 --budget 4700454 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_HT_idea2_50_s1009 census HT 1 1009 --block 1 --budget 9400908 --every 7482 --policies EmptyWakeCost,AdmitAboveLastFrozen
+N_HT_none_s1009 census HT 1 1009 --block 1 --every 7482
+P_ARF_base_10_s1009 PAKDD ARF 10 1009 --block 1 --budget 24444730 --every 1250 --policies EmptyWakeCost
+P_ARF_base_10_s2027 PAKDD ARF 10 2027 --block 1 --budget 25791119 --every 1250 --policies EmptyWakeCost
+P_ARF_base_10_s3061 PAKDD ARF 10 3061 --block 1 --budget 24024564 --every 1250 --policies EmptyWakeCost
+P_ARF_base_10_s4079 PAKDD ARF 10 4079 --block 1 --budget 26665032 --every 1250 --policies EmptyWakeCost
+P_ARF_base_10_s5099 PAKDD ARF 10 5099 --block 1 --budget 24013596 --every 1250 --policies EmptyWakeCost
+P_ARF_base_25_s1009 PAKDD ARF 10 1009 --block 1 --budget 61111826 --every 1250 --policies EmptyWakeCost
+P_ARF_base_25_s2027 PAKDD ARF 10 2027 --block 1 --budget 64477798 --every 1250 --policies EmptyWakeCost
+P_ARF_base_25_s3061 PAKDD ARF 10 3061 --block 1 --budget 60061412 --every 1250 --policies EmptyWakeCost
+P_ARF_base_25_s4079 PAKDD ARF 10 4079 --block 1 --budget 66662581 --every 1250 --policies EmptyWakeCost
+P_ARF_base_25_s5099 PAKDD ARF 10 5099 --block 1 --budget 60033990 --every 1250 --policies EmptyWakeCost
+P_ARF_base_50_s1009 PAKDD ARF 10 1009 --block 1 --budget 122223652 --every 1250 --policies EmptyWakeCost
+P_ARF_base_50_s2027 PAKDD ARF 10 2027 --block 1 --budget 128955597 --every 1250 --policies EmptyWakeCost
+P_ARF_base_50_s3061 PAKDD ARF 10 3061 --block 1 --budget 120122824 --every 1250 --policies EmptyWakeCost
+P_ARF_base_50_s4079 PAKDD ARF 10 4079 --block 1 --budget 133325162 --every 1250 --policies EmptyWakeCost
+P_ARF_base_50_s5099 PAKDD ARF 10 5099 --block 1 --budget 120067981 --every 1250 --policies EmptyWakeCost
+P_ARF_both_10_s1009 PAKDD ARF 10 1009 --block 1 --budget 24444730 --every 1250 --policies AdmitAboveLastFrozen
+P_ARF_both_10_s2027 PAKDD ARF 10 2027 --block 1 --budget 25791119 --every 1250 --policies AdmitAboveLastFrozen
+P_ARF_both_10_s3061 PAKDD ARF 10 3061 --block 1 --budget 24024564 --every 1250 --policies AdmitAboveLastFrozen
+P_ARF_both_10_s4079 PAKDD ARF 10 4079 --block 1 --budget 26665032 --every 1250 --policies AdmitAboveLastFrozen
+P_ARF_both_10_s5099 PAKDD ARF 10 5099 --block 1 --budget 24013596 --every 1250 --policies AdmitAboveLastFrozen
+P_ARF_both_25_s1009 PAKDD ARF 10 1009 --block 1 --budget 61111826 --every 1250 --policies AdmitAboveLastFrozen
+P_ARF_both_25_s2027 PAKDD ARF 10 2027 --block 1 --budget 64477798 --every 1250 --policies AdmitAboveLastFrozen
+P_ARF_both_25_s3061 PAKDD ARF 10 3061 --block 1 --budget 60061412 --every 1250 --policies AdmitAboveLastFrozen
+P_ARF_both_25_s4079 PAKDD ARF 10 4079 --block 1 --budget 66662581 --every 1250 --policies AdmitAboveLastFrozen
+P_ARF_both_25_s5099 PAKDD ARF 10 5099 --block 1 --budget 60033990 --every 1250 --policies AdmitAboveLastFrozen
+P_ARF_both_50_s1009 PAKDD ARF 10 1009 --block 1 --budget 122223652 --every 1250 --policies AdmitAboveLastFrozen
+P_ARF_both_50_s2027 PAKDD ARF 10 2027 --block 1 --budget 128955597 --every 1250 --policies AdmitAboveLastFrozen
+P_ARF_both_50_s3061 PAKDD ARF 10 3061 --block 1 --budget 120122824 --every 1250 --policies AdmitAboveLastFrozen
+P_ARF_both_50_s4079 PAKDD ARF 10 4079 --block 1 --budget 133325162 --every 1250 --policies AdmitAboveLastFrozen
+P_ARF_both_50_s5099 PAKDD ARF 10 5099 --block 1 --budget 120067981 --every 1250 --policies AdmitAboveLastFrozen
+P_ARF_idea1_10_s1009 PAKDD ARF 10 1009 --block 1 --budget 24444730 --every 1250
+P_ARF_idea1_10_s2027 PAKDD ARF 10 2027 --block 1 --budget 25791119 --every 1250
+P_ARF_idea1_10_s3061 PAKDD ARF 10 3061 --block 1 --budget 24024564 --every 1250
+P_ARF_idea1_10_s4079 PAKDD ARF 10 4079 --block 1 --budget 26665032 --every 1250
+P_ARF_idea1_10_s5099 PAKDD ARF 10 5099 --block 1 --budget 24013596 --every 1250
+P_ARF_idea1_25_s1009 PAKDD ARF 10 1009 --block 1 --budget 61111826 --every 1250
+P_ARF_idea1_25_s2027 PAKDD ARF 10 2027 --block 1 --budget 64477798 --every 1250
+P_ARF_idea1_25_s3061 PAKDD ARF 10 3061 --block 1 --budget 60061412 --every 1250
+P_ARF_idea1_25_s4079 PAKDD ARF 10 4079 --block 1 --budget 66662581 --every 1250
+P_ARF_idea1_25_s5099 PAKDD ARF 10 5099 --block 1 --budget 60033990 --every 1250
+P_ARF_idea1_50_s1009 PAKDD ARF 10 1009 --block 1 --budget 122223652 --every 1250
+P_ARF_idea1_50_s2027 PAKDD ARF 10 2027 --block 1 --budget 128955597 --every 1250
+P_ARF_idea1_50_s3061 PAKDD ARF 10 3061 --block 1 --budget 120122824 --every 1250
+P_ARF_idea1_50_s4079 PAKDD ARF 10 4079 --block 1 --budget 133325162 --every 1250
+P_ARF_idea1_50_s5099 PAKDD ARF 10 5099 --block 1 --budget 120067981 --every 1250
+P_ARF_idea2_10_s1009 PAKDD ARF 10 1009 --block 1 --budget 24444730 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_ARF_idea2_10_s2027 PAKDD ARF 10 2027 --block 1 --budget 25791119 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_ARF_idea2_10_s3061 PAKDD ARF 10 3061 --block 1 --budget 24024564 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_ARF_idea2_10_s4079 PAKDD ARF 10 4079 --block 1 --budget 26665032 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_ARF_idea2_10_s5099 PAKDD ARF 10 5099 --block 1 --budget 24013596 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_ARF_idea2_25_s1009 PAKDD ARF 10 1009 --block 1 --budget 61111826 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_ARF_idea2_25_s2027 PAKDD ARF 10 2027 --block 1 --budget 64477798 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_ARF_idea2_25_s3061 PAKDD ARF 10 3061 --block 1 --budget 60061412 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_ARF_idea2_25_s4079 PAKDD ARF 10 4079 --block 1 --budget 66662581 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_ARF_idea2_25_s5099 PAKDD ARF 10 5099 --block 1 --budget 60033990 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_ARF_idea2_50_s1009 PAKDD ARF 10 1009 --block 1 --budget 122223652 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_ARF_idea2_50_s2027 PAKDD ARF 10 2027 --block 1 --budget 128955597 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_ARF_idea2_50_s3061 PAKDD ARF 10 3061 --block 1 --budget 120122824 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_ARF_idea2_50_s4079 PAKDD ARF 10 4079 --block 1 --budget 133325162 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_ARF_idea2_50_s5099 PAKDD ARF 10 5099 --block 1 --budget 120067981 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_ARF_none_s1009 PAKDD ARF 10 1009 --block 1 --every 1250
+P_ARF_none_s2027 PAKDD ARF 10 2027 --block 1 --every 1250
+P_ARF_none_s3061 PAKDD ARF 10 3061 --block 1 --every 1250
+P_ARF_none_s4079 PAKDD ARF 10 4079 --block 1 --every 1250
+P_ARF_none_s5099 PAKDD ARF 10 5099 --block 1 --every 1250
+P_BAG_base_10_s1009 PAKDD BAG 10 1009 --block 1 --budget 2716287 --every 1250 --policies EmptyWakeCost
+P_BAG_base_10_s2027 PAKDD BAG 10 2027 --block 1 --budget 2692006 --every 1250 --policies EmptyWakeCost
+P_BAG_base_10_s3061 PAKDD BAG 10 3061 --block 1 --budget 2660694 --every 1250 --policies EmptyWakeCost
+P_BAG_base_10_s4079 PAKDD BAG 10 4079 --block 1 --budget 2680919 --every 1250 --policies EmptyWakeCost
+P_BAG_base_10_s5099 PAKDD BAG 10 5099 --block 1 --budget 2765527 --every 1250 --policies EmptyWakeCost
+P_BAG_base_25_s1009 PAKDD BAG 10 1009 --block 1 --budget 6790719 --every 1250 --policies EmptyWakeCost
+P_BAG_base_25_s2027 PAKDD BAG 10 2027 --block 1 --budget 6730015 --every 1250 --policies EmptyWakeCost
+P_BAG_base_25_s3061 PAKDD BAG 10 3061 --block 1 --budget 6651735 --every 1250 --policies EmptyWakeCost
+P_BAG_base_25_s4079 PAKDD BAG 10 4079 --block 1 --budget 6702299 --every 1250 --policies EmptyWakeCost
+P_BAG_base_25_s5099 PAKDD BAG 10 5099 --block 1 --budget 6913819 --every 1250 --policies EmptyWakeCost
+P_BAG_base_50_s1009 PAKDD BAG 10 1009 --block 1 --budget 13581438 --every 1250 --policies EmptyWakeCost
+P_BAG_base_50_s2027 PAKDD BAG 10 2027 --block 1 --budget 13460031 --every 1250 --policies EmptyWakeCost
+P_BAG_base_50_s3061 PAKDD BAG 10 3061 --block 1 --budget 13303471 --every 1250 --policies EmptyWakeCost
+P_BAG_base_50_s4079 PAKDD BAG 10 4079 --block 1 --budget 13404598 --every 1250 --policies EmptyWakeCost
+P_BAG_base_50_s5099 PAKDD BAG 10 5099 --block 1 --budget 13827639 --every 1250 --policies EmptyWakeCost
+P_BAG_both_10_s1009 PAKDD BAG 10 1009 --block 1 --budget 2716287 --every 1250 --policies AdmitAboveLastFrozen
+P_BAG_both_10_s2027 PAKDD BAG 10 2027 --block 1 --budget 2692006 --every 1250 --policies AdmitAboveLastFrozen
+P_BAG_both_10_s3061 PAKDD BAG 10 3061 --block 1 --budget 2660694 --every 1250 --policies AdmitAboveLastFrozen
+P_BAG_both_10_s4079 PAKDD BAG 10 4079 --block 1 --budget 2680919 --every 1250 --policies AdmitAboveLastFrozen
+P_BAG_both_10_s5099 PAKDD BAG 10 5099 --block 1 --budget 2765527 --every 1250 --policies AdmitAboveLastFrozen
+P_BAG_both_25_s1009 PAKDD BAG 10 1009 --block 1 --budget 6790719 --every 1250 --policies AdmitAboveLastFrozen
+P_BAG_both_25_s2027 PAKDD BAG 10 2027 --block 1 --budget 6730015 --every 1250 --policies AdmitAboveLastFrozen
+P_BAG_both_25_s3061 PAKDD BAG 10 3061 --block 1 --budget 6651735 --every 1250 --policies AdmitAboveLastFrozen
+P_BAG_both_25_s4079 PAKDD BAG 10 4079 --block 1 --budget 6702299 --every 1250 --policies AdmitAboveLastFrozen
+P_BAG_both_25_s5099 PAKDD BAG 10 5099 --block 1 --budget 6913819 --every 1250 --policies AdmitAboveLastFrozen
+P_BAG_both_50_s1009 PAKDD BAG 10 1009 --block 1 --budget 13581438 --every 1250 --policies AdmitAboveLastFrozen
+P_BAG_both_50_s2027 PAKDD BAG 10 2027 --block 1 --budget 13460031 --every 1250 --policies AdmitAboveLastFrozen
+P_BAG_both_50_s3061 PAKDD BAG 10 3061 --block 1 --budget 13303471 --every 1250 --policies AdmitAboveLastFrozen
+P_BAG_both_50_s4079 PAKDD BAG 10 4079 --block 1 --budget 13404598 --every 1250 --policies AdmitAboveLastFrozen
+P_BAG_both_50_s5099 PAKDD BAG 10 5099 --block 1 --budget 13827639 --every 1250 --policies AdmitAboveLastFrozen
+P_BAG_idea1_10_s1009 PAKDD BAG 10 1009 --block 1 --budget 2716287 --every 1250
+P_BAG_idea1_10_s2027 PAKDD BAG 10 2027 --block 1 --budget 2692006 --every 1250
+P_BAG_idea1_10_s3061 PAKDD BAG 10 3061 --block 1 --budget 2660694 --every 1250
+P_BAG_idea1_10_s4079 PAKDD BAG 10 4079 --block 1 --budget 2680919 --every 1250
+P_BAG_idea1_10_s5099 PAKDD BAG 10 5099 --block 1 --budget 2765527 --every 1250
+P_BAG_idea1_25_s1009 PAKDD BAG 10 1009 --block 1 --budget 6790719 --every 1250
+P_BAG_idea1_25_s2027 PAKDD BAG 10 2027 --block 1 --budget 6730015 --every 1250
+P_BAG_idea1_25_s3061 PAKDD BAG 10 3061 --block 1 --budget 6651735 --every 1250
+P_BAG_idea1_25_s4079 PAKDD BAG 10 4079 --block 1 --budget 6702299 --every 1250
+P_BAG_idea1_25_s5099 PAKDD BAG 10 5099 --block 1 --budget 6913819 --every 1250
+P_BAG_idea1_50_s1009 PAKDD BAG 10 1009 --block 1 --budget 13581438 --every 1250
+P_BAG_idea1_50_s2027 PAKDD BAG 10 2027 --block 1 --budget 13460031 --every 1250
+P_BAG_idea1_50_s3061 PAKDD BAG 10 3061 --block 1 --budget 13303471 --every 1250
+P_BAG_idea1_50_s4079 PAKDD BAG 10 4079 --block 1 --budget 13404598 --every 1250
+P_BAG_idea1_50_s5099 PAKDD BAG 10 5099 --block 1 --budget 13827639 --every 1250
+P_BAG_idea2_10_s1009 PAKDD BAG 10 1009 --block 1 --budget 2716287 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_BAG_idea2_10_s2027 PAKDD BAG 10 2027 --block 1 --budget 2692006 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_BAG_idea2_10_s3061 PAKDD BAG 10 3061 --block 1 --budget 2660694 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_BAG_idea2_10_s4079 PAKDD BAG 10 4079 --block 1 --budget 2680919 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_BAG_idea2_10_s5099 PAKDD BAG 10 5099 --block 1 --budget 2765527 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_BAG_idea2_25_s1009 PAKDD BAG 10 1009 --block 1 --budget 6790719 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_BAG_idea2_25_s2027 PAKDD BAG 10 2027 --block 1 --budget 6730015 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_BAG_idea2_25_s3061 PAKDD BAG 10 3061 --block 1 --budget 6651735 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_BAG_idea2_25_s4079 PAKDD BAG 10 4079 --block 1 --budget 6702299 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_BAG_idea2_25_s5099 PAKDD BAG 10 5099 --block 1 --budget 6913819 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_BAG_idea2_50_s1009 PAKDD BAG 10 1009 --block 1 --budget 13581438 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_BAG_idea2_50_s2027 PAKDD BAG 10 2027 --block 1 --budget 13460031 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_BAG_idea2_50_s3061 PAKDD BAG 10 3061 --block 1 --budget 13303471 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_BAG_idea2_50_s4079 PAKDD BAG 10 4079 --block 1 --budget 13404598 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_BAG_idea2_50_s5099 PAKDD BAG 10 5099 --block 1 --budget 13827639 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_BAG_none_s1009 PAKDD BAG 10 1009 --block 1 --every 1250
+P_BAG_none_s2027 PAKDD BAG 10 2027 --block 1 --every 1250
+P_BAG_none_s3061 PAKDD BAG 10 3061 --block 1 --every 1250
+P_BAG_none_s4079 PAKDD BAG 10 4079 --block 1 --every 1250
+P_BAG_none_s5099 PAKDD BAG 10 5099 --block 1 --every 1250
+P_HT_base_10_s1009 PAKDD HT 1 1009 --block 1 --budget 259597 --every 1250 --policies EmptyWakeCost
+P_HT_base_25_s1009 PAKDD HT 1 1009 --block 1 --budget 648993 --every 1250 --policies EmptyWakeCost
+P_HT_base_50_s1009 PAKDD HT 1 1009 --block 1 --budget 1297986 --every 1250 --policies EmptyWakeCost
+P_HT_both_10_s1009 PAKDD HT 1 1009 --block 1 --budget 259597 --every 1250 --policies AdmitAboveLastFrozen
+P_HT_both_25_s1009 PAKDD HT 1 1009 --block 1 --budget 648993 --every 1250 --policies AdmitAboveLastFrozen
+P_HT_both_50_s1009 PAKDD HT 1 1009 --block 1 --budget 1297986 --every 1250 --policies AdmitAboveLastFrozen
+P_HT_idea1_10_s1009 PAKDD HT 1 1009 --block 1 --budget 259597 --every 1250
+P_HT_idea1_25_s1009 PAKDD HT 1 1009 --block 1 --budget 648993 --every 1250
+P_HT_idea1_50_s1009 PAKDD HT 1 1009 --block 1 --budget 1297986 --every 1250
+P_HT_idea2_10_s1009 PAKDD HT 1 1009 --block 1 --budget 259597 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_HT_idea2_25_s1009 PAKDD HT 1 1009 --block 1 --budget 648993 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_HT_idea2_50_s1009 PAKDD HT 1 1009 --block 1 --budget 1297986 --every 1250 --policies EmptyWakeCost,AdmitAboveLastFrozen
+P_HT_none_s1009 PAKDD HT 1 1009 --block 1 --every 1250
+Q_ARF_base_10_s1009 ClickPrediction ARF 10 1009 --block 1 --budget 140502666 --every 998 --policies EmptyWakeCost
+Q_ARF_base_10_s2027 ClickPrediction ARF 10 2027 --block 1 --budget 111999341 --every 998 --policies EmptyWakeCost
+Q_ARF_base_10_s3061 ClickPrediction ARF 10 3061 --block 1 --budget 186103100 --every 998 --policies EmptyWakeCost
+Q_ARF_base_10_s4079 ClickPrediction ARF 10 4079 --block 1 --budget 146327655 --every 998 --policies EmptyWakeCost
+Q_ARF_base_10_s5099 ClickPrediction ARF 10 5099 --block 1 --budget 142510839 --every 998 --policies EmptyWakeCost
+Q_ARF_base_25_s1009 ClickPrediction ARF 10 1009 --block 1 --budget 351256666 --every 998 --policies EmptyWakeCost
+Q_ARF_base_25_s2027 ClickPrediction ARF 10 2027 --block 1 --budget 279998353 --every 998 --policies EmptyWakeCost
+Q_ARF_base_25_s3061 ClickPrediction ARF 10 3061 --block 1 --budget 465257750 --every 998 --policies EmptyWakeCost
+Q_ARF_base_25_s4079 ClickPrediction ARF 10 4079 --block 1 --budget 365819139 --every 998 --policies EmptyWakeCost
+Q_ARF_base_25_s5099 ClickPrediction ARF 10 5099 --block 1 --budget 356277099 --every 998 --policies EmptyWakeCost
+Q_ARF_base_50_s1009 ClickPrediction ARF 10 1009 --block 1 --budget 702513333 --every 998 --policies EmptyWakeCost
+Q_ARF_base_50_s2027 ClickPrediction ARF 10 2027 --block 1 --budget 559996706 --every 998 --policies EmptyWakeCost
+Q_ARF_base_50_s3061 ClickPrediction ARF 10 3061 --block 1 --budget 930515501 --every 998 --policies EmptyWakeCost
+Q_ARF_base_50_s4079 ClickPrediction ARF 10 4079 --block 1 --budget 731638278 --every 998 --policies EmptyWakeCost
+Q_ARF_base_50_s5099 ClickPrediction ARF 10 5099 --block 1 --budget 712554199 --every 998 --policies EmptyWakeCost
+Q_ARF_both_10_s1009 ClickPrediction ARF 10 1009 --block 1 --budget 140502666 --every 998 --policies AdmitAboveLastFrozen
+Q_ARF_both_10_s2027 ClickPrediction ARF 10 2027 --block 1 --budget 111999341 --every 998 --policies AdmitAboveLastFrozen
+Q_ARF_both_10_s3061 ClickPrediction ARF 10 3061 --block 1 --budget 186103100 --every 998 --policies AdmitAboveLastFrozen
+Q_ARF_both_10_s4079 ClickPrediction ARF 10 4079 --block 1 --budget 146327655 --every 998 --policies AdmitAboveLastFrozen
+Q_ARF_both_10_s5099 ClickPrediction ARF 10 5099 --block 1 --budget 142510839 --every 998 --policies AdmitAboveLastFrozen
+Q_ARF_both_25_s1009 ClickPrediction ARF 10 1009 --block 1 --budget 351256666 --every 998 --policies AdmitAboveLastFrozen
+Q_ARF_both_25_s2027 ClickPrediction ARF 10 2027 --block 1 --budget 279998353 --every 998 --policies AdmitAboveLastFrozen
+Q_ARF_both_25_s3061 ClickPrediction ARF 10 3061 --block 1 --budget 465257750 --every 998 --policies AdmitAboveLastFrozen
+Q_ARF_both_25_s4079 ClickPrediction ARF 10 4079 --block 1 --budget 365819139 --every 998 --policies AdmitAboveLastFrozen
+Q_ARF_both_25_s5099 ClickPrediction ARF 10 5099 --block 1 --budget 356277099 --every 998 --policies AdmitAboveLastFrozen
+Q_ARF_both_50_s1009 ClickPrediction ARF 10 1009 --block 1 --budget 702513333 --every 998 --policies AdmitAboveLastFrozen
+Q_ARF_both_50_s2027 ClickPrediction ARF 10 2027 --block 1 --budget 559996706 --every 998 --policies AdmitAboveLastFrozen
+Q_ARF_both_50_s3061 ClickPrediction ARF 10 3061 --block 1 --budget 930515501 --every 998 --policies AdmitAboveLastFrozen
+Q_ARF_both_50_s4079 ClickPrediction ARF 10 4079 --block 1 --budget 731638278 --every 998 --policies AdmitAboveLastFrozen
+Q_ARF_both_50_s5099 ClickPrediction ARF 10 5099 --block 1 --budget 712554199 --every 998 --policies AdmitAboveLastFrozen
+Q_ARF_idea1_10_s1009 ClickPrediction ARF 10 1009 --block 1 --budget 140502666 --every 998
+Q_ARF_idea1_10_s2027 ClickPrediction ARF 10 2027 --block 1 --budget 111999341 --every 998
+Q_ARF_idea1_10_s3061 ClickPrediction ARF 10 3061 --block 1 --budget 186103100 --every 998
+Q_ARF_idea1_10_s4079 ClickPrediction ARF 10 4079 --block 1 --budget 146327655 --every 998
+Q_ARF_idea1_10_s5099 ClickPrediction ARF 10 5099 --block 1 --budget 142510839 --every 998
+Q_ARF_idea1_25_s1009 ClickPrediction ARF 10 1009 --block 1 --budget 351256666 --every 998
+Q_ARF_idea1_25_s2027 ClickPrediction ARF 10 2027 --block 1 --budget 279998353 --every 998
+Q_ARF_idea1_25_s3061 ClickPrediction ARF 10 3061 --block 1 --budget 465257750 --every 998
+Q_ARF_idea1_25_s4079 ClickPrediction ARF 10 4079 --block 1 --budget 365819139 --every 998
+Q_ARF_idea1_25_s5099 ClickPrediction ARF 10 5099 --block 1 --budget 356277099 --every 998
+Q_ARF_idea1_50_s1009 ClickPrediction ARF 10 1009 --block 1 --budget 702513333 --every 998
+Q_ARF_idea1_50_s2027 ClickPrediction ARF 10 2027 --block 1 --budget 559996706 --every 998
+Q_ARF_idea1_50_s3061 ClickPrediction ARF 10 3061 --block 1 --budget 930515501 --every 998
+Q_ARF_idea1_50_s4079 ClickPrediction ARF 10 4079 --block 1 --budget 731638278 --every 998
+Q_ARF_idea1_50_s5099 ClickPrediction ARF 10 5099 --block 1 --budget 712554199 --every 998
+Q_ARF_idea2_10_s1009 ClickPrediction ARF 10 1009 --block 1 --budget 140502666 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_ARF_idea2_10_s2027 ClickPrediction ARF 10 2027 --block 1 --budget 111999341 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_ARF_idea2_10_s3061 ClickPrediction ARF 10 3061 --block 1 --budget 186103100 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_ARF_idea2_10_s4079 ClickPrediction ARF 10 4079 --block 1 --budget 146327655 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_ARF_idea2_10_s5099 ClickPrediction ARF 10 5099 --block 1 --budget 142510839 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_ARF_idea2_25_s1009 ClickPrediction ARF 10 1009 --block 1 --budget 351256666 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_ARF_idea2_25_s2027 ClickPrediction ARF 10 2027 --block 1 --budget 279998353 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_ARF_idea2_25_s3061 ClickPrediction ARF 10 3061 --block 1 --budget 465257750 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_ARF_idea2_25_s4079 ClickPrediction ARF 10 4079 --block 1 --budget 365819139 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_ARF_idea2_25_s5099 ClickPrediction ARF 10 5099 --block 1 --budget 356277099 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_ARF_idea2_50_s1009 ClickPrediction ARF 10 1009 --block 1 --budget 702513333 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_ARF_idea2_50_s2027 ClickPrediction ARF 10 2027 --block 1 --budget 559996706 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_ARF_idea2_50_s3061 ClickPrediction ARF 10 3061 --block 1 --budget 930515501 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_ARF_idea2_50_s4079 ClickPrediction ARF 10 4079 --block 1 --budget 731638278 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_ARF_idea2_50_s5099 ClickPrediction ARF 10 5099 --block 1 --budget 712554199 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_ARF_none_s1009 ClickPrediction ARF 10 1009 --block 1 --every 998
+Q_ARF_none_s2027 ClickPrediction ARF 10 2027 --block 1 --every 998
+Q_ARF_none_s3061 ClickPrediction ARF 10 3061 --block 1 --every 998
+Q_ARF_none_s4079 ClickPrediction ARF 10 4079 --block 1 --every 998
+Q_ARF_none_s5099 ClickPrediction ARF 10 5099 --block 1 --every 998
+Q_BAG_base_10_s1009 ClickPrediction BAG 10 1009 --block 1 --budget 275003408 --every 998 --policies EmptyWakeCost
+Q_BAG_base_10_s2027 ClickPrediction BAG 10 2027 --block 1 --budget 308119335 --every 998 --policies EmptyWakeCost
+Q_BAG_base_10_s3061 ClickPrediction BAG 10 3061 --block 1 --budget 231251383 --every 998 --policies EmptyWakeCost
+Q_BAG_base_10_s4079 ClickPrediction BAG 10 4079 --block 1 --budget 257854299 --every 998 --policies EmptyWakeCost
+Q_BAG_base_10_s5099 ClickPrediction BAG 10 5099 --block 1 --budget 310432577 --every 998 --policies EmptyWakeCost
+Q_BAG_base_25_s1009 ClickPrediction BAG 10 1009 --block 1 --budget 687508521 --every 998 --policies EmptyWakeCost
+Q_BAG_base_25_s2027 ClickPrediction BAG 10 2027 --block 1 --budget 770298338 --every 998 --policies EmptyWakeCost
+Q_BAG_base_25_s3061 ClickPrediction BAG 10 3061 --block 1 --budget 578128457 --every 998 --policies EmptyWakeCost
+Q_BAG_base_25_s4079 ClickPrediction BAG 10 4079 --block 1 --budget 644635748 --every 998 --policies EmptyWakeCost
+Q_BAG_base_25_s5099 ClickPrediction BAG 10 5099 --block 1 --budget 776081444 --every 998 --policies EmptyWakeCost
+Q_BAG_base_50_s1009 ClickPrediction BAG 10 1009 --block 1 --budget 1375017043 --every 998 --policies EmptyWakeCost
+Q_BAG_base_50_s2027 ClickPrediction BAG 10 2027 --block 1 --budget 1540596676 --every 998 --policies EmptyWakeCost
+Q_BAG_base_50_s3061 ClickPrediction BAG 10 3061 --block 1 --budget 1156256915 --every 998 --policies EmptyWakeCost
+Q_BAG_base_50_s4079 ClickPrediction BAG 10 4079 --block 1 --budget 1289271497 --every 998 --policies EmptyWakeCost
+Q_BAG_base_50_s5099 ClickPrediction BAG 10 5099 --block 1 --budget 1552162888 --every 998 --policies EmptyWakeCost
+Q_BAG_both_10_s1009 ClickPrediction BAG 10 1009 --block 1 --budget 275003408 --every 998 --policies AdmitAboveLastFrozen
+Q_BAG_both_10_s2027 ClickPrediction BAG 10 2027 --block 1 --budget 308119335 --every 998 --policies AdmitAboveLastFrozen
+Q_BAG_both_10_s3061 ClickPrediction BAG 10 3061 --block 1 --budget 231251383 --every 998 --policies AdmitAboveLastFrozen
+Q_BAG_both_10_s4079 ClickPrediction BAG 10 4079 --block 1 --budget 257854299 --every 998 --policies AdmitAboveLastFrozen
+Q_BAG_both_10_s5099 ClickPrediction BAG 10 5099 --block 1 --budget 310432577 --every 998 --policies AdmitAboveLastFrozen
+Q_BAG_both_25_s1009 ClickPrediction BAG 10 1009 --block 1 --budget 687508521 --every 998 --policies AdmitAboveLastFrozen
+Q_BAG_both_25_s2027 ClickPrediction BAG 10 2027 --block 1 --budget 770298338 --every 998 --policies AdmitAboveLastFrozen
+Q_BAG_both_25_s3061 ClickPrediction BAG 10 3061 --block 1 --budget 578128457 --every 998 --policies AdmitAboveLastFrozen
+Q_BAG_both_25_s4079 ClickPrediction BAG 10 4079 --block 1 --budget 644635748 --every 998 --policies AdmitAboveLastFrozen
+Q_BAG_both_25_s5099 ClickPrediction BAG 10 5099 --block 1 --budget 776081444 --every 998 --policies AdmitAboveLastFrozen
+Q_BAG_both_50_s1009 ClickPrediction BAG 10 1009 --block 1 --budget 1375017043 --every 998 --policies AdmitAboveLastFrozen
+Q_BAG_both_50_s2027 ClickPrediction BAG 10 2027 --block 1 --budget 1540596676 --every 998 --policies AdmitAboveLastFrozen
+Q_BAG_both_50_s3061 ClickPrediction BAG 10 3061 --block 1 --budget 1156256915 --every 998 --policies AdmitAboveLastFrozen
+Q_BAG_both_50_s4079 ClickPrediction BAG 10 4079 --block 1 --budget 1289271497 --every 998 --policies AdmitAboveLastFrozen
+Q_BAG_both_50_s5099 ClickPrediction BAG 10 5099 --block 1 --budget 1552162888 --every 998 --policies AdmitAboveLastFrozen
+Q_BAG_idea1_10_s1009 ClickPrediction BAG 10 1009 --block 1 --budget 275003408 --every 998
+Q_BAG_idea1_10_s2027 ClickPrediction BAG 10 2027 --block 1 --budget 308119335 --every 998
+Q_BAG_idea1_10_s3061 ClickPrediction BAG 10 3061 --block 1 --budget 231251383 --every 998
+Q_BAG_idea1_10_s4079 ClickPrediction BAG 10 4079 --block 1 --budget 257854299 --every 998
+Q_BAG_idea1_10_s5099 ClickPrediction BAG 10 5099 --block 1 --budget 310432577 --every 998
+Q_BAG_idea1_25_s1009 ClickPrediction BAG 10 1009 --block 1 --budget 687508521 --every 998
+Q_BAG_idea1_25_s2027 ClickPrediction BAG 10 2027 --block 1 --budget 770298338 --every 998
+Q_BAG_idea1_25_s3061 ClickPrediction BAG 10 3061 --block 1 --budget 578128457 --every 998
+Q_BAG_idea1_25_s4079 ClickPrediction BAG 10 4079 --block 1 --budget 644635748 --every 998
+Q_BAG_idea1_25_s5099 ClickPrediction BAG 10 5099 --block 1 --budget 776081444 --every 998
+Q_BAG_idea1_50_s1009 ClickPrediction BAG 10 1009 --block 1 --budget 1375017043 --every 998
+Q_BAG_idea1_50_s2027 ClickPrediction BAG 10 2027 --block 1 --budget 1540596676 --every 998
+Q_BAG_idea1_50_s3061 ClickPrediction BAG 10 3061 --block 1 --budget 1156256915 --every 998
+Q_BAG_idea1_50_s4079 ClickPrediction BAG 10 4079 --block 1 --budget 1289271497 --every 998
+Q_BAG_idea1_50_s5099 ClickPrediction BAG 10 5099 --block 1 --budget 1552162888 --every 998
+Q_BAG_idea2_10_s1009 ClickPrediction BAG 10 1009 --block 1 --budget 275003408 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_BAG_idea2_10_s2027 ClickPrediction BAG 10 2027 --block 1 --budget 308119335 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_BAG_idea2_10_s3061 ClickPrediction BAG 10 3061 --block 1 --budget 231251383 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_BAG_idea2_10_s4079 ClickPrediction BAG 10 4079 --block 1 --budget 257854299 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_BAG_idea2_10_s5099 ClickPrediction BAG 10 5099 --block 1 --budget 310432577 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_BAG_idea2_25_s1009 ClickPrediction BAG 10 1009 --block 1 --budget 687508521 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_BAG_idea2_25_s2027 ClickPrediction BAG 10 2027 --block 1 --budget 770298338 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_BAG_idea2_25_s3061 ClickPrediction BAG 10 3061 --block 1 --budget 578128457 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_BAG_idea2_25_s4079 ClickPrediction BAG 10 4079 --block 1 --budget 644635748 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_BAG_idea2_25_s5099 ClickPrediction BAG 10 5099 --block 1 --budget 776081444 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_BAG_idea2_50_s1009 ClickPrediction BAG 10 1009 --block 1 --budget 1375017043 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_BAG_idea2_50_s2027 ClickPrediction BAG 10 2027 --block 1 --budget 1540596676 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_BAG_idea2_50_s3061 ClickPrediction BAG 10 3061 --block 1 --budget 1156256915 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_BAG_idea2_50_s4079 ClickPrediction BAG 10 4079 --block 1 --budget 1289271497 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_BAG_idea2_50_s5099 ClickPrediction BAG 10 5099 --block 1 --budget 1552162888 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_BAG_none_s1009 ClickPrediction BAG 10 1009 --block 1 --every 998
+Q_BAG_none_s2027 ClickPrediction BAG 10 2027 --block 1 --every 998
+Q_BAG_none_s3061 ClickPrediction BAG 10 3061 --block 1 --every 998
+Q_BAG_none_s4079 ClickPrediction BAG 10 4079 --block 1 --every 998
+Q_BAG_none_s5099 ClickPrediction BAG 10 5099 --block 1 --every 998
+Q_HT_base_10_s1009 ClickPrediction HT 1 1009 --block 1 --budget 17855637 --every 998 --policies EmptyWakeCost
+Q_HT_base_25_s1009 ClickPrediction HT 1 1009 --block 1 --budget 44639094 --every 998 --policies EmptyWakeCost
+Q_HT_base_50_s1009 ClickPrediction HT 1 1009 --block 1 --budget 89278188 --every 998 --policies EmptyWakeCost
+Q_HT_both_10_s1009 ClickPrediction HT 1 1009 --block 1 --budget 17855637 --every 998 --policies AdmitAboveLastFrozen
+Q_HT_both_25_s1009 ClickPrediction HT 1 1009 --block 1 --budget 44639094 --every 998 --policies AdmitAboveLastFrozen
+Q_HT_both_50_s1009 ClickPrediction HT 1 1009 --block 1 --budget 89278188 --every 998 --policies AdmitAboveLastFrozen
+Q_HT_idea1_10_s1009 ClickPrediction HT 1 1009 --block 1 --budget 17855637 --every 998
+Q_HT_idea1_25_s1009 ClickPrediction HT 1 1009 --block 1 --budget 44639094 --every 998
+Q_HT_idea1_50_s1009 ClickPrediction HT 1 1009 --block 1 --budget 89278188 --every 998
+Q_HT_idea2_10_s1009 ClickPrediction HT 1 1009 --block 1 --budget 17855637 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_HT_idea2_25_s1009 ClickPrediction HT 1 1009 --block 1 --budget 44639094 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_HT_idea2_50_s1009 ClickPrediction HT 1 1009 --block 1 --budget 89278188 --every 998 --policies EmptyWakeCost,AdmitAboveLastFrozen
+Q_HT_none_s1009 ClickPrediction HT 1 1009 --block 1 --every 998
+S_ARF_base_10_s1009 SPAM ARF 10 1009 --block 1 --budget 420887 --every 500 --policies EmptyWakeCost
+S_ARF_base_10_s2027 SPAM ARF 10 2027 --block 1 --budget 477421 --every 500 --policies EmptyWakeCost
+S_ARF_base_10_s3061 SPAM ARF 10 3061 --block 1 --budget 399894 --every 500 --policies EmptyWakeCost
+S_ARF_base_10_s4079 SPAM ARF 10 4079 --block 1 --budget 556240 --every 500 --policies EmptyWakeCost
+S_ARF_base_10_s5099 SPAM ARF 10 5099 --block 1 --budget 384869 --every 500 --policies EmptyWakeCost
+S_ARF_base_25_s1009 SPAM ARF 10 1009 --block 1 --budget 1052218 --every 500 --policies EmptyWakeCost
+S_ARF_base_25_s2027 SPAM ARF 10 2027 --block 1 --budget 1193553 --every 500 --policies EmptyWakeCost
+S_ARF_base_25_s3061 SPAM ARF 10 3061 --block 1 --budget 999735 --every 500 --policies EmptyWakeCost
+S_ARF_base_25_s4079 SPAM ARF 10 4079 --block 1 --budget 1390600 --every 500 --policies EmptyWakeCost
+S_ARF_base_25_s5099 SPAM ARF 10 5099 --block 1 --budget 962173 --every 500 --policies EmptyWakeCost
+S_ARF_base_50_s1009 SPAM ARF 10 1009 --block 1 --budget 2104436 --every 500 --policies EmptyWakeCost
+S_ARF_base_50_s2027 SPAM ARF 10 2027 --block 1 --budget 2387106 --every 500 --policies EmptyWakeCost
+S_ARF_base_50_s3061 SPAM ARF 10 3061 --block 1 --budget 1999471 --every 500 --policies EmptyWakeCost
+S_ARF_base_50_s4079 SPAM ARF 10 4079 --block 1 --budget 2781200 --every 500 --policies EmptyWakeCost
+S_ARF_base_50_s5099 SPAM ARF 10 5099 --block 1 --budget 1924346 --every 500 --policies EmptyWakeCost
+S_ARF_both_10_s1009 SPAM ARF 10 1009 --block 1 --budget 420887 --every 500 --policies AdmitAboveLastFrozen
+S_ARF_both_10_s2027 SPAM ARF 10 2027 --block 1 --budget 477421 --every 500 --policies AdmitAboveLastFrozen
+S_ARF_both_10_s3061 SPAM ARF 10 3061 --block 1 --budget 399894 --every 500 --policies AdmitAboveLastFrozen
+S_ARF_both_10_s4079 SPAM ARF 10 4079 --block 1 --budget 556240 --every 500 --policies AdmitAboveLastFrozen
+S_ARF_both_10_s5099 SPAM ARF 10 5099 --block 1 --budget 384869 --every 500 --policies AdmitAboveLastFrozen
+S_ARF_both_25_s1009 SPAM ARF 10 1009 --block 1 --budget 1052218 --every 500 --policies AdmitAboveLastFrozen
+S_ARF_both_25_s2027 SPAM ARF 10 2027 --block 1 --budget 1193553 --every 500 --policies AdmitAboveLastFrozen
+S_ARF_both_25_s3061 SPAM ARF 10 3061 --block 1 --budget 999735 --every 500 --policies AdmitAboveLastFrozen
+S_ARF_both_25_s4079 SPAM ARF 10 4079 --block 1 --budget 1390600 --every 500 --policies AdmitAboveLastFrozen
+S_ARF_both_25_s5099 SPAM ARF 10 5099 --block 1 --budget 962173 --every 500 --policies AdmitAboveLastFrozen
+S_ARF_both_50_s1009 SPAM ARF 10 1009 --block 1 --budget 2104436 --every 500 --policies AdmitAboveLastFrozen
+S_ARF_both_50_s2027 SPAM ARF 10 2027 --block 1 --budget 2387106 --every 500 --policies AdmitAboveLastFrozen
+S_ARF_both_50_s3061 SPAM ARF 10 3061 --block 1 --budget 1999471 --every 500 --policies AdmitAboveLastFrozen
+S_ARF_both_50_s4079 SPAM ARF 10 4079 --block 1 --budget 2781200 --every 500 --policies AdmitAboveLastFrozen
+S_ARF_both_50_s5099 SPAM ARF 10 5099 --block 1 --budget 1924346 --every 500 --policies AdmitAboveLastFrozen
+S_ARF_idea1_10_s1009 SPAM ARF 10 1009 --block 1 --budget 420887 --every 500
+S_ARF_idea1_10_s2027 SPAM ARF 10 2027 --block 1 --budget 477421 --every 500
+S_ARF_idea1_10_s3061 SPAM ARF 10 3061 --block 1 --budget 399894 --every 500
+S_ARF_idea1_10_s4079 SPAM ARF 10 4079 --block 1 --budget 556240 --every 500
+S_ARF_idea1_10_s5099 SPAM ARF 10 5099 --block 1 --budget 384869 --every 500
+S_ARF_idea1_25_s1009 SPAM ARF 10 1009 --block 1 --budget 1052218 --every 500
+S_ARF_idea1_25_s2027 SPAM ARF 10 2027 --block 1 --budget 1193553 --every 500
+S_ARF_idea1_25_s3061 SPAM ARF 10 3061 --block 1 --budget 999735 --every 500
+S_ARF_idea1_25_s4079 SPAM ARF 10 4079 --block 1 --budget 1390600 --every 500
+S_ARF_idea1_25_s5099 SPAM ARF 10 5099 --block 1 --budget 962173 --every 500
+S_ARF_idea1_50_s1009 SPAM ARF 10 1009 --block 1 --budget 2104436 --every 500
+S_ARF_idea1_50_s2027 SPAM ARF 10 2027 --block 1 --budget 2387106 --every 500
+S_ARF_idea1_50_s3061 SPAM ARF 10 3061 --block 1 --budget 1999471 --every 500
+S_ARF_idea1_50_s4079 SPAM ARF 10 4079 --block 1 --budget 2781200 --every 500
+S_ARF_idea1_50_s5099 SPAM ARF 10 5099 --block 1 --budget 1924346 --every 500
+S_ARF_idea2_10_s1009 SPAM ARF 10 1009 --block 1 --budget 420887 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_ARF_idea2_10_s2027 SPAM ARF 10 2027 --block 1 --budget 477421 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_ARF_idea2_10_s3061 SPAM ARF 10 3061 --block 1 --budget 399894 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_ARF_idea2_10_s4079 SPAM ARF 10 4079 --block 1 --budget 556240 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_ARF_idea2_10_s5099 SPAM ARF 10 5099 --block 1 --budget 384869 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_ARF_idea2_25_s1009 SPAM ARF 10 1009 --block 1 --budget 1052218 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_ARF_idea2_25_s2027 SPAM ARF 10 2027 --block 1 --budget 1193553 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_ARF_idea2_25_s3061 SPAM ARF 10 3061 --block 1 --budget 999735 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_ARF_idea2_25_s4079 SPAM ARF 10 4079 --block 1 --budget 1390600 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_ARF_idea2_25_s5099 SPAM ARF 10 5099 --block 1 --budget 962173 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_ARF_idea2_50_s1009 SPAM ARF 10 1009 --block 1 --budget 2104436 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_ARF_idea2_50_s2027 SPAM ARF 10 2027 --block 1 --budget 2387106 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_ARF_idea2_50_s3061 SPAM ARF 10 3061 --block 1 --budget 1999471 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_ARF_idea2_50_s4079 SPAM ARF 10 4079 --block 1 --budget 2781200 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_ARF_idea2_50_s5099 SPAM ARF 10 5099 --block 1 --budget 1924346 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_ARF_none_s1009 SPAM ARF 10 1009 --block 1 --every 500
+S_ARF_none_s2027 SPAM ARF 10 2027 --block 1 --every 500
+S_ARF_none_s3061 SPAM ARF 10 3061 --block 1 --every 500
+S_ARF_none_s4079 SPAM ARF 10 4079 --block 1 --every 500
+S_ARF_none_s5099 SPAM ARF 10 5099 --block 1 --every 500
+S_BAG_base_10_s1009 SPAM BAG 10 1009 --block 1 --budget 1999954 --every 500 --policies EmptyWakeCost
+S_BAG_base_10_s2027 SPAM BAG 10 2027 --block 1 --budget 1992693 --every 500 --policies EmptyWakeCost
+S_BAG_base_10_s3061 SPAM BAG 10 3061 --block 1 --budget 2010890 --every 500 --policies EmptyWakeCost
+S_BAG_base_10_s4079 SPAM BAG 10 4079 --block 1 --budget 2062665 --every 500 --policies EmptyWakeCost
+S_BAG_base_10_s5099 SPAM BAG 10 5099 --block 1 --budget 2087489 --every 500 --policies EmptyWakeCost
+S_BAG_base_25_s1009 SPAM BAG 10 1009 --block 1 --budget 4999885 --every 500 --policies EmptyWakeCost
+S_BAG_base_25_s2027 SPAM BAG 10 2027 --block 1 --budget 4981734 --every 500 --policies EmptyWakeCost
+S_BAG_base_25_s3061 SPAM BAG 10 3061 --block 1 --budget 5027226 --every 500 --policies EmptyWakeCost
+S_BAG_base_25_s4079 SPAM BAG 10 4079 --block 1 --budget 5156662 --every 500 --policies EmptyWakeCost
+S_BAG_base_25_s5099 SPAM BAG 10 5099 --block 1 --budget 5218724 --every 500 --policies EmptyWakeCost
+S_BAG_base_50_s1009 SPAM BAG 10 1009 --block 1 --budget 9999770 --every 500 --policies EmptyWakeCost
+S_BAG_base_50_s2027 SPAM BAG 10 2027 --block 1 --budget 9963469 --every 500 --policies EmptyWakeCost
+S_BAG_base_50_s3061 SPAM BAG 10 3061 --block 1 --budget 10054452 --every 500 --policies EmptyWakeCost
+S_BAG_base_50_s4079 SPAM BAG 10 4079 --block 1 --budget 10313325 --every 500 --policies EmptyWakeCost
+S_BAG_base_50_s5099 SPAM BAG 10 5099 --block 1 --budget 10437448 --every 500 --policies EmptyWakeCost
+S_BAG_both_10_s1009 SPAM BAG 10 1009 --block 1 --budget 1999954 --every 500 --policies AdmitAboveLastFrozen
+S_BAG_both_10_s2027 SPAM BAG 10 2027 --block 1 --budget 1992693 --every 500 --policies AdmitAboveLastFrozen
+S_BAG_both_10_s3061 SPAM BAG 10 3061 --block 1 --budget 2010890 --every 500 --policies AdmitAboveLastFrozen
+S_BAG_both_10_s4079 SPAM BAG 10 4079 --block 1 --budget 2062665 --every 500 --policies AdmitAboveLastFrozen
+S_BAG_both_10_s5099 SPAM BAG 10 5099 --block 1 --budget 2087489 --every 500 --policies AdmitAboveLastFrozen
+S_BAG_both_25_s1009 SPAM BAG 10 1009 --block 1 --budget 4999885 --every 500 --policies AdmitAboveLastFrozen
+S_BAG_both_25_s2027 SPAM BAG 10 2027 --block 1 --budget 4981734 --every 500 --policies AdmitAboveLastFrozen
+S_BAG_both_25_s3061 SPAM BAG 10 3061 --block 1 --budget 5027226 --every 500 --policies AdmitAboveLastFrozen
+S_BAG_both_25_s4079 SPAM BAG 10 4079 --block 1 --budget 5156662 --every 500 --policies AdmitAboveLastFrozen
+S_BAG_both_25_s5099 SPAM BAG 10 5099 --block 1 --budget 5218724 --every 500 --policies AdmitAboveLastFrozen
+S_BAG_both_50_s1009 SPAM BAG 10 1009 --block 1 --budget 9999770 --every 500 --policies AdmitAboveLastFrozen
+S_BAG_both_50_s2027 SPAM BAG 10 2027 --block 1 --budget 9963469 --every 500 --policies AdmitAboveLastFrozen
+S_BAG_both_50_s3061 SPAM BAG 10 3061 --block 1 --budget 10054452 --every 500 --policies AdmitAboveLastFrozen
+S_BAG_both_50_s4079 SPAM BAG 10 4079 --block 1 --budget 10313325 --every 500 --policies AdmitAboveLastFrozen
+S_BAG_both_50_s5099 SPAM BAG 10 5099 --block 1 --budget 10437448 --every 500 --policies AdmitAboveLastFrozen
+S_BAG_idea1_10_s1009 SPAM BAG 10 1009 --block 1 --budget 1999954 --every 500
+S_BAG_idea1_10_s2027 SPAM BAG 10 2027 --block 1 --budget 1992693 --every 500
+S_BAG_idea1_10_s3061 SPAM BAG 10 3061 --block 1 --budget 2010890 --every 500
+S_BAG_idea1_10_s4079 SPAM BAG 10 4079 --block 1 --budget 2062665 --every 500
+S_BAG_idea1_10_s5099 SPAM BAG 10 5099 --block 1 --budget 2087489 --every 500
+S_BAG_idea1_25_s1009 SPAM BAG 10 1009 --block 1 --budget 4999885 --every 500
+S_BAG_idea1_25_s2027 SPAM BAG 10 2027 --block 1 --budget 4981734 --every 500
+S_BAG_idea1_25_s3061 SPAM BAG 10 3061 --block 1 --budget 5027226 --every 500
+S_BAG_idea1_25_s4079 SPAM BAG 10 4079 --block 1 --budget 5156662 --every 500
+S_BAG_idea1_25_s5099 SPAM BAG 10 5099 --block 1 --budget 5218724 --every 500
+S_BAG_idea1_50_s1009 SPAM BAG 10 1009 --block 1 --budget 9999770 --every 500
+S_BAG_idea1_50_s2027 SPAM BAG 10 2027 --block 1 --budget 9963469 --every 500
+S_BAG_idea1_50_s3061 SPAM BAG 10 3061 --block 1 --budget 10054452 --every 500
+S_BAG_idea1_50_s4079 SPAM BAG 10 4079 --block 1 --budget 10313325 --every 500
+S_BAG_idea1_50_s5099 SPAM BAG 10 5099 --block 1 --budget 10437448 --every 500
+S_BAG_idea2_10_s1009 SPAM BAG 10 1009 --block 1 --budget 1999954 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_BAG_idea2_10_s2027 SPAM BAG 10 2027 --block 1 --budget 1992693 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_BAG_idea2_10_s3061 SPAM BAG 10 3061 --block 1 --budget 2010890 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_BAG_idea2_10_s4079 SPAM BAG 10 4079 --block 1 --budget 2062665 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_BAG_idea2_10_s5099 SPAM BAG 10 5099 --block 1 --budget 2087489 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_BAG_idea2_25_s1009 SPAM BAG 10 1009 --block 1 --budget 4999885 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_BAG_idea2_25_s2027 SPAM BAG 10 2027 --block 1 --budget 4981734 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_BAG_idea2_25_s3061 SPAM BAG 10 3061 --block 1 --budget 5027226 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_BAG_idea2_25_s4079 SPAM BAG 10 4079 --block 1 --budget 5156662 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_BAG_idea2_25_s5099 SPAM BAG 10 5099 --block 1 --budget 5218724 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_BAG_idea2_50_s1009 SPAM BAG 10 1009 --block 1 --budget 9999770 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_BAG_idea2_50_s2027 SPAM BAG 10 2027 --block 1 --budget 9963469 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_BAG_idea2_50_s3061 SPAM BAG 10 3061 --block 1 --budget 10054452 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_BAG_idea2_50_s4079 SPAM BAG 10 4079 --block 1 --budget 10313325 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_BAG_idea2_50_s5099 SPAM BAG 10 5099 --block 1 --budget 10437448 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_BAG_none_s1009 SPAM BAG 10 1009 --block 1 --every 500
+S_BAG_none_s2027 SPAM BAG 10 2027 --block 1 --every 500
+S_BAG_none_s3061 SPAM BAG 10 3061 --block 1 --every 500
+S_BAG_none_s4079 SPAM BAG 10 4079 --block 1 --every 500
+S_BAG_none_s5099 SPAM BAG 10 5099 --block 1 --every 500
+S_HT_base_10_s1009 SPAM HT 1 1009 --block 1 --budget 191472 --every 500 --policies EmptyWakeCost
+S_HT_base_25_s1009 SPAM HT 1 1009 --block 1 --budget 478681 --every 500 --policies EmptyWakeCost
+S_HT_base_50_s1009 SPAM HT 1 1009 --block 1 --budget 957363 --every 500 --policies EmptyWakeCost
+S_HT_both_10_s1009 SPAM HT 1 1009 --block 1 --budget 191472 --every 500 --policies AdmitAboveLastFrozen
+S_HT_both_25_s1009 SPAM HT 1 1009 --block 1 --budget 478681 --every 500 --policies AdmitAboveLastFrozen
+S_HT_both_50_s1009 SPAM HT 1 1009 --block 1 --budget 957363 --every 500 --policies AdmitAboveLastFrozen
+S_HT_idea1_10_s1009 SPAM HT 1 1009 --block 1 --budget 191472 --every 500
+S_HT_idea1_25_s1009 SPAM HT 1 1009 --block 1 --budget 478681 --every 500
+S_HT_idea1_50_s1009 SPAM HT 1 1009 --block 1 --budget 957363 --every 500
+S_HT_idea2_10_s1009 SPAM HT 1 1009 --block 1 --budget 191472 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_HT_idea2_25_s1009 SPAM HT 1 1009 --block 1 --budget 478681 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_HT_idea2_50_s1009 SPAM HT 1 1009 --block 1 --budget 957363 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+S_HT_none_s1009 SPAM HT 1 1009 --block 1 --every 500
+T_ARF_base_10_s1009 twitter ARF 10 1009 --block 1 --budget 821883 --every 500 --policies EmptyWakeCost
+T_ARF_base_10_s2027 twitter ARF 10 2027 --block 1 --budget 797163 --every 500 --policies EmptyWakeCost
+T_ARF_base_10_s3061 twitter ARF 10 3061 --block 1 --budget 753892 --every 500 --policies EmptyWakeCost
+T_ARF_base_10_s4079 twitter ARF 10 4079 --block 1 --budget 844550 --every 500 --policies EmptyWakeCost
+T_ARF_base_10_s5099 twitter ARF 10 5099 --block 1 --budget 1016737 --every 500 --policies EmptyWakeCost
+T_ARF_base_25_s1009 twitter ARF 10 1009 --block 1 --budget 2054709 --every 500 --policies EmptyWakeCost
+T_ARF_base_25_s2027 twitter ARF 10 2027 --block 1 --budget 1992909 --every 500 --policies EmptyWakeCost
+T_ARF_base_25_s3061 twitter ARF 10 3061 --block 1 --budget 1884731 --every 500 --policies EmptyWakeCost
+T_ARF_base_25_s4079 twitter ARF 10 4079 --block 1 --budget 2111377 --every 500 --policies EmptyWakeCost
+T_ARF_base_25_s5099 twitter ARF 10 5099 --block 1 --budget 2541844 --every 500 --policies EmptyWakeCost
+T_ARF_base_50_s1009 twitter ARF 10 1009 --block 1 --budget 4109418 --every 500 --policies EmptyWakeCost
+T_ARF_base_50_s2027 twitter ARF 10 2027 --block 1 --budget 3985819 --every 500 --policies EmptyWakeCost
+T_ARF_base_50_s3061 twitter ARF 10 3061 --block 1 --budget 3769463 --every 500 --policies EmptyWakeCost
+T_ARF_base_50_s4079 twitter ARF 10 4079 --block 1 --budget 4222754 --every 500 --policies EmptyWakeCost
+T_ARF_base_50_s5099 twitter ARF 10 5099 --block 1 --budget 5083689 --every 500 --policies EmptyWakeCost
+T_ARF_both_10_s1009 twitter ARF 10 1009 --block 1 --budget 821883 --every 500 --policies AdmitAboveLastFrozen
+T_ARF_both_10_s2027 twitter ARF 10 2027 --block 1 --budget 797163 --every 500 --policies AdmitAboveLastFrozen
+T_ARF_both_10_s3061 twitter ARF 10 3061 --block 1 --budget 753892 --every 500 --policies AdmitAboveLastFrozen
+T_ARF_both_10_s4079 twitter ARF 10 4079 --block 1 --budget 844550 --every 500 --policies AdmitAboveLastFrozen
+T_ARF_both_10_s5099 twitter ARF 10 5099 --block 1 --budget 1016737 --every 500 --policies AdmitAboveLastFrozen
+T_ARF_both_25_s1009 twitter ARF 10 1009 --block 1 --budget 2054709 --every 500 --policies AdmitAboveLastFrozen
+T_ARF_both_25_s2027 twitter ARF 10 2027 --block 1 --budget 1992909 --every 500 --policies AdmitAboveLastFrozen
+T_ARF_both_25_s3061 twitter ARF 10 3061 --block 1 --budget 1884731 --every 500 --policies AdmitAboveLastFrozen
+T_ARF_both_25_s4079 twitter ARF 10 4079 --block 1 --budget 2111377 --every 500 --policies AdmitAboveLastFrozen
+T_ARF_both_25_s5099 twitter ARF 10 5099 --block 1 --budget 2541844 --every 500 --policies AdmitAboveLastFrozen
+T_ARF_both_50_s1009 twitter ARF 10 1009 --block 1 --budget 4109418 --every 500 --policies AdmitAboveLastFrozen
+T_ARF_both_50_s2027 twitter ARF 10 2027 --block 1 --budget 3985819 --every 500 --policies AdmitAboveLastFrozen
+T_ARF_both_50_s3061 twitter ARF 10 3061 --block 1 --budget 3769463 --every 500 --policies AdmitAboveLastFrozen
+T_ARF_both_50_s4079 twitter ARF 10 4079 --block 1 --budget 4222754 --every 500 --policies AdmitAboveLastFrozen
+T_ARF_both_50_s5099 twitter ARF 10 5099 --block 1 --budget 5083689 --every 500 --policies AdmitAboveLastFrozen
+T_ARF_idea1_10_s1009 twitter ARF 10 1009 --block 1 --budget 821883 --every 500
+T_ARF_idea1_10_s2027 twitter ARF 10 2027 --block 1 --budget 797163 --every 500
+T_ARF_idea1_10_s3061 twitter ARF 10 3061 --block 1 --budget 753892 --every 500
+T_ARF_idea1_10_s4079 twitter ARF 10 4079 --block 1 --budget 844550 --every 500
+T_ARF_idea1_10_s5099 twitter ARF 10 5099 --block 1 --budget 1016737 --every 500
+T_ARF_idea1_25_s1009 twitter ARF 10 1009 --block 1 --budget 2054709 --every 500
+T_ARF_idea1_25_s2027 twitter ARF 10 2027 --block 1 --budget 1992909 --every 500
+T_ARF_idea1_25_s3061 twitter ARF 10 3061 --block 1 --budget 1884731 --every 500
+T_ARF_idea1_25_s4079 twitter ARF 10 4079 --block 1 --budget 2111377 --every 500
+T_ARF_idea1_25_s5099 twitter ARF 10 5099 --block 1 --budget 2541844 --every 500
+T_ARF_idea1_50_s1009 twitter ARF 10 1009 --block 1 --budget 4109418 --every 500
+T_ARF_idea1_50_s2027 twitter ARF 10 2027 --block 1 --budget 3985819 --every 500
+T_ARF_idea1_50_s3061 twitter ARF 10 3061 --block 1 --budget 3769463 --every 500
+T_ARF_idea1_50_s4079 twitter ARF 10 4079 --block 1 --budget 4222754 --every 500
+T_ARF_idea1_50_s5099 twitter ARF 10 5099 --block 1 --budget 5083689 --every 500
+T_ARF_idea2_10_s1009 twitter ARF 10 1009 --block 1 --budget 821883 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_ARF_idea2_10_s2027 twitter ARF 10 2027 --block 1 --budget 797163 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_ARF_idea2_10_s3061 twitter ARF 10 3061 --block 1 --budget 753892 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_ARF_idea2_10_s4079 twitter ARF 10 4079 --block 1 --budget 844550 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_ARF_idea2_10_s5099 twitter ARF 10 5099 --block 1 --budget 1016737 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_ARF_idea2_25_s1009 twitter ARF 10 1009 --block 1 --budget 2054709 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_ARF_idea2_25_s2027 twitter ARF 10 2027 --block 1 --budget 1992909 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_ARF_idea2_25_s3061 twitter ARF 10 3061 --block 1 --budget 1884731 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_ARF_idea2_25_s4079 twitter ARF 10 4079 --block 1 --budget 2111377 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_ARF_idea2_25_s5099 twitter ARF 10 5099 --block 1 --budget 2541844 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_ARF_idea2_50_s1009 twitter ARF 10 1009 --block 1 --budget 4109418 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_ARF_idea2_50_s2027 twitter ARF 10 2027 --block 1 --budget 3985819 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_ARF_idea2_50_s3061 twitter ARF 10 3061 --block 1 --budget 3769463 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_ARF_idea2_50_s4079 twitter ARF 10 4079 --block 1 --budget 4222754 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_ARF_idea2_50_s5099 twitter ARF 10 5099 --block 1 --budget 5083689 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_ARF_none_s1009 twitter ARF 10 1009 --block 1 --every 500
+T_ARF_none_s2027 twitter ARF 10 2027 --block 1 --every 500
+T_ARF_none_s3061 twitter ARF 10 3061 --block 1 --every 500
+T_ARF_none_s4079 twitter ARF 10 4079 --block 1 --every 500
+T_ARF_none_s5099 twitter ARF 10 5099 --block 1 --every 500
+T_BAG_base_10_s1009 twitter BAG 10 1009 --block 1 --budget 903958 --every 500 --policies EmptyWakeCost
+T_BAG_base_10_s2027 twitter BAG 10 2027 --block 1 --budget 841429 --every 500 --policies EmptyWakeCost
+T_BAG_base_10_s3061 twitter BAG 10 3061 --block 1 --budget 841085 --every 500 --policies EmptyWakeCost
+T_BAG_base_10_s4079 twitter BAG 10 4079 --block 1 --budget 861629 --every 500 --policies EmptyWakeCost
+T_BAG_base_10_s5099 twitter BAG 10 5099 --block 1 --budget 850481 --every 500 --policies EmptyWakeCost
+T_BAG_base_25_s1009 twitter BAG 10 1009 --block 1 --budget 2259896 --every 500 --policies EmptyWakeCost
+T_BAG_base_25_s2027 twitter BAG 10 2027 --block 1 --budget 2103574 --every 500 --policies EmptyWakeCost
+T_BAG_base_25_s3061 twitter BAG 10 3061 --block 1 --budget 2102714 --every 500 --policies EmptyWakeCost
+T_BAG_base_25_s4079 twitter BAG 10 4079 --block 1 --budget 2154073 --every 500 --policies EmptyWakeCost
+T_BAG_base_25_s5099 twitter BAG 10 5099 --block 1 --budget 2126204 --every 500 --policies EmptyWakeCost
+T_BAG_base_50_s1009 twitter BAG 10 1009 --block 1 --budget 4519792 --every 500 --policies EmptyWakeCost
+T_BAG_base_50_s2027 twitter BAG 10 2027 --block 1 --budget 4207148 --every 500 --policies EmptyWakeCost
+T_BAG_base_50_s3061 twitter BAG 10 3061 --block 1 --budget 4205428 --every 500 --policies EmptyWakeCost
+T_BAG_base_50_s4079 twitter BAG 10 4079 --block 1 --budget 4308146 --every 500 --policies EmptyWakeCost
+T_BAG_base_50_s5099 twitter BAG 10 5099 --block 1 --budget 4252408 --every 500 --policies EmptyWakeCost
+T_BAG_both_10_s1009 twitter BAG 10 1009 --block 1 --budget 903958 --every 500 --policies AdmitAboveLastFrozen
+T_BAG_both_10_s2027 twitter BAG 10 2027 --block 1 --budget 841429 --every 500 --policies AdmitAboveLastFrozen
+T_BAG_both_10_s3061 twitter BAG 10 3061 --block 1 --budget 841085 --every 500 --policies AdmitAboveLastFrozen
+T_BAG_both_10_s4079 twitter BAG 10 4079 --block 1 --budget 861629 --every 500 --policies AdmitAboveLastFrozen
+T_BAG_both_10_s5099 twitter BAG 10 5099 --block 1 --budget 850481 --every 500 --policies AdmitAboveLastFrozen
+T_BAG_both_25_s1009 twitter BAG 10 1009 --block 1 --budget 2259896 --every 500 --policies AdmitAboveLastFrozen
+T_BAG_both_25_s2027 twitter BAG 10 2027 --block 1 --budget 2103574 --every 500 --policies AdmitAboveLastFrozen
+T_BAG_both_25_s3061 twitter BAG 10 3061 --block 1 --budget 2102714 --every 500 --policies AdmitAboveLastFrozen
+T_BAG_both_25_s4079 twitter BAG 10 4079 --block 1 --budget 2154073 --every 500 --policies AdmitAboveLastFrozen
+T_BAG_both_25_s5099 twitter BAG 10 5099 --block 1 --budget 2126204 --every 500 --policies AdmitAboveLastFrozen
+T_BAG_both_50_s1009 twitter BAG 10 1009 --block 1 --budget 4519792 --every 500 --policies AdmitAboveLastFrozen
+T_BAG_both_50_s2027 twitter BAG 10 2027 --block 1 --budget 4207148 --every 500 --policies AdmitAboveLastFrozen
+T_BAG_both_50_s3061 twitter BAG 10 3061 --block 1 --budget 4205428 --every 500 --policies AdmitAboveLastFrozen
+T_BAG_both_50_s4079 twitter BAG 10 4079 --block 1 --budget 4308146 --every 500 --policies AdmitAboveLastFrozen
+T_BAG_both_50_s5099 twitter BAG 10 5099 --block 1 --budget 4252408 --every 500 --policies AdmitAboveLastFrozen
+T_BAG_idea1_10_s1009 twitter BAG 10 1009 --block 1 --budget 903958 --every 500
+T_BAG_idea1_10_s2027 twitter BAG 10 2027 --block 1 --budget 841429 --every 500
+T_BAG_idea1_10_s3061 twitter BAG 10 3061 --block 1 --budget 841085 --every 500
+T_BAG_idea1_10_s4079 twitter BAG 10 4079 --block 1 --budget 861629 --every 500
+T_BAG_idea1_10_s5099 twitter BAG 10 5099 --block 1 --budget 850481 --every 500
+T_BAG_idea1_25_s1009 twitter BAG 10 1009 --block 1 --budget 2259896 --every 500
+T_BAG_idea1_25_s2027 twitter BAG 10 2027 --block 1 --budget 2103574 --every 500
+T_BAG_idea1_25_s3061 twitter BAG 10 3061 --block 1 --budget 2102714 --every 500
+T_BAG_idea1_25_s4079 twitter BAG 10 4079 --block 1 --budget 2154073 --every 500
+T_BAG_idea1_25_s5099 twitter BAG 10 5099 --block 1 --budget 2126204 --every 500
+T_BAG_idea1_50_s1009 twitter BAG 10 1009 --block 1 --budget 4519792 --every 500
+T_BAG_idea1_50_s2027 twitter BAG 10 2027 --block 1 --budget 4207148 --every 500
+T_BAG_idea1_50_s3061 twitter BAG 10 3061 --block 1 --budget 4205428 --every 500
+T_BAG_idea1_50_s4079 twitter BAG 10 4079 --block 1 --budget 4308146 --every 500
+T_BAG_idea1_50_s5099 twitter BAG 10 5099 --block 1 --budget 4252408 --every 500
+T_BAG_idea2_10_s1009 twitter BAG 10 1009 --block 1 --budget 903958 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_BAG_idea2_10_s2027 twitter BAG 10 2027 --block 1 --budget 841429 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_BAG_idea2_10_s3061 twitter BAG 10 3061 --block 1 --budget 841085 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_BAG_idea2_10_s4079 twitter BAG 10 4079 --block 1 --budget 861629 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_BAG_idea2_10_s5099 twitter BAG 10 5099 --block 1 --budget 850481 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_BAG_idea2_25_s1009 twitter BAG 10 1009 --block 1 --budget 2259896 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_BAG_idea2_25_s2027 twitter BAG 10 2027 --block 1 --budget 2103574 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_BAG_idea2_25_s3061 twitter BAG 10 3061 --block 1 --budget 2102714 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_BAG_idea2_25_s4079 twitter BAG 10 4079 --block 1 --budget 2154073 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_BAG_idea2_25_s5099 twitter BAG 10 5099 --block 1 --budget 2126204 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_BAG_idea2_50_s1009 twitter BAG 10 1009 --block 1 --budget 4519792 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_BAG_idea2_50_s2027 twitter BAG 10 2027 --block 1 --budget 4207148 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_BAG_idea2_50_s3061 twitter BAG 10 3061 --block 1 --budget 4205428 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_BAG_idea2_50_s4079 twitter BAG 10 4079 --block 1 --budget 4308146 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_BAG_idea2_50_s5099 twitter BAG 10 5099 --block 1 --budget 4252408 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_BAG_none_s1009 twitter BAG 10 1009 --block 1 --every 500
+T_BAG_none_s2027 twitter BAG 10 2027 --block 1 --every 500
+T_BAG_none_s3061 twitter BAG 10 3061 --block 1 --every 500
+T_BAG_none_s4079 twitter BAG 10 4079 --block 1 --every 500
+T_BAG_none_s5099 twitter BAG 10 5099 --block 1 --every 500
+T_HT_base_10_s1009 twitter HT 1 1009 --block 1 --budget 81182 --every 500 --policies EmptyWakeCost
+T_HT_base_25_s1009 twitter HT 1 1009 --block 1 --budget 202955 --every 500 --policies EmptyWakeCost
+T_HT_base_50_s1009 twitter HT 1 1009 --block 1 --budget 405911 --every 500 --policies EmptyWakeCost
+T_HT_both_10_s1009 twitter HT 1 1009 --block 1 --budget 81182 --every 500 --policies AdmitAboveLastFrozen
+T_HT_both_25_s1009 twitter HT 1 1009 --block 1 --budget 202955 --every 500 --policies AdmitAboveLastFrozen
+T_HT_both_50_s1009 twitter HT 1 1009 --block 1 --budget 405911 --every 500 --policies AdmitAboveLastFrozen
+T_HT_idea1_10_s1009 twitter HT 1 1009 --block 1 --budget 81182 --every 500
+T_HT_idea1_25_s1009 twitter HT 1 1009 --block 1 --budget 202955 --every 500
+T_HT_idea1_50_s1009 twitter HT 1 1009 --block 1 --budget 405911 --every 500
+T_HT_idea2_10_s1009 twitter HT 1 1009 --block 1 --budget 81182 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_HT_idea2_25_s1009 twitter HT 1 1009 --block 1 --budget 202955 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_HT_idea2_50_s1009 twitter HT 1 1009 --block 1 --budget 405911 --every 500 --policies EmptyWakeCost,AdmitAboveLastFrozen
+T_HT_none_s1009 twitter HT 1 1009 --block 1 --every 500
+V_ARF_base_10_s1009 ForestCoverType ARF 10 1009 --block 1 --budget 1822676 --every 14525 --policies EmptyWakeCost
+V_ARF_base_10_s2027 ForestCoverType ARF 10 2027 --block 1 --budget 1354837 --every 14525 --policies EmptyWakeCost
+V_ARF_base_10_s3061 ForestCoverType ARF 10 3061 --block 1 --budget 1427470 --every 14525 --policies EmptyWakeCost
+V_ARF_base_10_s4079 ForestCoverType ARF 10 4079 --block 1 --budget 1636518 --every 14525 --policies EmptyWakeCost
+V_ARF_base_10_s5099 ForestCoverType ARF 10 5099 --block 1 --budget 1211655 --every 14525 --policies EmptyWakeCost
+V_ARF_base_25_s1009 ForestCoverType ARF 10 1009 --block 1 --budget 4556690 --every 14525 --policies EmptyWakeCost
+V_ARF_base_25_s2027 ForestCoverType ARF 10 2027 --block 1 --budget 3387093 --every 14525 --policies EmptyWakeCost
+V_ARF_base_25_s3061 ForestCoverType ARF 10 3061 --block 1 --budget 3568677 --every 14525 --policies EmptyWakeCost
+V_ARF_base_25_s4079 ForestCoverType ARF 10 4079 --block 1 --budget 4091295 --every 14525 --policies EmptyWakeCost
+V_ARF_base_25_s5099 ForestCoverType ARF 10 5099 --block 1 --budget 3029139 --every 14525 --policies EmptyWakeCost
+V_ARF_base_50_s1009 ForestCoverType ARF 10 1009 --block 1 --budget 9113381 --every 14525 --policies EmptyWakeCost
+V_ARF_base_50_s2027 ForestCoverType ARF 10 2027 --block 1 --budget 6774186 --every 14525 --policies EmptyWakeCost
+V_ARF_base_50_s3061 ForestCoverType ARF 10 3061 --block 1 --budget 7137354 --every 14525 --policies EmptyWakeCost
+V_ARF_base_50_s4079 ForestCoverType ARF 10 4079 --block 1 --budget 8182591 --every 14525 --policies EmptyWakeCost
+V_ARF_base_50_s5099 ForestCoverType ARF 10 5099 --block 1 --budget 6058278 --every 14525 --policies EmptyWakeCost
+V_ARF_both_10_s1009 ForestCoverType ARF 10 1009 --block 1 --budget 1822676 --every 14525 --policies AdmitAboveLastFrozen
+V_ARF_both_10_s2027 ForestCoverType ARF 10 2027 --block 1 --budget 1354837 --every 14525 --policies AdmitAboveLastFrozen
+V_ARF_both_10_s3061 ForestCoverType ARF 10 3061 --block 1 --budget 1427470 --every 14525 --policies AdmitAboveLastFrozen
+V_ARF_both_10_s4079 ForestCoverType ARF 10 4079 --block 1 --budget 1636518 --every 14525 --policies AdmitAboveLastFrozen
+V_ARF_both_10_s5099 ForestCoverType ARF 10 5099 --block 1 --budget 1211655 --every 14525 --policies AdmitAboveLastFrozen
+V_ARF_both_25_s1009 ForestCoverType ARF 10 1009 --block 1 --budget 4556690 --every 14525 --policies AdmitAboveLastFrozen
+V_ARF_both_25_s2027 ForestCoverType ARF 10 2027 --block 1 --budget 3387093 --every 14525 --policies AdmitAboveLastFrozen
+V_ARF_both_25_s3061 ForestCoverType ARF 10 3061 --block 1 --budget 3568677 --every 14525 --policies AdmitAboveLastFrozen
+V_ARF_both_25_s4079 ForestCoverType ARF 10 4079 --block 1 --budget 4091295 --every 14525 --policies AdmitAboveLastFrozen
+V_ARF_both_25_s5099 ForestCoverType ARF 10 5099 --block 1 --budget 3029139 --every 14525 --policies AdmitAboveLastFrozen
+V_ARF_both_50_s1009 ForestCoverType ARF 10 1009 --block 1 --budget 9113381 --every 14525 --policies AdmitAboveLastFrozen
+V_ARF_both_50_s2027 ForestCoverType ARF 10 2027 --block 1 --budget 6774186 --every 14525 --policies AdmitAboveLastFrozen
+V_ARF_both_50_s3061 ForestCoverType ARF 10 3061 --block 1 --budget 7137354 --every 14525 --policies AdmitAboveLastFrozen
+V_ARF_both_50_s4079 ForestCoverType ARF 10 4079 --block 1 --budget 8182591 --every 14525 --policies AdmitAboveLastFrozen
+V_ARF_both_50_s5099 ForestCoverType ARF 10 5099 --block 1 --budget 6058278 --every 14525 --policies AdmitAboveLastFrozen
+V_ARF_idea1_10_s1009 ForestCoverType ARF 10 1009 --block 1 --budget 1822676 --every 14525
+V_ARF_idea1_10_s2027 ForestCoverType ARF 10 2027 --block 1 --budget 1354837 --every 14525
+V_ARF_idea1_10_s3061 ForestCoverType ARF 10 3061 --block 1 --budget 1427470 --every 14525
+V_ARF_idea1_10_s4079 ForestCoverType ARF 10 4079 --block 1 --budget 1636518 --every 14525
+V_ARF_idea1_10_s5099 ForestCoverType ARF 10 5099 --block 1 --budget 1211655 --every 14525
+V_ARF_idea1_25_s1009 ForestCoverType ARF 10 1009 --block 1 --budget 4556690 --every 14525
+V_ARF_idea1_25_s2027 ForestCoverType ARF 10 2027 --block 1 --budget 3387093 --every 14525
+V_ARF_idea1_25_s3061 ForestCoverType ARF 10 3061 --block 1 --budget 3568677 --every 14525
+V_ARF_idea1_25_s4079 ForestCoverType ARF 10 4079 --block 1 --budget 4091295 --every 14525
+V_ARF_idea1_25_s5099 ForestCoverType ARF 10 5099 --block 1 --budget 3029139 --every 14525
+V_ARF_idea1_50_s1009 ForestCoverType ARF 10 1009 --block 1 --budget 9113381 --every 14525
+V_ARF_idea1_50_s2027 ForestCoverType ARF 10 2027 --block 1 --budget 6774186 --every 14525
+V_ARF_idea1_50_s3061 ForestCoverType ARF 10 3061 --block 1 --budget 7137354 --every 14525
+V_ARF_idea1_50_s4079 ForestCoverType ARF 10 4079 --block 1 --budget 8182591 --every 14525
+V_ARF_idea1_50_s5099 ForestCoverType ARF 10 5099 --block 1 --budget 6058278 --every 14525
+V_ARF_idea2_10_s1009 ForestCoverType ARF 10 1009 --block 1 --budget 1822676 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_ARF_idea2_10_s2027 ForestCoverType ARF 10 2027 --block 1 --budget 1354837 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_ARF_idea2_10_s3061 ForestCoverType ARF 10 3061 --block 1 --budget 1427470 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_ARF_idea2_10_s4079 ForestCoverType ARF 10 4079 --block 1 --budget 1636518 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_ARF_idea2_10_s5099 ForestCoverType ARF 10 5099 --block 1 --budget 1211655 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_ARF_idea2_25_s1009 ForestCoverType ARF 10 1009 --block 1 --budget 4556690 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_ARF_idea2_25_s2027 ForestCoverType ARF 10 2027 --block 1 --budget 3387093 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_ARF_idea2_25_s3061 ForestCoverType ARF 10 3061 --block 1 --budget 3568677 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_ARF_idea2_25_s4079 ForestCoverType ARF 10 4079 --block 1 --budget 4091295 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_ARF_idea2_25_s5099 ForestCoverType ARF 10 5099 --block 1 --budget 3029139 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_ARF_idea2_50_s1009 ForestCoverType ARF 10 1009 --block 1 --budget 9113381 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_ARF_idea2_50_s2027 ForestCoverType ARF 10 2027 --block 1 --budget 6774186 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_ARF_idea2_50_s3061 ForestCoverType ARF 10 3061 --block 1 --budget 7137354 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_ARF_idea2_50_s4079 ForestCoverType ARF 10 4079 --block 1 --budget 8182591 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_ARF_idea2_50_s5099 ForestCoverType ARF 10 5099 --block 1 --budget 6058278 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_ARF_none_s1009 ForestCoverType ARF 10 1009 --block 1 --every 14525
+V_ARF_none_s2027 ForestCoverType ARF 10 2027 --block 1 --every 14525
+V_ARF_none_s3061 ForestCoverType ARF 10 3061 --block 1 --every 14525
+V_ARF_none_s4079 ForestCoverType ARF 10 4079 --block 1 --every 14525
+V_ARF_none_s5099 ForestCoverType ARF 10 5099 --block 1 --every 14525
+V_BAG_base_10_s1009 ForestCoverType BAG 10 1009 --block 1 --budget 3385674 --every 14525 --policies EmptyWakeCost
+V_BAG_base_10_s2027 ForestCoverType BAG 10 2027 --block 1 --budget 3616968 --every 14525 --policies EmptyWakeCost
+V_BAG_base_10_s3061 ForestCoverType BAG 10 3061 --block 1 --budget 3515221 --every 14525 --policies EmptyWakeCost
+V_BAG_base_10_s4079 ForestCoverType BAG 10 4079 --block 1 --budget 3071758 --every 14525 --policies EmptyWakeCost
+V_BAG_base_10_s5099 ForestCoverType BAG 10 5099 --block 1 --budget 3067526 --every 14525 --policies EmptyWakeCost
+V_BAG_base_25_s1009 ForestCoverType BAG 10 1009 --block 1 --budget 8464187 --every 14525 --policies EmptyWakeCost
+V_BAG_base_25_s2027 ForestCoverType BAG 10 2027 --block 1 --budget 9042421 --every 14525 --policies EmptyWakeCost
+V_BAG_base_25_s3061 ForestCoverType BAG 10 3061 --block 1 --budget 8788053 --every 14525 --policies EmptyWakeCost
+V_BAG_base_25_s4079 ForestCoverType BAG 10 4079 --block 1 --budget 7679395 --every 14525 --policies EmptyWakeCost
+V_BAG_base_25_s5099 ForestCoverType BAG 10 5099 --block 1 --budget 7668815 --every 14525 --policies EmptyWakeCost
+V_BAG_base_50_s1009 ForestCoverType BAG 10 1009 --block 1 --budget 16928374 --every 14525 --policies EmptyWakeCost
+V_BAG_base_50_s2027 ForestCoverType BAG 10 2027 --block 1 --budget 18084842 --every 14525 --policies EmptyWakeCost
+V_BAG_base_50_s3061 ForestCoverType BAG 10 3061 --block 1 --budget 17576106 --every 14525 --policies EmptyWakeCost
+V_BAG_base_50_s4079 ForestCoverType BAG 10 4079 --block 1 --budget 15358790 --every 14525 --policies EmptyWakeCost
+V_BAG_base_50_s5099 ForestCoverType BAG 10 5099 --block 1 --budget 15337630 --every 14525 --policies EmptyWakeCost
+V_BAG_both_10_s1009 ForestCoverType BAG 10 1009 --block 1 --budget 3385674 --every 14525 --policies AdmitAboveLastFrozen
+V_BAG_both_10_s2027 ForestCoverType BAG 10 2027 --block 1 --budget 3616968 --every 14525 --policies AdmitAboveLastFrozen
+V_BAG_both_10_s3061 ForestCoverType BAG 10 3061 --block 1 --budget 3515221 --every 14525 --policies AdmitAboveLastFrozen
+V_BAG_both_10_s4079 ForestCoverType BAG 10 4079 --block 1 --budget 3071758 --every 14525 --policies AdmitAboveLastFrozen
+V_BAG_both_10_s5099 ForestCoverType BAG 10 5099 --block 1 --budget 3067526 --every 14525 --policies AdmitAboveLastFrozen
+V_BAG_both_25_s1009 ForestCoverType BAG 10 1009 --block 1 --budget 8464187 --every 14525 --policies AdmitAboveLastFrozen
+V_BAG_both_25_s2027 ForestCoverType BAG 10 2027 --block 1 --budget 9042421 --every 14525 --policies AdmitAboveLastFrozen
+V_BAG_both_25_s3061 ForestCoverType BAG 10 3061 --block 1 --budget 8788053 --every 14525 --policies AdmitAboveLastFrozen
+V_BAG_both_25_s4079 ForestCoverType BAG 10 4079 --block 1 --budget 7679395 --every 14525 --policies AdmitAboveLastFrozen
+V_BAG_both_25_s5099 ForestCoverType BAG 10 5099 --block 1 --budget 7668815 --every 14525 --policies AdmitAboveLastFrozen
+V_BAG_both_50_s1009 ForestCoverType BAG 10 1009 --block 1 --budget 16928374 --every 14525 --policies AdmitAboveLastFrozen
+V_BAG_both_50_s2027 ForestCoverType BAG 10 2027 --block 1 --budget 18084842 --every 14525 --policies AdmitAboveLastFrozen
+V_BAG_both_50_s3061 ForestCoverType BAG 10 3061 --block 1 --budget 17576106 --every 14525 --policies AdmitAboveLastFrozen
+V_BAG_both_50_s4079 ForestCoverType BAG 10 4079 --block 1 --budget 15358790 --every 14525 --policies AdmitAboveLastFrozen
+V_BAG_both_50_s5099 ForestCoverType BAG 10 5099 --block 1 --budget 15337630 --every 14525 --policies AdmitAboveLastFrozen
+V_BAG_idea1_10_s1009 ForestCoverType BAG 10 1009 --block 1 --budget 3385674 --every 14525
+V_BAG_idea1_10_s2027 ForestCoverType BAG 10 2027 --block 1 --budget 3616968 --every 14525
+V_BAG_idea1_10_s3061 ForestCoverType BAG 10 3061 --block 1 --budget 3515221 --every 14525
+V_BAG_idea1_10_s4079 ForestCoverType BAG 10 4079 --block 1 --budget 3071758 --every 14525
+V_BAG_idea1_10_s5099 ForestCoverType BAG 10 5099 --block 1 --budget 3067526 --every 14525
+V_BAG_idea1_25_s1009 ForestCoverType BAG 10 1009 --block 1 --budget 8464187 --every 14525
+V_BAG_idea1_25_s2027 ForestCoverType BAG 10 2027 --block 1 --budget 9042421 --every 14525
+V_BAG_idea1_25_s3061 ForestCoverType BAG 10 3061 --block 1 --budget 8788053 --every 14525
+V_BAG_idea1_25_s4079 ForestCoverType BAG 10 4079 --block 1 --budget 7679395 --every 14525
+V_BAG_idea1_25_s5099 ForestCoverType BAG 10 5099 --block 1 --budget 7668815 --every 14525
+V_BAG_idea1_50_s1009 ForestCoverType BAG 10 1009 --block 1 --budget 16928374 --every 14525
+V_BAG_idea1_50_s2027 ForestCoverType BAG 10 2027 --block 1 --budget 18084842 --every 14525
+V_BAG_idea1_50_s3061 ForestCoverType BAG 10 3061 --block 1 --budget 17576106 --every 14525
+V_BAG_idea1_50_s4079 ForestCoverType BAG 10 4079 --block 1 --budget 15358790 --every 14525
+V_BAG_idea1_50_s5099 ForestCoverType BAG 10 5099 --block 1 --budget 15337630 --every 14525
+V_BAG_idea2_10_s1009 ForestCoverType BAG 10 1009 --block 1 --budget 3385674 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_BAG_idea2_10_s2027 ForestCoverType BAG 10 2027 --block 1 --budget 3616968 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_BAG_idea2_10_s3061 ForestCoverType BAG 10 3061 --block 1 --budget 3515221 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_BAG_idea2_10_s4079 ForestCoverType BAG 10 4079 --block 1 --budget 3071758 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_BAG_idea2_10_s5099 ForestCoverType BAG 10 5099 --block 1 --budget 3067526 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_BAG_idea2_25_s1009 ForestCoverType BAG 10 1009 --block 1 --budget 8464187 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_BAG_idea2_25_s2027 ForestCoverType BAG 10 2027 --block 1 --budget 9042421 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_BAG_idea2_25_s3061 ForestCoverType BAG 10 3061 --block 1 --budget 8788053 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_BAG_idea2_25_s4079 ForestCoverType BAG 10 4079 --block 1 --budget 7679395 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_BAG_idea2_25_s5099 ForestCoverType BAG 10 5099 --block 1 --budget 7668815 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_BAG_idea2_50_s1009 ForestCoverType BAG 10 1009 --block 1 --budget 16928374 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_BAG_idea2_50_s2027 ForestCoverType BAG 10 2027 --block 1 --budget 18084842 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_BAG_idea2_50_s3061 ForestCoverType BAG 10 3061 --block 1 --budget 17576106 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_BAG_idea2_50_s4079 ForestCoverType BAG 10 4079 --block 1 --budget 15358790 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_BAG_idea2_50_s5099 ForestCoverType BAG 10 5099 --block 1 --budget 15337630 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_BAG_none_s1009 ForestCoverType BAG 10 1009 --block 1 --every 14525
+V_BAG_none_s2027 ForestCoverType BAG 10 2027 --block 1 --every 14525
+V_BAG_none_s3061 ForestCoverType BAG 10 3061 --block 1 --every 14525
+V_BAG_none_s4079 ForestCoverType BAG 10 4079 --block 1 --every 14525
+V_BAG_none_s5099 ForestCoverType BAG 10 5099 --block 1 --every 14525
+V_HT_base_10_s1009 ForestCoverType HT 1 1009 --block 1 --budget 224383 --every 14525 --policies EmptyWakeCost
+V_HT_base_25_s1009 ForestCoverType HT 1 1009 --block 1 --budget 560957 --every 14525 --policies EmptyWakeCost
+V_HT_base_50_s1009 ForestCoverType HT 1 1009 --block 1 --budget 1121915 --every 14525 --policies EmptyWakeCost
+V_HT_both_10_s1009 ForestCoverType HT 1 1009 --block 1 --budget 224383 --every 14525 --policies AdmitAboveLastFrozen
+V_HT_both_25_s1009 ForestCoverType HT 1 1009 --block 1 --budget 560957 --every 14525 --policies AdmitAboveLastFrozen
+V_HT_both_50_s1009 ForestCoverType HT 1 1009 --block 1 --budget 1121915 --every 14525 --policies AdmitAboveLastFrozen
+V_HT_idea1_10_s1009 ForestCoverType HT 1 1009 --block 1 --budget 224383 --every 14525
+V_HT_idea1_25_s1009 ForestCoverType HT 1 1009 --block 1 --budget 560957 --every 14525
+V_HT_idea1_50_s1009 ForestCoverType HT 1 1009 --block 1 --budget 1121915 --every 14525
+V_HT_idea2_10_s1009 ForestCoverType HT 1 1009 --block 1 --budget 224383 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_HT_idea2_25_s1009 ForestCoverType HT 1 1009 --block 1 --budget 560957 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_HT_idea2_50_s1009 ForestCoverType HT 1 1009 --block 1 --budget 1121915 --every 14525 --policies EmptyWakeCost,AdmitAboveLastFrozen
+V_HT_none_s1009 ForestCoverType HT 1 1009 --block 1 --every 14525

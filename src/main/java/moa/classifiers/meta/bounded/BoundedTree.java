@@ -13,5 +13,11 @@ public interface BoundedTree {
     default double wakeCost() { return wakeCost(wakeStats()); }
     Object detachRoot();                           // for measuring the model without its nodes
     void reattachRoot(Object root);
+    Object root();                                 // for walking the tree without listing its leaves
+    long freedByFreezing(Object activeLeaf);       // bytes the ledger gets back if this leaf is frozen
+    void sharedGrew(long bytes);                   // arrays shared by all leaves of the model came into use
+    int attrsPerLeaf();                            // attributes a leaf observes; negative: all
+    void frozenGrew(long bytes);                   // a frozen leaf counted a class it had not seen: it is that much larger
+    void statsGrow(long bytes);                    // the learning leaf needs this many more bytes for its statistics: make room, then charge
     void releaseAll();                             // the tree is gone: mark all its observers dead
 }

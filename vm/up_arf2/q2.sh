@@ -1,1 +1,0 @@
-cd ~/bme; ps -eo pid,ppid,args | grep -E '[c]hain.sh|[r]un_list.sh|[v]m1_tail|[x]args' | cut -c1-160; cat vm1_tail.sh; echo "java: $(ps -eo args | grep -c '[E]videnceTest.*s2027')"; tail -2 grid_arf_s2027.status; cat vm1_tail.out

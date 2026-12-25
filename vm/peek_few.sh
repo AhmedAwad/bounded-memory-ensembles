@@ -1,1 +1,0 @@
-cd ~/bme; grep -c ^DONE fewbound_s1009.status; grep ^DONE fewbound_s1009.status | grep -vc exit=0; for f in results/fewbound_s1009/*.out; do grep -h "^RESULT" $f | cut -d, -f2,5,9,10,13; grep -h "^BOUNDAUDIT" $f | cut -d, -f3; done | paste - - | head -12

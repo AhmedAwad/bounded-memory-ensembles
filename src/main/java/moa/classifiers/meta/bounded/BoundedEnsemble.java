@@ -38,6 +38,9 @@ public class BoundedEnsemble extends AbstractClassifier implements MultiClassCla
     public IntOption seedOption = new IntOption("randomSeed", 'r',
         "Random seed given to the learner (setRandomSeed, and the learner's own randomSeed option if it has one).", 1);
 
+    public com.github.javacliparser.StringOption policiesOption = new com.github.javacliparser.StringOption("policies", 'p',
+        "Policies to use, as class names separated by commas (e.g. FullBlockWakeCost,AdmitAll); slots not named keep the standard policy.", "");
+
     protected Classifier inner;
     protected StatStore store;
     protected boolean given = false, prepared = false;
@@ -75,7 +78,7 @@ public class BoundedEnsemble extends AbstractClassifier implements MultiClassCla
     @Override
     public void resetLearningImpl() {
         if (!this.given || this.store == null) {
-            this.store = new StatStore(this.budgetOption.getValue() * 1000L, true);
+            this.store = new StatStore(this.budgetOption.getValue() * 1000L, true, Policies.named(this.policiesOption.getValue().isEmpty() ? System.getProperty("bme.policies") : this.policiesOption.getValue()));
             // a fresh, unprepared learner from the option's CLI string, so the stored trees are in place before it builds its trees
             Classifier c;
             try { c = (Classifier) ClassOption.cliStringToObject(this.learnerOption.getValueAsCLIString(), Classifier.class, null); }
@@ -111,6 +114,7 @@ public class BoundedEnsemble extends AbstractClassifier implements MultiClassCla
     public void trainOnInstanceImpl(Instance inst) {
         this.store.tick();   // once per instance, before the learner trains
         this.inner.trainOnInstance(inst);
+        this.store.afterRecord();   // the learner's own state may have grown during this record
     }
 
     @Override
